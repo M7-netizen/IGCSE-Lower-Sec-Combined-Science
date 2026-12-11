@@ -322,24 +322,188 @@
   .ix-slider input[type=range]{flex:1;min-width:140px;}
   .ix-link{display:block;margin-top:1rem;padding:.7rem .95rem;background:#eef4f8;border-left:3px solid var(--deoxy-blue);border-radius:0 6px 6px 0;font-size:.88rem;color:var(--ink-soft);}
   .ix-link a{color:var(--deoxy-blue);font-weight:700;}
+
+  .fx-hint{background:#fff7e0;border:1px dashed #e0b84a;border-radius:10px;padding:.5rem .8rem;font-size:.92rem;margin:.2rem 0 .6rem;}
+  .fx-pal{margin:.5rem 0;} .fx-pl{font-weight:800;font-size:.92rem;margin-bottom:.3rem;}
+  .fx-pl.pos{color:#c0392b;} .fx-pl.neg{color:#2c5f7c;}
+  .fx-row{display:flex;flex-wrap:wrap;gap:.4rem;}
+  .fx-tile{border:2px solid #e2dac8;background:#fff;border-radius:12px;padding:.35rem .6rem;min-width:4.4rem;cursor:pointer;text-align:center;font-family:inherit;transition:transform .08s,box-shadow .1s;}
+  .fx-tile:hover{transform:translateY(-2px);box-shadow:0 3px 8px rgba(0,0,0,.12);}
+  .fx-sym{display:block;font-size:1.25rem;font-weight:800;line-height:1.3;} .fx-nm{display:block;font-size:.72rem;color:#7a7266;}
+  .fx-tile.pos .fx-sym{color:#c0392b;} .fx-tile.neg .fx-sym{color:#2c5f7c;}
+  .fx-tile.pos.sel{background:#fdeceb;border-color:#c0392b;box-shadow:0 0 0 2px rgba(192,57,43,.2);}
+  .fx-tile.neg.sel{background:#e6f0f6;border-color:#2c5f7c;box-shadow:0 0 0 2px rgba(44,95,124,.2);}
+  .fx-stage{margin-top:.8rem;background:#fff;border:1.5px solid #e2dac8;border-radius:14px;padding:.8rem 1rem 1rem;}
+  .fx-title{text-align:center;font-size:.95rem;margin-bottom:.2rem;}
+  .fx-svg{width:100%;max-width:560px;display:block;margin:0 auto;}
+  .fx-big{font-size:34px;font-weight:800;fill:#241c1a;font-family:-apple-system,"SF Pro Text",sans-serif;}
+  .fx-chg{font-size:26px;font-weight:800;} .fx-chg.pos{fill:#c0392b;} .fx-chg.neg{fill:#2c5f7c;} .fx-sgn{font-size:18px;}
+  .fx-lab{font-size:13px;fill:#8a8272;}
+  .fx-l{stroke-width:3;stroke-linecap:round;fill:none;stroke-dasharray:7 6;} .fx-l.pos{stroke:#c0392b;} .fx-l.neg{stroke:#2c5f7c;}
+  .fx-svg.go .fx-l{animation:fxdraw .6s ease-out;}
+  @keyframes fxdraw{from{stroke-dashoffset:300;opacity:.2}to{stroke-dashoffset:0;opacity:1}}
+  .fx-step{text-align:center;font-size:.9rem;color:#4a423c;margin:.2rem 0 .4rem;}
+  .fx-result{display:flex;align-items:baseline;justify-content:center;gap:.8rem;flex-wrap:wrap;background:#eef7ee;border-radius:12px;padding:.6rem;margin:.4rem 0;}
+  .fx-eq{font-size:.85rem;color:#4f7a53;font-weight:700;} .fx-formula{font-size:2.3rem;font-weight:800;color:#1f5a2a;} .fx-name{color:#4a423c;font-size:.95rem;}
+  .fx-pic{display:flex;align-items:center;justify-content:center;gap:.6rem;margin:.5rem 0;flex-wrap:wrap;}
+  .fx-pg{display:flex;gap:.3rem;flex-wrap:wrap;} .fx-plus{font-weight:800;font-size:1.2rem;color:#8a8272;}
+  .fx-dot{display:inline-flex;align-items:center;justify-content:center;min-width:2.6rem;height:2.6rem;padding:0 .3rem;border-radius:50%;font-weight:800;font-size:.85rem;color:#fff;}
+  .fx-dot.pos{background:#d9594a;} .fx-dot.neg{background:#3a7ca5;}
+  .fx-chk{text-align:center;font-size:.88rem;color:#5c534e;} .fx-chk .pos{color:#c0392b;} .fx-chk .neg{color:#2c5f7c;}
+
+  .bl-hint{background:#fff7e0;border:1px dashed #e0b84a;border-radius:10px;padding:.5rem .8rem;font-size:.92rem;margin:.4rem 0 .6rem;}
+  .bl-eq{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.5rem .9rem;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:.8rem .6rem;}
+  .bl-sp{display:flex;flex-direction:column;align-items:center;gap:.2rem;}
+  .bl-b{width:3rem;height:1.9rem;border-radius:9px;border:2px solid #cfc6b4;background:#fff;cursor:pointer;font-size:.9rem;color:#5c534e;transition:transform .08s,background .1s;}
+  .bl-b:hover{background:#e8f1fa;border-color:#1d5a8c;color:#1d5a8c;transform:scale(1.08);} .bl-b:active{transform:scale(.94);}
+  .bl-n{font-size:2.4rem;font-weight:800;line-height:1.1;color:#c0392b;min-width:2.4rem;text-align:center;}
+  .bl-f{font-size:1.7rem;font-weight:700;color:#241c1a;}
+  .bl-op{font-size:2rem;font-weight:800;color:#8a8272;padding-top:1.2rem;}
+  .bl-parts{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:.7rem 0;}
+  .bl-pp{border-radius:14px;padding:.5rem .7rem;min-height:110px;} .bl-l{background:#fdf1ef;border:1.5px solid #f0c6c0;} .bl-r{background:#edf4f8;border:1.5px solid #bcd3e0;}
+  .bl-pt{font-weight:800;font-size:.85rem;margin-bottom:.2rem;} .bl-l .bl-pt{color:#c0392b;} .bl-r .bl-pt{color:#2c5f7c;}
+  .bl-mols{display:flex;flex-wrap:wrap;gap:.2rem;align-items:center;} .bl-mols svg{width:88px;height:auto;} .bl-empty{color:#999;}
+  .bl-bal{background:#fff;border:2px solid var(--line);border-radius:14px;padding:.6rem .8rem;transition:border-color .2s,background .2s;} .bl-bal.ok{border-color:#2d9a5a;background:#f1faf3;}
+  .bl-bt{text-align:center;font-weight:700;font-size:.92rem;}
+  .bl-beam{width:100%;max-width:340px;display:block;margin:0 auto;}
+  .bl-rows{display:flex;flex-direction:column;gap:.35rem;margin-top:.3rem;}
+  .bl-row{display:grid;grid-template-columns:2.6rem 1fr 1.6rem 1fr 1.8rem;align-items:center;gap:.3rem;border-radius:10px;padding:.35rem .5rem;} .bl-row.ok{background:#e4f5e8;} .bl-row.no{background:#fde8e5;}
+  .bl-el{font-size:1.15rem;} .bl-cnt{display:flex;align-items:center;gap:.4rem;} .bl-cnt:last-of-type{justify-content:flex-start;}
+  .bl-num{font-size:1.3rem;font-weight:800;min-width:1.4rem;text-align:center;} .bl-dots{display:flex;gap:2px;flex-wrap:wrap;} .bl-dots i{width:.7rem;height:.7rem;border-radius:50%;border:1px solid rgba(0,0,0,.25);display:inline-block;}
+  .bl-eqs{text-align:center;font-size:1.3rem;font-weight:800;} .bl-row.ok .bl-eqs,.bl-row.ok .bl-mk{color:#2d9a5a;} .bl-row.no .bl-eqs,.bl-row.no .bl-mk{color:#c0392b;} .bl-mk{font-size:1.3rem;font-weight:800;text-align:center;}
+  .bl-fb{font-size:1.02rem;margin-top:.6rem;} .bl-ans{font-size:1.25rem;display:inline-block;margin:.2rem 0;}
+  @media(max-width:560px){.bl-parts{grid-template-columns:1fr;}}
+
+  .bl-how{background:#fff7e0;border:1px dashed #e0b84a;border-radius:10px;padding:.55rem .8rem;font-size:.93rem;margin:.4rem 0 .6rem;line-height:1.7;}
+  .bl-eq{align-items:flex-start;} .bl-sp{min-width:140px;} .bl-n small{font-size:.8rem;font-weight:600;color:#8a8272;margin-left:.1rem;}
+  .bl-mc{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:.6rem;padding:.6rem;min-height:110px;min-width:130px;padding:.5rem;background:#fbf8f1;border:1px dashed #d6cdb9;border-radius:12px;align-content:center;align-items:center;}
+  .bl-m svg{display:block;max-width:100%;height:auto;}
+  .bl-b.hint{background:#fff2c2;border-color:#e0a21a;color:#9a6b00;animation:blpulse .9s ease-in-out infinite;}
+  @keyframes blpulse{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(224,162,26,.6);}50%{transform:scale(1.15);box-shadow:0 0 0 8px rgba(224,162,26,0);}}
+  .bl-cntbox{background:#fff;border:2px solid var(--line);border-radius:14px;padding:.6rem .8rem;margin-top:.7rem;} .bl-cntbox.ok{border-color:#2d9a5a;background:#f1faf3;}
+  .bl-row{display:grid;grid-template-columns:2.6rem 1fr 1fr 1.6fr;align-items:center;gap:.5rem;border-radius:10px;padding:.4rem .6rem;margin-top:.35rem;font-size:1rem;}
+  .bl-at{display:inline-flex;align-items:center;justify-content:center;width:2.2rem;height:2.2rem;border-radius:50%;font-weight:800;border:1.5px solid rgba(0,0,0,.3);}
+  .bl-side b{font-size:1.4rem;} .bl-msg{font-weight:800;} .bl-row.ok .bl-msg{color:#2d9a5a;} .bl-row.no .bl-msg{color:#c0392b;}
+  @media(max-width:560px){.bl-row{grid-template-columns:2.4rem 1fr 1fr;} .bl-msg{grid-column:1/-1;} .bl-mc{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:.6rem;padding:.6rem;min-height:110px;min-width:130px;padding:.5rem;background:#fbf8f1;border:1px dashed #d6cdb9;border-radius:12px;align-content:center;align-items:center;}}
+
+  .bl-head{display:flex;align-items:center;gap:.35rem;justify-content:center;}
+  .bl-ctl{display:flex;flex-direction:column;gap:.2rem;}
+  .bl-ctl .bl-b{width:2.4rem;height:1.55rem;font-size:.8rem;padding:0;}
+  .bl-head .bl-n{font-size:2.9rem;min-width:1.6rem;} .bl-head .bl-f{font-size:2.1rem;}
+  .bl-sp{min-width:0;} .bl-op{padding-top:.5rem;}
+
+  .bl-grp{display:flex;align-items:flex-start;gap:.7rem;} .bl-eq{gap:.8rem 1rem;}
+  /* ===== theme v2: subject colours + readability ===== */
+  :root{
+    --paper:#fbf8f1;--panel:#fff;--line:#e8e0cf;
+    --bio:#2f8a55;--bio-bg:#e6f3ea;--chem:#c26a14;--chem-bg:#fdeedd;--phys:#5a55c2;--phys-bg:#eceafa;
+    --subj:var(--deoxy-blue);--subj-bg:var(--accent-soft);
+  }
+  details.topic[id^="b"]{--subj:var(--bio);--subj-bg:var(--bio-bg);}
+  details.topic[id^="c"]{--subj:var(--chem);--subj-bg:var(--chem-bg);}
+  details.topic[id^="p"]{--subj:var(--phys);--subj-bg:var(--phys-bg);}
+  body{font-family:-apple-system,"SF Pro Text","PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Segoe UI",sans-serif;line-height:1.7;}
+  header{background:linear-gradient(180deg,#f3ecdb 0%,var(--paper) 100%);border-bottom:1px solid var(--line);}
+  h1{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;font-weight:800;font-size:2.3rem;letter-spacing:.01em;}
+  h1 .en{font-family:Georgia,serif;font-weight:400;}
+  h2{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;font-weight:800;font-size:1.5rem;}
+  h2 .en{font-family:Georgia,serif;}
+
+  /* sidebar */
+  .side-group{display:flex;align-items:center;gap:.4rem;font-size:.76rem;margin:1.1rem 0 .25rem .5rem;}
+  .side-group::before{content:"";width:9px;height:9px;border-radius:3px;background:var(--deoxy-blue);}
+  .side-group.g-b{color:var(--bio);} .side-group.g-b::before{background:var(--bio);}
+  .side-group.g-c{color:var(--chem);} .side-group.g-c::before{background:var(--chem);}
+  .side-group.g-p{color:var(--phys);} .side-group.g-p::before{background:var(--phys);}
+  .side-link{font-size:.88rem;border-left-width:3px;padding:.5rem .75rem;border-radius:0 8px 8px 0;}
+  .side-link[data-target^="b"]:hover{background:var(--bio-bg);}
+  .side-link[data-target^="c"]:hover{background:var(--chem-bg);}
+  .side-link[data-target^="p"]:hover{background:var(--phys-bg);}
+  .side-link[data-target^="b"].active{color:var(--bio);border-left-color:var(--bio);background:var(--bio-bg);}
+  .side-link[data-target^="c"].active{color:var(--chem);border-left-color:var(--chem);background:var(--chem-bg);}
+  .side-link[data-target^="p"].active{color:var(--phys);border-left-color:var(--phys);background:var(--phys-bg);}
+
+  /* chapter header: back to the original plain look */
+  details.topic{border-bottom:1px solid var(--line);margin-top:0;}
+  details.topic:first-of-type{border-top:1px solid var(--line);}
+  details.topic summary{padding:1.3rem .2rem;}
+  .sec-num{color:var(--oxy-red);font-family:Georgia,serif;font-size:.95rem;font-weight:700;}
+  .topic-body{padding:0 .2rem 2.2rem .2rem;}
+
+  /* cards */
+  .card{border-radius:14px;padding:1.2rem 1.4rem;box-shadow:0 1px 3px rgba(60,45,20,.06);margin-top:1.2rem;}
+  .card h3{font-size:1.05rem;}
+  dt{font-size:.97rem;} dt .zh{font-size:.88rem;} dd{font-size:.95rem;color:#4a423c;}
+  ul.compact li{font-size:.95rem;color:#4a423c;}
+  table{font-size:.92rem;} th{font-size:.8rem;color:#5c534e;background:#faf6ec;} td{padding:.55rem .6rem;}
+  .note{font-size:.93rem;} .model-answer p{font-size:.95rem;}
+  .tag{font-size:.72rem;}
+  .filter-bar,.tier-legend{border-radius:14px;}
+  @media (max-width:820px){ .card h3{flex-wrap:wrap;row-gap:.3rem;} .card h3 .tag{margin-left:0;} .side-group{white-space:nowrap;flex:none;margin:0 .3rem;} .side-link{white-space:nowrap;} .side-link{font-size:.9rem;} h1{font-size:1.8rem;} }
+
+  /* collapsible sidebar groups */
+  .side-group{cursor:pointer;user-select:none;border-radius:8px;padding:.35rem .5rem;margin-left:0;}
+  .side-group:hover{background:rgba(0,0,0,.04);}
+  .side-group::after{content:"▾";margin-left:auto;font-size:.8rem;transition:transform .15s;opacity:.7;}
+  aside.hide-b .side-link[data-target^="b"],aside.hide-c .side-link[data-target^="c"],aside.hide-p .side-link[data-target^="p"]{display:none;}
+  aside.hide-b .side-group.g-b::after,aside.hide-c .side-group.g-c::after,aside.hide-p .side-group.g-p::after{transform:rotate(-90deg);}
+  @media (max-width:820px){
+    .side-group::after{display:none;} .side-group{cursor:default;}
+    aside.hide-b .side-link[data-target^="b"],aside.hide-c .side-link[data-target^="c"],aside.hide-p .side-link[data-target^="p"]{display:block;}
+  }
   /* ===== teacher printing ===== */
-  #ws-open{position:fixed;right:14px;bottom:14px;z-index:900;background:#1d5a8c;color:#fff;border:0;border-radius:24px;padding:.6rem 1rem;font-weight:700;font-size:.9rem;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25);}
-  #ws-modal{display:none;position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.45);align-items:center;justify-content:center;}
+  #ws-open{position:fixed;right:14px;bottom:14px;z-index:900;background:#1d5a8c;color:#fff;border:0;border-radius:26px;padding:.65rem 1.1rem;font-weight:700;font-size:.92rem;cursor:pointer;box-shadow:0 3px 12px rgba(29,90,140,.4);}
+  #ws-open:hover{background:#174a74;}
+  #ws-modal{display:none;position:fixed;inset:0;z-index:1000;background:rgba(30,34,44,.55);align-items:center;justify-content:center;backdrop-filter:blur(2px);}
   #ws-modal.on{display:flex;}
-  .ws-box{background:#fffdf8;border-radius:12px;width:min(560px,94vw);max-height:90vh;display:flex;flex-direction:column;padding:1rem 1.1rem;box-shadow:0 8px 30px rgba(0,0,0,.3);}
-  .ws-head{display:flex;justify-content:space-between;align-items:center;font-size:1.05rem;}
-  .ws-head button{border:0;background:none;font-size:1.1rem;cursor:pointer;}
-  .ws-sub{font-size:.85rem;color:#6b6457;margin:.3rem 0 .5rem;}
-  .ws-quick{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.5rem;}
-  .ws-quick button{border:1px solid #cfc6b4;background:#fff;border-radius:6px;padding:.25rem .6rem;font-size:.82rem;cursor:pointer;}
-  .ws-list{overflow:auto;border:1px solid #e3dccb;border-radius:8px;padding:.3rem .6rem;min-height:120px;flex:1;background:#fff;}
-  .ws-grp{font-weight:700;color:#1d5a8c;margin:.5rem 0 .1rem;font-size:.85rem;}
-  .ws-row{display:flex;justify-content:space-between;align-items:center;font-size:.9rem;padding:.1rem 0;}
-  .ws-row i{color:#999;font-size:.78rem;}
-  .ws-star{border:0;background:none;cursor:pointer;font-size:1rem;}
-  .ws-opts{display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin:.6rem 0;font-size:.88rem;}
-  .ws-foot{display:flex;justify-content:space-between;align-items:center;}
-  #ws-go{background:#c0392b;color:#fff;border:0;border-radius:8px;padding:.5rem 1.1rem;font-weight:700;cursor:pointer;font-size:.95rem;}
+  .ws-box{background:#fffdf8;border-radius:16px;width:min(760px,95vw);max-height:92vh;display:flex;flex-direction:column;box-shadow:0 12px 40px rgba(0,0,0,.35);overflow:hidden;}
+  .ws-head{display:flex;justify-content:space-between;align-items:flex-start;padding:1rem 1.3rem .9rem;background:linear-gradient(135deg,#1d5a8c,#2f7fb5);color:#fff;}
+  .ws-title{font-size:1.25rem;font-weight:800;}
+  .ws-sub{font-size:.85rem;opacity:.88;margin-top:.15rem;}
+  .ws-head button{border:0;background:rgba(255,255,255,.18);color:#fff;width:32px;height:32px;border-radius:50%;font-size:1rem;cursor:pointer;}
+  .ws-head button:hover{background:rgba(255,255,255,.32);}
+  .ws-scroll{overflow:auto;padding:.9rem 1.3rem 1rem;flex:1;}
+  .ws-step{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1rem;margin:.3rem 0 .5rem;}
+  .ws-n{display:inline-flex;width:22px;height:22px;border-radius:50%;background:#1d5a8c;color:#fff;font-size:.78rem;align-items:center;justify-content:center;}
+  .ws-hint{font-weight:400;font-size:.8rem;color:#8a8272;}
+  .ws-quick{display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:.4rem;}
+  .ws-quick button{border:1px solid #d6cdb9;background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.82rem;cursor:pointer;}
+  .ws-quick button:hover{background:#f4efe3;}
+  .ws-grp{font-weight:800;font-size:.85rem;margin:.7rem 0 .35rem;padding-left:.55rem;border-left:4px solid #999;}
+  .ws-grp.ws-g-b{border-color:#3f9b5a;color:#2d7a43;}
+  .ws-grp.ws-g-c{border-color:#d9822b;color:#b3651a;}
+  .ws-grp.ws-g-p{border-color:#6a62c9;color:#4d45ad;}
+  .ws-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.4rem;}
+  .ws-chip{position:relative;display:flex;align-items:center;gap:.5rem;padding:.45rem 2rem .45rem .55rem;border:1.5px solid #e2dac8;border-radius:10px;background:#fff;cursor:pointer;font-size:.88rem;line-height:1.25;user-select:none;transition:background .1s,border-color .1s;}
+  .ws-chip:hover{border-color:#aaa08a;}
+  .ws-code{flex:none;min-width:2.3rem;text-align:center;font-weight:800;font-size:.78rem;border-radius:6px;padding:.15rem .3rem;background:#eee;}
+  .ws-g-b .ws-code{background:#e0f1e5;color:#2d7a43;} .ws-g-c .ws-code{background:#fbead4;color:#a9600f;} .ws-g-p .ws-code{background:#e6e4f8;color:#4d45ad;}
+  .ws-chip.done{background:#f6f4ee;color:#8a8272;}
+  .ws-chip.on{background:#e8f1fa;border-color:#1d5a8c;box-shadow:0 0 0 1px #1d5a8c inset;color:#12395a;font-weight:700;}
+  .ws-chip.on::before{content:"✓";position:absolute;right:.5rem;bottom:.15rem;font-size:.7rem;color:#1d5a8c;}
+  .ws-chip.mark{border-style:dashed;border-color:#e0a21a;}
+  .ws-auto{font-size:.65rem;background:#eee;color:#777;border-radius:4px;padding:0 .3rem;flex:none;}
+  .ws-star{position:absolute;right:.4rem;top:.3rem;font-size:.95rem;cursor:pointer;opacity:.55;padding:0 .1rem;}
+  .ws-star:hover{opacity:1;transform:scale(1.15);}
+  .ws-chip.mark .ws-star{opacity:1;}
+  .ws-opt{display:flex;align-items:center;gap:.7rem;margin:.45rem 0;flex-wrap:wrap;}
+  .ws-optl{width:3.6rem;font-weight:700;font-size:.88rem;color:#5b5446;}
+  .ws-seg{display:inline-flex;border:1.5px solid #cfc6b4;border-radius:9px;overflow:hidden;background:#fff;}
+  .ws-seg button{border:0;background:transparent;padding:.38rem .8rem;font-size:.85rem;cursor:pointer;border-right:1px solid #e3dccb;}
+  .ws-seg button:last-child{border-right:0;}
+  .ws-seg button.on{background:#1d5a8c;color:#fff;font-weight:700;}
+  .ws-switch{display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;font-size:.88rem;}
+  .ws-switch input{display:none;}
+  .ws-sl{width:38px;height:22px;border-radius:11px;background:#cfc6b4;position:relative;transition:background .15s;}
+  .ws-sl::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .15s;}
+  .ws-switch input:checked + .ws-sl{background:#2d9a5a;}
+  .ws-switch input:checked + .ws-sl::after{left:19px;}
+  .ws-foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem 1.3rem;border-top:1px solid #e8e0cd;background:#faf6ec;}
+  #ws-sum{font-size:.9rem;} #ws-sum b{color:#1d5a8c;}
+  .ws-pg{font-size:.78rem;color:#8a8272;margin-top:.1rem;}
+  #ws-go{background:#c0392b;color:#fff;border:0;border-radius:10px;padding:.7rem 1.4rem;font-weight:800;cursor:pointer;font-size:1rem;box-shadow:0 2px 8px rgba(192,57,43,.35);flex:none;}
+  #ws-go:hover{background:#a93226;}
+  @media(max-width:560px){.ws-foot{flex-direction:column;align-items:stretch;} .ws-optl{width:100%;}}
   #ws-print{display:none;}
   @media print{
     @page{size:A4;margin:14mm;}
@@ -400,7 +564,7 @@
 
 <div class="layout">
   <aside>
-    <div class="side-group">Biology 生物</div>
+    <div class="side-group g-b">Biology 生物</div>
     <a class="side-link active" href="#b1-jump" data-target="b1">B1 生命特征</a>
     <a class="side-link" href="#b2-jump" data-target="b2">B2 细胞</a>
     <a class="side-link" href="#b3-jump" data-target="b3">B3 物质进出细胞</a>
@@ -418,7 +582,7 @@
     <a class="side-link" href="#b15-jump" data-target="b15">B15 生物与环境</a>
     <a class="side-link" href="#b16-jump" data-target="b16">B16 生态影响</a>
 
-    <div class="side-group">Chemistry 化学</div>
+    <div class="side-group g-c">Chemistry 化学</div>
     <a class="side-link" href="#c1-jump" data-target="c1">C1 入门：物质与测量</a>
     <a class="side-link" href="#c2-jump" data-target="c2">C2 状态与粒子模型</a>
     <a class="side-link" href="#c3-jump" data-target="c3">C3 原子元素化合物</a>
@@ -432,7 +596,7 @@
     <a class="side-link" href="#c11-jump" data-target="c11">C11 电化学</a>
     <a class="side-link" href="#c12-jump" data-target="c12">C12 实验技巧</a>
 
-    <div class="side-group">Physics 物理</div>
+    <div class="side-group g-p">Physics 物理</div>
     <a class="side-link" href="#p1-jump" data-target="p1">P1 运动、力与能量</a>
     <a class="side-link" href="#p2-jump" data-target="p2">P2 热学</a>
     <a class="side-link" href="#p3-jump" data-target="p3">P3 波</a>
@@ -466,7 +630,7 @@
 
   <div class="card">
     <h3>MRS GREN 图解 Visual Summary<span class="tag bg">背景</span><span class="tag y8">Stage 7</span></h3>
-    <img src="../../shared/images/biology/mrs-gren.jpg" alt="MRS GREN 七大生命特征图解" style="width:100%;height:auto;border-radius:8px;margin-top:0.5rem;" />
+    <img src="../../shared/images/biology/mrs-gren.jpg" alt="MRS GREN 七大生命特征图解" style="width:auto;height:auto;max-width:100%;max-height:58vh;object-fit:contain;display:block;margin:.6rem auto;border-radius:8px;margin-top:0.5rem;" />
   </div>
 
   <div class="model-answer">
@@ -918,7 +1082,7 @@
 
   <div class="card">
     <h3>心脏结构图 Labelled Diagram<span class="tag core">Core</span><span class="tag igcse">IGCSE专属</span></h3>
-    <img src="../../shared/images/biology/heart-structure.jpg" alt="心脏结构与血流方向标注图 Heart structure and blood flow diagram" style="width:100%;height:auto;border-radius:8px;border:1px solid var(--line);display:block;">
+    <img src="../../shared/images/biology/heart-structure.jpg" alt="心脏结构与血流方向标注图 Heart structure and blood flow diagram" style="width:auto;height:auto;max-width:100%;max-height:58vh;object-fit:contain;display:block;margin:.6rem auto;border-radius:8px;border:1px solid var(--line);display:block;">
     <p style="margin-top:0.6rem;font-size:0.82rem;color:var(--ink-soft);">图中红色箭头 = 含氧血流向；蓝色箭头 = 缺氧血流向。图上"右侧"画在图的左边——这是解剖学的标准画法（面对着这颗心脏看过去）。</p>
   </div>
 
@@ -1023,7 +1187,7 @@
   </table>
 
   <figure style="margin:1.2rem 0;text-align:center;">
-    <img src="../../shared/images/biology/blood-vessels.jpg" alt="动脉/毛细血管/静脉 结构对比图" style="max-width:100%;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,0.08);" />
+    <img src="../../shared/images/biology/blood-vessels.jpg" alt="动脉/毛细血管/静脉 结构对比图" style="width:auto;height:auto;max-width:100%;max-height:58vh;object-fit:contain;display:block;margin:.6rem auto;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,0.08);" />
     <figcaption style="font-size:0.8rem;color:var(--ink-soft,#777);margin-top:0.4rem;">动脉 Artery → 毛细血管 Capillaries → 静脉 Vein</figcaption>
   </figure>
 
@@ -1166,7 +1330,7 @@
 
   <div class="card">
     <h3>呼吸系统结构图 Respiratory System Diagram<span class="tag bg">背景</span><span class="tag y8">Stage 8</span></h3>
-    <img src="../../shared/images/biology/respiratory-system.jpg" alt="呼吸系统结构图" style="width:100%;height:auto;border-radius:8px;margin-top:0.5rem;" />
+    <img src="../../shared/images/biology/respiratory-system.jpg" alt="呼吸系统结构图" style="width:auto;height:auto;max-width:100%;max-height:58vh;object-fit:contain;display:block;margin:.6rem auto;border-radius:8px;margin-top:0.5rem;" />
     <p style="margin:0.6rem 0 0 0;font-size:0.85rem;color:var(--ink-soft);">从鼻腔到肺泡的完整气体通路：鼻腔（Nasal cavity）→ 喉（Larynx）→ 气管（Trachea）→ 支气管（Bronchus）→ 细支气管（Bronchiole）→ 肺泡（Alveoli，气体交换的部位），肺泡周围包裹着毛细血管（Capillaries）。</p>
   </div>
 
@@ -2225,7 +2389,7 @@
 
   <div class="card red" data-ix="balance">
     <h3>互动：配平挑战 Balance it!<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
-    <p style="margin:0 0 .4rem;font-size:.92rem;color:var(--ink-soft);">点 <b>+ / −</b> 改<b>系数</b>（前面的大数字），看粒子图和原子数量表怎么变。左右两边每种原子的数量都相等，就配平了。注意：<b>只能改系数，不能改下标</b>。</p>
+    <p style="margin:0 0 .4rem;font-size:.92rem;color:var(--ink-soft);">配平 = 让<b>左右两边每种原子的个数一样多</b>。只能改前面的<b>份数（系数）</b>，不能改化学式里的小数字（下标）。</p>
     <div class="ix-body"></div>
   </div>
 
@@ -3539,9 +3703,12 @@
   /* 3. Balancing challenge */
   var COL={H:['#fff','#444',8],O:['#e8604f','#a83a2c',12],C:['#6b7380','#3d434d',14],Mg:['#c3ccd6','#6c7785',13],N:['#5b8fd6','#2f5c9c',12],Fe:['#c98b4b','#8a5a26',14]};
   var LAY={H2:[['H',-7,0],['H',7,0]],O2:[['O',-10,0],['O',10,0]],H2O:[['O',0,5],['H',-14,-8],['H',14,-8]],Mg:[['Mg',0,0]],MgO:[['Mg',-11,0],['O',12,0]],C:[['C',0,0]],CO2:[['O',-24,0],['C',0,0],['O',24,0]],CH4:[['C',0,0],['H',-16,-12],['H',16,-12],['H',-16,12],['H',16,12]],N2:[['N',-10,0],['N',10,0]],NH3:[['N',0,4],['H',-15,-8],['H',15,-8],['H',0,18]],Fe:[['Fe',0,0]],Fe2O3:[['Fe',-14,-4],['Fe',14,-4],['O',-18,14],['O',0,18],['O',18,14]]};
-  function molSvg(k){
-    var s='<svg viewBox="-40 -26 80 52" width="64" height="42">';
-    LAY[k].forEach(function(a){var c=COL[a[0]];s+='<circle cx="'+a[1]+'" cy="'+a[2]+'" r="'+c[2]+'" fill="'+c[0]+'" stroke="'+c[1]+'" stroke-width="1.5"/>';});
+  function molSvg(k,sc){
+    sc=sc||2.2;var L=LAY[k],x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+    L.forEach(function(a){var r=COL[a[0]][2];x0=Math.min(x0,a[1]-r);x1=Math.max(x1,a[1]+r);y0=Math.min(y0,a[2]-r);y1=Math.max(y1,a[2]+r);});
+    x0-=3;y0-=3;x1+=3;y1+=3;
+    var s='<svg viewBox="'+x0+' '+y0+' '+(x1-x0)+' '+(y1-y0)+'" width="'+Math.round((x1-x0)*sc)+'" height="'+Math.round((y1-y0)*sc)+'">';
+    L.forEach(function(a){var c=COL[a[0]];s+='<circle cx="'+a[1]+'" cy="'+a[2]+'" r="'+c[2]+'" fill="'+c[0]+'" stroke="'+c[1]+'" stroke-width="1.2"/><text x="'+a[1]+'" y="'+(a[2]+(a[0]==='H'?3.6:4.4))+'" text-anchor="middle" font-size="'+(a[0]==='H'?10:12)+'" font-weight="800" fill="'+(a[0]==='H'?'#222':'#fff')+'">'+a[0]+'</text>';});
     return s+'</svg>';
   }
   var RX=[
@@ -3558,50 +3725,75 @@
     var tabs=el('div','ix-row'),stage=el('div');body.appendChild(tabs);body.appendChild(stage);
     RX.forEach(function(r,k){var b=el('button','ix-btn',r.n);b.onclick=function(){cur=k;load();};tabs.appendChild(b);r.btn=b;});
     function load(){co=RX[cur].L.concat(RX[cur].R).map(function(){return 1;});RX.forEach(function(r,k){r.btn.className='ix-btn'+(k===cur?' on':'');});render();}
+    var hintK=-1;
+    function diffs(c,sp,nl){var els={},D=0;sp.forEach(function(s2){Object.keys(s2[2]).forEach(function(e){els[e]=1;});});
+      Object.keys(els).forEach(function(e){var L=0,R=0;sp.forEach(function(s2,k){var n=(s2[2][e]||0)*c[k];if(k<nl)L+=n;else R+=n;});D+=Math.abs(L-R);});return D;}
     function render(){
       var r=RX[cur],sp=r.L.concat(r.R),nl=r.L.length;
       stage.innerHTML='';
+      var how=el('div','bl-how','<b>怎么玩：</b>① 数一数每种原子，左右各有几个　② 哪边少，就点 <b>▲</b> 增加那个物质的<b>份数（系数）</b>　③ 左右一样多就成功');
+      stage.appendChild(how);
       if(r.tip)stage.appendChild(el('div','note green',r.tip));
-      var box=el('div','ix-box');
-      var line=el('div','ix-species');
-      sp.forEach(function(s,k){
-        if(k===nl){line.appendChild(el('span','','→'));}
-        else if(k>0){line.appendChild(el('span','','+'));}
-        var w=el('span','ix-sp');
-        var m=el('button','','−'),p=el('button','','+'),n=el('b','n',co[k]);
-        m.onclick=function(){if(co[k]>0){co[k]--;render();}};p.onclick=function(){if(co[k]<9){co[k]++;render();}};
-        w.appendChild(m);w.appendChild(n);w.appendChild(p);w.appendChild(el('span','','<b>'+s[1]+'</b>'));line.appendChild(w);
+      // equation with molecules under each substance
+      var eq=el('div','bl-eq');
+      sp.forEach(function(s2,k){
+        var grp=el('div','bl-grp');
+        if(k===nl)grp.appendChild(el('div','bl-op','→'));else if(k>0)grp.appendChild(el('div','bl-op','+'));
+        var c=el('div','bl-sp'),up=el('button','bl-b'+(k===hintK?' hint':''),'▲'),dn=el('button','bl-b','▼'),n=el('div','bl-n',String(co[k])),f=el('div','bl-f',s2[1]);
+        up.title='多 1 份';dn.title='少 1 份';
+        up.onclick=function(){hintK=-1;if(co[k]<9){co[k]++;render();}};dn.onclick=function(){hintK=-1;if(co[k]>0){co[k]--;render();}};
+        var mol=el('div','bl-mc');
+        for(var j=0;j<co[k];j++)mol.insertAdjacentHTML('beforeend','<div class="bl-m">'+molSvg(s2[0])+'</div>');
+        if(!co[k])mol.appendChild(el('span','bl-empty','（没有）'));
+        var head=el('div','bl-head'),ctl=el('div','bl-ctl');ctl.appendChild(up);ctl.appendChild(dn);head.appendChild(ctl);head.appendChild(n);head.appendChild(f);c.appendChild(head);c.appendChild(mol);grp.appendChild(c);eq.appendChild(grp);
       });
-      box.appendChild(line);stage.appendChild(box);
-      // particles
-      var pr=el('div','ix-box'),cols=el('div','ix-row');
-      [['反应物 reactants',0,nl],['生成物 products',nl,sp.length]].forEach(function(g){
-        var c=el('div','');c.style.flex='1';c.style.minWidth='200px';c.appendChild(el('div','',' <b>'+g[0]+'</b>'));
-        var m=el('div','ix-mols');
-        for(var k=g[1];k<g[2];k++){for(var j=0;j<co[k];j++)m.insertAdjacentHTML('beforeend',molSvg(sp[k][0]));}
-        c.appendChild(m);cols.appendChild(c);
-      });
-      pr.appendChild(cols);stage.appendChild(pr);
-      // atom counts
-      var els={};sp.forEach(function(s,k){Object.keys(s[2]).forEach(function(e){els[e]=1;});});
-      var tb='<table class="ix-cnt"><tr><th>原子</th><th>左边</th><th>右边</th><th></th></tr>',all=true;
+      stage.appendChild(eq);
+      // counting table
+      var els={};sp.forEach(function(s2){Object.keys(s2[2]).forEach(function(e){els[e]=1;});});
+      var all=true,rows='';
       Object.keys(els).forEach(function(e){
-        var L=0,R=0;sp.forEach(function(s,k){var c=(s[2][e]||0)*co[k];if(k<nl)L+=c;else R+=c;});
+        var L=0,R=0;sp.forEach(function(s2,k){var c2=(s2[2][e]||0)*co[k];if(k<nl)L+=c2;else R+=c2;});
         var ok=L===R;if(!ok)all=false;
-        tb+='<tr><td><b>'+e+'</b></td><td>'+L+'</td><td>'+R+'</td><td class="'+(ok?'ok':'no')+'">'+(ok?'✓':'✗')+'</td></tr>';
+        var col=COL[e]?COL[e][0]:'#999',tc=(e==='H')?'#222':'#fff';
+        var chip='<span class="bl-at" style="background:'+col+';color:'+tc+'">'+e+'</span>';
+        var msg=ok?'一样多 ✓':(L<R?'左边少了 '+(R-L)+' 个':'右边少了 '+(L-R)+' 个');
+        rows+='<div class="bl-row '+(ok?'ok':'no')+'">'+chip+'<span class="bl-side">左边 <b>'+L+'</b> 个</span><span class="bl-side">右边 <b>'+R+'</b> 个</span><span class="bl-msg">'+msg+'</span></div>';
       });
-      stage.appendChild(el('div','',tb+'</table>'));
-      var zero=co.some(function(c){return c===0;});
-      var g=co.reduce(function(a,b){return gcd(a,b);},0);
-      var fb=el('div','ix-fb');
-      if(zero){fb.className+=' no';fb.innerHTML='每种物质至少要有 1 个，不能是 0。';}
-      else if(all&&g===1){fb.className+=' ok';fb.innerHTML='<b>配平成功！✓</b> 方程式：'+sp.map(function(s,k){return (k===nl?' → ':k>0?' + ':'')+(co[k]>1?co[k]:'')+s[1];}).join('')+'<br>每种原子左右两边数量相等，而且系数是最简整数比。';}
+      var cnt=el('div','bl-cntbox'+(all?' ok':''));
+      cnt.innerHTML='<div class="bl-bt">📊 数一数：每种原子，左右各有几个？</div>'+rows;
+      stage.appendChild(cnt);
+      var zero=co.some(function(c2){return c2===0;});
+      var g=co.reduce(function(a2,b2){return gcd(a2,b2);},0);
+      var fb=el('div','ix-fb bl-fb');
+      if(zero){fb.className+=' no';fb.innerHTML='每种物质至少要有 1 份，不能是 0。';}
+      else if(all&&g===1){fb.className+=' ok';fb.innerHTML='🎉 <b>配平成功！</b>方程式：<b class="bl-ans">'+sp.map(function(s2,k){return (k===nl?' → ':k>0?' + ':'')+(co[k]>1?co[k]:'')+s2[1];}).join('')+'</b><br><span style="font-size:.88rem;">想一想：为什么不能靠改下标（例如把 H₂O 改成 H₂O₂）来配平？</span>';}
       else if(all){fb.className+=' no';fb.innerHTML='数量是相等了，但系数还能<b>同时除以 '+g+'</b> 化简，请用最小的整数。';}
-      else{fb.className+=' no';fb.innerHTML='还没有配平。看看上面哪个原子的左右数量不一样，调整<b>它所在物质的系数</b>（只能改系数，不能改下标）。';}
+      else{fb.className+=' no';fb.innerHTML='还没配平。看上面<b>红色</b>的那一行，哪边少，就给含有这种原子的物质加 1 份。<br><span style="font-size:.88rem;">不会？点下面的 💡 提示。</span>';}
       stage.appendChild(fb);
-      var row=el('div','ix-row'),rs=el('button','ix-btn','重置'),sh=el('button','ix-btn','看答案');
-      rs.onclick=load;sh.onclick=function(){co=RX[cur].ans.slice();render();};
-      row.appendChild(rs);row.appendChild(sh);stage.appendChild(row);
+      var row=el('div','ix-row'),hb=el('button','ix-btn','💡 提示一步'),rs=el('button','ix-btn','🔄 重置'),sh=el('button','ix-btn','👀 看答案');
+      hb.onclick=function(){
+        var ans=RX[cur].ans,cand=[];
+        co.forEach(function(v,k){if(v<ans[k])cand.push([k,1]);else if(v>ans[k])cand.push([k,-1]);});
+        if(!cand.length){hintK=-1;render();return;}
+        // prefer a substance that contains the first unbalanced atom on the side that has too few
+        var pick=cand[0],why='';
+        for(var e in els){
+          var L=0,R=0;sp.forEach(function(s2,k){var c2=(s2[2][e]||0)*co[k];if(k<nl)L+=c2;else R+=c2;});
+          if(L!==R){
+            var lack=L<R?'左':'右';
+            var hit=cand.filter(function(x){var inL=x[0]<nl;return x[1]>0&&((L<R)===inL)&&sp[x[0]][2][e];});
+            if(hit.length){pick=hit[0];why='看 <b>'+e+'</b>：'+lack+'边比另一边少，所以给<b>'+sp[pick[0]][1]+'</b>多加 1 份。';}
+            else why='看 <b>'+e+'</b>：左右不一样，调整'+(pick[1]>0?'<b>'+sp[pick[0]][1]+'</b>多加 1 份':'<b>'+sp[pick[0]][1]+'</b>少 1 份')+'。';
+            break;
+          }
+        }
+        hintK=pick[0];render();
+        var bx=stage.querySelectorAll('.bl-sp')[pick[0]];
+        if(bx){bx.querySelectorAll('.bl-b')[pick[1]>0?0:1].classList.add('hint');}
+        var fb2=stage.querySelector('.bl-fb');if(fb2&&why)fb2.innerHTML='💡 '+why+'（发光的按钮就是要点的）';
+      };
+      rs.onclick=function(){hintK=-1;load();};sh.onclick=function(){hintK=-1;co=RX[cur].ans.slice();render();};
+      row.appendChild(hb);row.appendChild(rs);row.appendChild(sh);stage.appendChild(row);
     }
     load();
   }
@@ -3789,33 +3981,53 @@
   var SUBD='₀₁₂₃₄₅₆₇₈₉';
   function sub(n){return String(n).split('').map(function(c){return SUBD[+c];}).join('');}
   function gcd(a,b){return b?gcd(b,a%b):a;}
-  function initFormula(root){
-    var body=$('.ix-body',root),sc=el('select'),sa=el('select'),out=el('div');
-    CAT.forEach(function(c,i){var o=el('option');o.value=i;o.textContent=c[1]+'  '+c[3];sc.appendChild(o);});
-    ANI.forEach(function(c,i){var o=el('option');o.value=i;o.textContent=c[1]+'  '+c[3];sa.appendChild(o);});
-    sc.value=3;sa.value=0;
-    var row=el('div','ix-row');
-    var l1=el('span','','阳离子（带正电）：'),l2=el('span','','　阴离子（带负电）：');
-    row.appendChild(l1);row.appendChild(sc);row.appendChild(l2);row.appendChild(sa);
-    body.appendChild(row);body.appendChild(out);
+  function initFormula(root){ function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+    var body=$('.ix-body',root),ci=3,ai=0,tick=0;
+    var hint=el('div','fx-hint','👇 点一点下面的离子，看化学式怎么"交叉"出来');
+    var rowC=el('div','fx-row'),rowA=el('div','fx-row'),stage=el('div','fx-stage');
+    function palette(arr,which,cls){
+      var wrap=el('div','fx-pal');
+      wrap.appendChild(el('div','fx-pl '+cls,which==='c'?'① 选一个阳离子（带正电 ＋）':'② 选一个阴离子（带负电 －）'));
+      var row=el('div','fx-row');
+      arr.forEach(function(x,i){
+        var b=el('button','fx-tile '+cls);b.type='button';
+        b.innerHTML='<span class="fx-sym">'+x[1]+'</span><span class="fx-nm">'+x[3]+'</span>';
+        b.onclick=function(){if(which==='c')ci=i;else ai=i;tick++;draw();};
+        x.btn=b;row.appendChild(b);
+      });
+      wrap.appendChild(row);return wrap;
+    }
+    body.appendChild(hint);
+    body.appendChild(palette(CAT,'c','pos'));
+    body.appendChild(palette(ANI,'a','neg'));
+    body.appendChild(stage);
     function part(sym,n,poly){if(n===1)return sym;return (poly?'('+sym+')':sym)+sub(n);}
+    function dots(n,cls,lab){var h='';for(var i=0;i<n;i++)h+='<span class="fx-dot '+cls+'">'+lab+'</span>';return h;}
     function draw(){
-      var c=CAT[+sc.value],a=ANI[+sa.value],q1=c[2],q2=a[2],g=gcd(q1,q2),nc=q2/g,na=q1/g,f,name;
-      if(c[0]==='H'&&a[0]==='OH'){f='H₂O';name='water 水';nc=2;na=1;}
+      CAT.forEach(function(x,i){x.btn.classList.toggle('sel',i===ci);});
+      ANI.forEach(function(x,i){x.btn.classList.toggle('sel',i===ai);});
+      var c=CAT[ci],a=ANI[ai],q1=c[2],q2=a[2],g=gcd(q1,q2),nc=q2/g,na=q1/g,f,name,special=(c[0]==='H'&&a[0]==='OH');
+      if(special){f='H₂O';name='water 水';nc=1;na=1;}
       else{f=part(c[0],nc,c[4])+part(a[0],na,a[4]);
         name=c[0]==='H'?({'Cl':'hydrochloric acid 盐酸','Br':'hydrobromic acid 氢溴酸','NO₃':'nitric acid 硝酸','SO₄':'sulfuric acid 硫酸','CO₃':'carbonic acid 碳酸','S':'hydrogen sulfide 硫化氢','O':'water 水'}[a[0]]):c[3]+' '+a[3];}
-      var tot1=nc*q1,tot2=na*q2;
-      out.className='ix-box';
-      out.innerHTML=
-       '<div style="line-height:2;">'+
-       '<div><b>① 写出两种离子的电荷数：</b>'+c[1]+'（电荷数 <b style="color:#c0392b">'+q1+'</b>），'+a[1]+'（电荷数 <b style="color:#2c5f7c">'+q2+'</b>）</div>'+
-       '<div><b>② 交叉：</b>阳离子的电荷数 <b style="color:#c0392b">'+q1+'</b> 变成阴离子的个数，阴离子的电荷数 <b style="color:#2c5f7c">'+q2+'</b> 变成阳离子的个数'+(g>1?'，再<b>约分</b>（同时除以 '+g+'）':'')+'。<br>'+
-       '　阳离子需要 <b>'+nc+'</b> 个，阴离子需要 <b>'+na+'</b> 个。'+(c[0]==='H'&&a[0]==='OH'?'（H⁺ + OH⁻ 合起来写成 H₂O）':'')+'</div>'+
-       '<div><b>③ 写化学式：</b>个数是 1 不写；<b>原子团</b>（如 SO₄、OH）需要不止 1 个时，要加<b>括号</b>。</div>'+
-       '<div style="font-size:1.6rem;margin-top:.2rem;">化学式：<b>'+f+'</b>　<span style="font-size:1rem;color:var(--ink-soft);">'+name+'</span></div>'+
-       '<div style="font-size:.88rem;color:var(--ink-soft);">检查：总正电荷 '+nc+'×(+'+q1+') = +'+tot1+'；总负电荷 '+na+'×(−'+q2+') = −'+tot2+'；加起来 = 0 ✓（化合物整体不带电）</div></div>';
+      var cs=c[0],as_=a[4]?'('+a[0]+')':a[0],cd=c[4]?'('+c[0]+')':c[0];
+      var svg='<svg viewBox="0 0 440 190" class="fx-svg'+(tick?' go':'')+'">'+
+        '<text x="110" y="52" class="fx-big">'+esc(cd)+'</text><text x="'+(110+8*cd.length+22)+'" y="30" class="fx-chg pos">'+q1+'<tspan class="fx-sgn">+</tspan></text>'+
+        '<text x="300" y="52" class="fx-big">'+esc(as_)+'</text><text x="'+(300+8*as_.length+22)+'" y="30" class="fx-chg neg">'+q2+'<tspan class="fx-sgn">−</tspan></text>'+
+        '<text x="110" y="170" class="fx-big">'+esc(cd)+'</text><text x="'+(110+8*cd.length+24)+'" y="182" class="fx-chg neg">'+q2+'</text>'+
+        '<text x="300" y="170" class="fx-big">'+esc(as_)+'</text><text x="'+(300+8*as_.length+24)+'" y="182" class="fx-chg pos">'+q1+'</text>'+
+        '<line class="fx-l pos" x1="'+(110+8*cd.length+30)+'" y1="40" x2="'+(300+8*as_.length+22)+'" y2="160"/>'+
+        '<line class="fx-l neg" x1="'+(300+8*as_.length+30)+'" y1="40" x2="'+(110+8*cd.length+22)+'" y2="160"/>'+
+        '<text x="14" y="52" class="fx-lab">离子</text><text x="14" y="170" class="fx-lab">交叉后</text></svg>';
+      var note=special?'<div class="note">H⁺ 和 OH⁻ 合起来就是 <b>H₂O</b>（水）。</div>':
+        (g>1?'<div class="fx-step">交叉得到的两个数（'+q2+' 和 '+q1+'）还能<b>约分</b>：同时除以 <b>'+g+'</b>，得到 <b>'+nc+' : '+na+'</b>。</div>':'<div class="fx-step">数字 1 不用写；<b>原子团</b>（如 SO₄、OH）的个数大于 1 时要<b>加括号</b>。</div>');
+      stage.innerHTML=
+        '<div class="fx-title">交叉法：把对方的<b>电荷数</b>，变成自己的<b>个数</b></div>'+svg+note+
+        '<div class="fx-result"><span class="fx-eq">化学式</span><span class="fx-formula">'+f+'</span><span class="fx-name">'+name+'</span></div>'+
+        '<div class="fx-pic"><div class="fx-pg">'+dots(nc,'pos',c[0])+'</div><span class="fx-plus">＋</span><div class="fx-pg">'+dots(na,'neg',a[0])+'</div></div>'+
+        '<div class="fx-chk">检查电荷：'+nc+' × (+'+q1+') = <b class="pos">+'+(nc*q1)+'</b>　　'+na+' × (−'+q2+') = <b class="neg">−'+(na*q2)+'</b>　→　加起来 = <b>0</b> ✓（化合物整体不带电）</div>';
     }
-    sc.onchange=sa.onchange=draw;draw();
+    draw();
   }
   function boot(){
     document.querySelectorAll('[data-ix]').forEach(function(r){
@@ -3963,42 +4175,72 @@ c12:{lo:"Choose a suitable separation method and interpret a chromatogram.",q:[
   function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
   function lsGet(k){try{return localStorage.getItem(k);}catch(e){return null;}}
   function lsSet(k,v){try{localStorage.setItem(k,v);}catch(e){}}
-  var links=$$('aside .side-link'),CH=links.map(function(a){return {id:a.getAttribute('data-target'),name:a.textContent.trim()};});
+  var links=$$('aside .side-link'),CH=links.map(function(a){var t=a.textContent.trim(),k=t.indexOf(' ');return {id:a.getAttribute('data-target'),code:t.slice(0,k),name:t.slice(k+1)};});
   if(!CH.length)return;
-  var wsY=0,sel={},taught=lsGet('wsTaught')||'';
+  var IDX={};CH.forEach(function(c,i){IDX[c.id]=i;});
+  var wsY=0,sel={},taught=lsGet('wsTaught')||'',opt={v:'full',lang:'zh'};
   try{sel=JSON.parse(lsGet('wsSel')||'{}');}catch(e){sel={};}
+  try{var o=JSON.parse(lsGet('wsOpt')||'{}');if(o.v)opt.v=o.v;if(o.lang)opt.lang=o.lang;}catch(e){}
 
   var btn=document.createElement('button');btn.id='ws-open';btn.type='button';btn.innerHTML='🖨 备课打印';document.body.appendChild(btn);
+  function seg(key,items){return '<div class="ws-seg" data-seg="'+key+'">'+items.map(function(x){return '<button type="button" data-val="'+x[0]+'">'+x[1]+'</button>';}).join('')+'</div>';}
   var m=document.createElement('div');m.id='ws-modal';m.innerHTML=
-   '<div class="ws-box"><div class="ws-head"><b>🖨 备课打印：讲义与练习</b><button type="button" id="ws-x">✕</button></div>'+
-   '<p class="ws-sub">勾选今天要讲的章节，一键打印「词汇 + 练习题」。点 ⭐ 记录"讲到这里"，下次可直接选下一章。</p>'+
-   '<div class="ws-quick"><button type="button" id="ws-cur">选当前阅读的章节</button><button type="button" id="ws-next">选"讲到"之后的下一章</button><button type="button" id="ws-none">全部取消</button></div>'+
-   '<div class="ws-list" id="ws-list"></div>'+
-   '<div class="ws-opts"><label>词汇：<select id="ws-vmode"><option value="full">完整词汇表（英文＋中文）</option><option value="en">默写英文（中文给出）</option><option value="zh">默写中文（英文给出）</option><option value="none">不要词汇</option></select></label>'+
-   '<label><input type="checkbox" id="ws-q" checked> 练习题</label><label>语言：<select id="ws-lang"><option value="zh">中文</option><option value="en">English only</option><option value="both">中英对照</option></select></label><label><input type="checkbox" id="ws-ans"> 另附参考答案（教师版）</label></div>'+
-   '<div class="ws-foot"><span id="ws-sum"></span><button type="button" id="ws-go">打印 / 存为 PDF</button></div></div>';
+   '<div class="ws-box">'+
+   '<div class="ws-head"><div><div class="ws-title">🖨 备课打印</div><div class="ws-sub">选好今天的章节，一键生成「词汇 + 练习」讲义</div></div><button type="button" id="ws-x" aria-label="关闭">✕</button></div>'+
+   '<div class="ws-scroll">'+
+   '<div class="ws-step"><span class="ws-n">1</span>选章节<span class="ws-hint">点章节选中；点 ⭐ 记录"讲到这里"</span></div>'+
+   '<div class="ws-quick"><button type="button" id="ws-cur">📍 当前阅读的章节</button><button type="button" id="ws-next">➡️ 讲到之后的下一章</button><button type="button" id="ws-none">清空</button></div>'+
+   '<div id="ws-list"></div>'+
+   '<div class="ws-step"><span class="ws-n">2</span>打印内容</div>'+
+   '<div class="ws-opt"><div class="ws-optl">词汇</div>'+seg('v',[['full','完整'],['en','默写英文'],['zh','默写中文'],['none','不要']])+'</div>'+
+   '<div class="ws-opt"><div class="ws-optl">练习题</div>'+seg('lang',[['zh','中文'],['en','English'],['both','中英对照'],['none','不要']])+'</div>'+
+   '<div class="ws-opt"><div class="ws-optl">教师版</div><label class="ws-switch"><input type="checkbox" id="ws-ans"><span class="ws-sl"></span><span class="ws-swt">另附一页参考答案</span></label></div>'+
+   '</div>'+
+   '<div class="ws-foot"><div id="ws-sum"></div><button type="button" id="ws-go">打印 / 存为 PDF</button></div></div>';
   document.body.appendChild(m);
   var list=$('#ws-list',m),grp='';
+  var GN={b:['生物 Biology','b'],c:['化学 Chemistry','c'],p:['物理 Physics','p']},grid=null;
   CH.forEach(function(c){
-    var g=c.id.charAt(0),gn={b:'生物 Biology',c:'化学 Chemistry',p:'物理 Physics'}[g];
-    if(g!==grp){grp=g;var h=document.createElement('div');h.className='ws-grp';h.textContent=gn;list.appendChild(h);}
-    var d=document.createElement('div');d.className='ws-row';d.innerHTML='<label><input type="checkbox" data-id="'+c.id+'"> '+esc(c.name)+(WS_DATA[c.id]?'':' <i>（自动提取）</i>')+'</label><button type="button" class="ws-star" data-star="'+c.id+'" title="记录：讲到这里">☆</button>';
-    list.appendChild(d);
+    var g=c.id.charAt(0);
+    if(g!==grp){grp=g;var h=document.createElement('div');h.className='ws-grp ws-g-'+g;h.textContent=GN[g][0];list.appendChild(h);grid=document.createElement('div');grid.className='ws-grid';list.appendChild(grid);}
+    var d=document.createElement('div');d.className='ws-chip ws-g-'+g;d.setAttribute('data-id',c.id);d.tabIndex=0;
+    d.innerHTML='<span class="ws-code">'+esc(c.code)+'</span><span class="ws-cn">'+esc(c.name)+'</span>'+(WS_DATA[c.id]?'':'<span class="ws-auto" title="题目和词汇由笔记自动提取，数量较少">自动</span>')+'<span class="ws-star" data-star="'+c.id+'" title="记录：讲到这里">☆</span>';
+    grid.appendChild(d);
   });
-  function paint(){
-    $$('input[data-id]',list).forEach(function(i){i.checked=!!sel[i.getAttribute('data-id')];});
-    $$('.ws-star',list).forEach(function(b){var on=b.getAttribute('data-star')===taught;b.textContent=on?'⭐':'☆';b.title=on?'你上次讲到这里':'记录：讲到这里';});
-    var n=Object.keys(sel).filter(function(k){return sel[k];}).length;$('#ws-sum').textContent='已选 '+n+' 章';
-    lsSet('wsSel',JSON.stringify(sel));
+  function counts(){
+    var n=0,v=0,q=0;
+    CH.forEach(function(c){if(!sel[c.id])return;n++;var D=WS_DATA[c.id]||{};v+=(D.v||autoVocab(c.id)).length;q+=(D.q||autoQ(c.id)).length;});
+    return [n,v,q];
   }
-  list.addEventListener('change',function(e){var i=e.target;if(i.getAttribute('data-id')){sel[i.getAttribute('data-id')]=i.checked;paint();}});
-  list.addEventListener('click',function(e){var s=e.target.getAttribute&&e.target.getAttribute('data-star');if(s){taught=(taught===s?'':s);lsSet('wsTaught',taught);paint();}});
+  function paint(){
+    var ti=taught?IDX[taught]:-1;
+    $$('.ws-chip',list).forEach(function(d){
+      var id=d.getAttribute('data-id'),i=IDX[id];
+      d.classList.toggle('on',!!sel[id]);d.classList.toggle('done',ti>=0&&i<=ti);d.classList.toggle('mark',id===taught);
+      var st=$('.ws-star',d);st.textContent=id===taught?'⭐':(ti>=0&&i<ti?'✓':'☆');st.title=id===taught?'你上次讲到这里（再点一次取消）':'记录：讲到这里';
+    });
+    $$('.ws-seg',m).forEach(function(sg){var k=sg.getAttribute('data-seg');$$('button',sg).forEach(function(b){b.classList.toggle('on',b.getAttribute('data-val')===opt[k]);});});
+    var c=counts(),parts=['已选 <b>'+c[0]+'</b> 章'];
+    if(opt.v!=='none')parts.push('词汇 <b>'+c[1]+'</b> 个');
+    if(opt.lang!=='none')parts.push('练习 <b>'+c[2]+'</b> 题');
+    $('#ws-sum').innerHTML=parts.join(' · ')+(c[0]?'<div class="ws-pg">约 '+(c[0]+($('#ws-ans').checked?1:0))+' 页 A4</div>':'<div class="ws-pg">还没有选章节</div>');
+    lsSet('wsSel',JSON.stringify(sel));lsSet('wsOpt',JSON.stringify(opt));
+  }
+  list.addEventListener('click',function(e){
+    var st=e.target.closest&&e.target.closest('.ws-star');
+    if(st){var s=st.getAttribute('data-star');taught=(taught===s?'':s);lsSet('wsTaught',taught);paint();return;}
+    var ch=e.target.closest&&e.target.closest('.ws-chip');if(ch){var id=ch.getAttribute('data-id');sel[id]=!sel[id];paint();}
+  });
+  list.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('ws-chip')){e.preventDefault();var id=e.target.getAttribute('data-id');sel[id]=!sel[id];paint();}});
+  m.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.ws-seg button');if(b){opt[b.parentNode.getAttribute('data-seg')]=b.getAttribute('data-val');paint();}});
+  $('#ws-ans').onchange=paint;
   $('#ws-cur').onclick=function(){var a=$('aside .side-link.active');if(a){sel={};sel[a.getAttribute('data-target')]=true;paint();}};
-  $('#ws-next').onclick=function(){var k=CH.map(function(c){return c.id;}).indexOf(taught);var nx=CH[k+1];if(k<0)nx=CH[0];if(nx){sel={};sel[nx.id]=true;paint();}};
+  $('#ws-next').onclick=function(){var k=taught?IDX[taught]:-1,nx=CH[k+1];if(nx){sel={};sel[nx.id]=true;paint();var el=$('.ws-chip[data-id="'+nx.id+'"]',list);if(el&&el.scrollIntoView)el.scrollIntoView({block:'center'});}};
   $('#ws-none').onclick=function(){sel={};paint();};
-  btn.onclick=function(){m.className='on';paint();var a=$('aside .side-link.active');if(a&&!Object.keys(sel).some(function(k){return sel[k];})){sel[a.getAttribute('data-target')]=true;paint();}};
+  btn.onclick=function(){m.className='on';var a=$('aside .side-link.active');if(a&&!Object.keys(sel).some(function(k){return sel[k];})){sel[a.getAttribute('data-target')]=true;}paint();};
   $('#ws-x').onclick=function(){m.className='';};
   m.addEventListener('click',function(e){if(e.target===m)m.className='';});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')m.className='';});
 
   function autoVocab(id){
     var root=document.getElementById(id),out=[],seen={};if(!root)return out;
@@ -4024,7 +4266,7 @@ c12:{lo:"Choose a suitable separation method and interpret a chromatogram.",q:[
     return out;
   }
   function build(){
-    var lang=$('#ws-lang').value,vm=$('#ws-vmode').value,wantQ=$('#ws-q').checked,wantA=$('#ws-ans').checked;
+    var lang=opt.lang==='none'?'zh':opt.lang,vm=opt.v,wantQ=opt.lang!=='none',wantA=$('#ws-ans').checked;
     var ids=CH.filter(function(c){return sel[c.id];});
     var root=document.getElementById('ws-print');if(!root){root=document.createElement('div');root.id='ws-print';document.body.appendChild(root);}
     var h='',ah='',d=new Date();
@@ -4061,6 +4303,34 @@ c12:{lo:"Choose a suitable separation method and interpret a chromatogram.",q:[
     setTimeout(function(){window.print();},60);
   };
   window.addEventListener('afterprint',function(){document.body.classList.remove('ws-printing');var de=document.documentElement,old=de.style.scrollBehavior;de.style.scrollBehavior='auto';window.scrollTo(0,wsY);setTimeout(function(){window.scrollTo(0,wsY);de.style.scrollBehavior=old;},50);});
+})();
+
+</script>
+<script>
+
+(function(){
+  var aside=document.querySelector('aside');if(!aside)return;
+  var G=['b','c','p'];
+  function grpOf(a){return a&&a.getAttribute('data-target').charAt(0);}
+  function hide(g,on){aside.classList.toggle('hide-'+g,on);}
+  var lastT='',tmr=0,hold=0;
+  function doSync(){var a=aside.querySelector('.side-link.active');var g=grpOf(a);if(g&&aside.classList.contains('hide-'+g))hide(g,false);}
+  function syncActive(){var a=aside.querySelector('.side-link.active');var t=a?a.getAttribute('data-target'):'';if(t===lastT)return;lastT=t;clearTimeout(tmr);tmr=setTimeout(function(){if(Date.now()<hold){syncActive2();return;}doSync();},450);}
+  function syncActive2(){clearTimeout(tmr);tmr=setTimeout(function(){if(Date.now()<hold){syncActive2();}else doSync();},300);}
+  aside.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.side-link'))hold=Date.now()+1800;},true);
+  var act=aside.querySelector('.side-link.active'),ag=grpOf(act)||'b';lastT=act?act.getAttribute('data-target'):'';
+  G.forEach(function(g){if(g!==ag)hide(g,true);});
+  Array.prototype.forEach.call(aside.querySelectorAll('.side-group'),function(h){
+    var g=h.className.indexOf('g-b')>-1?'b':h.className.indexOf('g-c')>-1?'c':'p';
+    h.setAttribute('role','button');h.title='点击展开 / 收起';
+    h.addEventListener('click',function(){
+      if(window.innerWidth<=820)return;
+      var closed=aside.classList.contains('hide-'+g);
+      hide(g,!closed);
+      if(closed){var first=aside.querySelector('.side-link[data-target^="'+g+'"]');if(first)first.click();}
+    });
+  });
+  new MutationObserver(syncActive).observe(aside,{attributes:true,subtree:true,attributeFilter:['class']});
 })();
 
 </script>
