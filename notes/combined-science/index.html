@@ -361,6 +361,7 @@
     #ws-print ol.ws-q{padding-left:18pt;margin:0;}
     #ws-print ol.ws-q li{margin-bottom:5pt;page-break-inside:avoid;}
     #ws-print .ws-lines{height:34pt;border-bottom:1px dotted #888;margin-top:4pt;}
+    #ws-print .ws-zh{color:#555;font-size:10pt;}
     #ws-print .ws-ansp{font-size:10.5pt;margin:0 0 4pt;padding-left:18pt;}
     #ws-print p.ws-ansp{padding-left:0;}
   }
@@ -3865,6 +3866,96 @@ c12:{lo:"选择合适的分离方法，会读色谱图",
 v:[["Filtration","过滤"],["Evaporation","蒸发"],["Crystallisation","结晶"],["Distillation","蒸馏"],["Chromatography","色谱法"],["Solvent","溶剂"],["Solute","溶质"],["Solution","溶液"],["Residue","残渣"],["Filtrate","滤液"],["Soluble","可溶的"],["Insoluble","不可溶的"],["Saturated","饱和的"]],
 q:[["怎样从盐水中得到食盐？","蒸发（结晶）。"],["怎样把沙子和水分开？","过滤。"],["怎样从海水中得到纯水？","蒸馏。"],["色谱实验中，一滴墨水分成了几种颜色，这说明什么？","说明墨水是混合物，含有多种染料。"],["过滤后，留在滤纸上的叫什么？通过滤纸的叫什么？","留在滤纸上的是残渣；通过的是滤液。"],["Rf 值的计算公式是什么？","Rf = 物质移动的距离 ÷ 溶剂移动的距离。"]]}
 };
+var WS_EN={
+c1:{lo:"Describe properties of matter, use a measuring cylinder and the density formula, and follow lab safety rules.",q:[
+["Which of these are matter: air, light, an iron nail, sound, water?","Air, an iron nail and water are matter. Light and sound are not."],
+["\"Iron rusts\" and \"iron is silvery-grey\": which is a chemical property and which is a physical property?","Rusting is a chemical property. Silvery-grey colour is a physical property."],
+["Is pure milk a pure substance or a mixture? Explain.","A mixture. It contains water, protein, fat and other substances."],
+["Convert 1 L of water into mL, and 2.5 kg into g.","1000 mL; 2500 g."],
+["A measuring cylinder holds 30 mL of water. After a stone is added, the level rises to 42 mL. What is the volume of the stone?","42 − 30 = 12 mL (12 cm³)."],
+["A metal has a mass of 79 g and a volume of 10 cm³. Calculate its density. Will it float or sink in water?","Density = mass ÷ volume = 79 ÷ 10 = 7.9 g/cm³. It is denser than water, so it sinks."],
+["A piece of wood floats on water. Is its density greater or less than that of water?","Less than the density of water."]]},
+c2:{lo:"Use the particle model to explain solids, liquids, gases and changes of state.",q:[
+["Describe the arrangement and movement of particles in a solid, a liquid and a gas.","Solid: particles are close together in a regular pattern and only vibrate in place. Liquid: particles are close together but irregular, and they slide past each other. Gas: particles are far apart and move quickly in random directions."],
+["Ice melts at 0 °C and the temperature stays constant while it melts. What is the heat energy used for?","It is used to overcome the forces between the particles and separate them, not to raise the temperature."],
+["Why can a gas be compressed easily but a solid cannot?","The particles in a gas are far apart with large gaps between them. The particles in a solid are already touching."],
+["A drop of ink spreads out in water. Name this process and explain it using the particle model.","Diffusion. The particles are always moving, so the ink particles mix in between the water particles."],
+["Water melts at 0 °C and boils at 100 °C. State the state of water at −10 °C, 50 °C and 120 °C.","Solid, liquid, gas."]]},
+c3:{lo:"Describe the structure of an atom, work out the numbers of protons, neutrons and electrons, and write symbols of the first 20 elements.",q:[
+["An atom has 11 protons and 12 neutrons. State its atomic number (proton number) and mass number (nucleon number).","Atomic number 11; mass number 23 (sodium)."],
+["Why is a neutral atom not charged?","It has equal numbers of protons and electrons, so the positive and negative charges cancel."],
+["State the difference between an element and a compound.","An element contains only one type of atom. A compound contains two or more elements chemically combined in a fixed ratio."],
+["A chloride ion, Cl⁻, has 17 protons. How many electrons does it have?","18 electrons."],
+["Write the electronic configuration of a carbon atom.","2, 4."],
+["Write the symbols for oxygen, nitrogen, sodium, magnesium, chlorine and calcium.","O, N, Na, Mg, Cl, Ca."]]},
+c4:{lo:"Read the Periodic Table and describe patterns within groups and periods.",q:[
+["State what elements in the same group have in common.","They have the same number of outer-shell electrons, so they have similar chemical properties."],
+["Sodium has the electronic configuration 2, 8, 1. State its group and period.","Group 1, Period 3."],
+["How does the reactivity of the alkali metals change down the group?","It increases (they become more reactive)."],
+["Why are noble gases unreactive?","Their outer shells are full, so they have a stable electronic structure."],
+["How many outer-shell electrons do halogens have?","Seven."]]},
+c5:{lo:"Distinguish physical and chemical changes, recognise types of reaction, and carry out tests for hydrogen, oxygen and carbon dioxide.",q:[
+["State whether each is a physical or chemical change: ice melting; wood burning; iron rusting; sugar dissolving in water.","Physical; chemical; chemical; physical."],
+["State three observations that suggest a chemical change has taken place.","Any three of: a gas is produced, a colour change, a precipitate forms, a temperature change, light or heat is given out."],
+["Describe the test for hydrogen, oxygen and carbon dioxide.","Hydrogen: a lit splint gives a squeaky pop. Oxygen: a glowing splint relights. Carbon dioxide: bubble the gas through limewater, which turns milky (cloudy)."],
+["Write the word equation for magnesium burning in air.","magnesium + oxygen → magnesium oxide"],
+["Green copper carbonate is heated. It turns black and a gas is given off. What type of reaction is this?","Thermal decomposition."]]},
+c6:{lo:"Read and write chemical formulae, represent reactions using word and symbol equations, and balance equations.",q:[
+["State the number of atoms of each element in: H₂O; CO₂; CH₄; H₂SO₄.","H₂O: 2 H, 1 O. CO₂: 1 C, 2 O. CH₄: 1 C, 4 H. H₂SO₄: 2 H, 1 S, 4 O."],
+["Write the formulae of oxygen, hydrogen, nitrogen and chlorine gas.","O₂, H₂, N₂, Cl₂."],
+["Write the formulae of carbon dioxide, carbon monoxide, water and ammonia.","CO₂, CO, H₂O, NH₃."],
+["Explain the difference between 2H₂O and H₂O₂.","2H₂O is two water molecules (4 H atoms and 2 O atoms). H₂O₂ is one molecule of hydrogen peroxide, a different substance."],
+["How many atoms of Ca, O and H are there in Ca(OH)₂?","1 Ca, 2 O, 2 H."],
+["Use the criss-cross method to write the formulae of magnesium oxide (Mg²⁺, O²⁻), magnesium chloride (Mg²⁺, Cl⁻) and aluminium oxide (Al³⁺, O²⁻).","MgO; MgCl₂; Al₂O₃."],
+["Write a word equation for the reaction of carbon with oxygen to form carbon dioxide.","carbon + oxygen → carbon dioxide"],
+["Write a word equation for the reaction of magnesium with oxygen.","magnesium + oxygen → magnesium oxide"],
+["Balance: H₂ + O₂ → H₂O","2H₂ + O₂ → 2H₂O"],
+["Balance: Mg + O₂ → MgO","2Mg + O₂ → 2MgO"],
+["Balance: CH₄ + O₂ → CO₂ + H₂O","CH₄ + 2O₂ → CO₂ + 2H₂O"],
+["Balance: Fe + O₂ → Fe₂O₃","4Fe + 3O₂ → 2Fe₂O₃"],
+["When balancing an equation, why can you change only the coefficients and not the subscripts?","Changing a subscript changes the substance (for example H₂O is water but H₂O₂ is hydrogen peroxide)."],
+["Explain why the total mass stays the same during a chemical reaction.","Atoms are only rearranged. No atoms are created or destroyed, so the number and type of atoms stay the same."]]},
+c7:{lo:"Distinguish acids, alkalis and salts, use pH and indicators, and write neutralisation equations.",q:[
+["State whether solutions of pH 3, pH 7 and pH 11 are acidic, neutral or alkaline.","Acidic, neutral, alkaline."],
+["What colour does blue litmus paper turn in an acid?","Red."],
+["Write the word equation for hydrochloric acid reacting with sodium hydroxide.","hydrochloric acid + sodium hydroxide → sodium chloride + water"],
+["What are the products when an acid reacts with a carbonate?","A salt, water and carbon dioxide."],
+["Which gas is produced when an acid reacts with a reactive metal? Describe the test for it.","Hydrogen. A lit splint gives a squeaky pop."],
+["What happens to the pH of an acid when it is diluted with water? Can it go above 7?","The pH increases towards 7, but it never goes above 7."]]},
+c8:{lo:"Describe properties of metals, use the reactivity series to predict displacement reactions, and state the conditions for rusting.",q:[
+["State three physical properties of metals.","Any three of: good conductor of electricity, good conductor of heat, shiny, malleable, ductile."],
+["Zinc is added to copper sulfate solution. State what is observed and write the word equation.","Reddish-brown copper forms on the zinc and the blue colour fades. zinc + copper sulfate → zinc sulfate + copper"],
+["Explain why copper cannot displace zinc from zinc sulfate solution.","Copper is less reactive than zinc."],
+["State the two conditions needed for iron to rust.","Water and oxygen."],
+["State two ways to prevent iron from rusting.","Any two of: painting, oiling or greasing, galvanising (coating with zinc), electroplating."],
+["Put potassium, sodium, magnesium, iron and copper in order of reactivity, most reactive first.","potassium > sodium > magnesium > iron > copper"]]},
+c9:{lo:"Distinguish exothermic and endothermic reactions, and use collision theory to explain the factors that affect rate of reaction.",q:[
+["How does the temperature change in an exothermic and in an endothermic reaction? Give one example of each.","Exothermic: temperature rises (e.g. burning, neutralisation). Endothermic: temperature falls (e.g. citric acid with sodium hydrogencarbonate)."],
+["Explain why increasing the temperature increases the rate of reaction.","The particles move faster and have more energy, so more collisions have enough energy to react (more successful collisions per second)."],
+["Explain why powdered limestone reacts faster than large lumps.","The powder has a larger surface area, so more particles are exposed and collisions happen more often."],
+["State what a catalyst does. Is it used up in the reaction?","It lowers the activation energy and speeds up the reaction. It is not used up."],
+["Which absorbs energy: breaking bonds or making bonds? Which releases energy?","Breaking bonds absorbs energy. Making bonds releases energy."]]},
+c10:{lo:"Describe hydrocarbons and fossil fuels, and explain the products of burning fuels and their effect on the environment.",q:[
+["What is a hydrocarbon?","A compound that contains hydrogen and carbon only."],
+["Write the balanced equation for the complete combustion of methane.","CH₄ + 2O₂ → CO₂ + 2H₂O"],
+["Which poisonous gas is produced when a fuel burns in a limited supply of air?","Carbon monoxide (CO)."],
+["Name two greenhouse gases.","Carbon dioxide and methane."],
+["Explain how acid rain forms.","Gases such as sulfur dioxide and nitrogen oxides dissolve in rain water."],
+["How can you distinguish an alkene from an alkane?","Add bromine water. An alkene decolourises it; an alkane does not."]]},
+c11:{lo:"Describe how electrolysis works, name the products at each electrode, and explain electroplating.",q:[
+["What is an electrolyte?","A compound that conducts electricity when molten or dissolved in water."],
+["Why does solid sodium chloride not conduct electricity, but molten sodium chloride does?","In the solid the ions cannot move. When molten the ions are free to move and carry the charge."],
+["Which terminal of the power supply is the anode connected to? And the cathode?","The anode is connected to the positive terminal; the cathode to the negative terminal."],
+["Molten lead(II) bromide is electrolysed. State the product at the cathode and at the anode.","Cathode: lead. Anode: bromine."],
+["In electroplating, which electrode should the object to be plated be connected to?","The cathode (negative electrode)."]]},
+c12:{lo:"Choose a suitable separation method and interpret a chromatogram.",q:[
+["How can you obtain salt from salt solution?","Evaporation (crystallisation)."],
+["How can you separate sand from water?","Filtration."],
+["How can you obtain pure water from sea water?","Distillation."],
+["In a chromatography experiment a drop of ink separates into several colours. What does this tell you?","The ink is a mixture and contains several dyes."],
+["After filtering, what is the name of the solid left on the filter paper? And the liquid that passes through?","The solid is the residue; the liquid is the filtrate."],
+["State the formula for the Rf value.","Rf = distance moved by the substance ÷ distance moved by the solvent"]]}
+};
 /* ===== 备课打印 Teacher worksheet printer ===== */
 (function(){
   function $(s,r){return (r||document).querySelector(s);}
@@ -3874,7 +3965,7 @@ q:[["怎样从盐水中得到食盐？","蒸发（结晶）。"],["怎样把沙�
   function lsSet(k,v){try{localStorage.setItem(k,v);}catch(e){}}
   var links=$$('aside .side-link'),CH=links.map(function(a){return {id:a.getAttribute('data-target'),name:a.textContent.trim()};});
   if(!CH.length)return;
-  var sel={},taught=lsGet('wsTaught')||'';
+  var wsY=0,sel={},taught=lsGet('wsTaught')||'';
   try{sel=JSON.parse(lsGet('wsSel')||'{}');}catch(e){sel={};}
 
   var btn=document.createElement('button');btn.id='ws-open';btn.type='button';btn.innerHTML='🖨 备课打印';document.body.appendChild(btn);
@@ -3884,7 +3975,7 @@ q:[["怎样从盐水中得到食盐？","蒸发（结晶）。"],["怎样把沙�
    '<div class="ws-quick"><button type="button" id="ws-cur">选当前阅读的章节</button><button type="button" id="ws-next">选"讲到"之后的下一章</button><button type="button" id="ws-none">全部取消</button></div>'+
    '<div class="ws-list" id="ws-list"></div>'+
    '<div class="ws-opts"><label>词汇：<select id="ws-vmode"><option value="full">完整词汇表（英文＋中文）</option><option value="en">默写英文（中文给出）</option><option value="zh">默写中文（英文给出）</option><option value="none">不要词汇</option></select></label>'+
-   '<label><input type="checkbox" id="ws-q" checked> 练习题</label><label><input type="checkbox" id="ws-ans"> 另附参考答案（教师版）</label></div>'+
+   '<label><input type="checkbox" id="ws-q" checked> 练习题</label><label>语言：<select id="ws-lang"><option value="zh">中文</option><option value="en">English only</option><option value="both">中英对照</option></select></label><label><input type="checkbox" id="ws-ans"> 另附参考答案（教师版）</label></div>'+
    '<div class="ws-foot"><span id="ws-sum"></span><button type="button" id="ws-go">打印 / 存为 PDF</button></div></div>';
   document.body.appendChild(m);
   var list=$('#ws-list',m),grp='';
@@ -3933,14 +4024,16 @@ q:[["怎样从盐水中得到食盐？","蒸发（结晶）。"],["怎样把沙�
     return out;
   }
   function build(){
-    var vm=$('#ws-vmode').value,wantQ=$('#ws-q').checked,wantA=$('#ws-ans').checked;
+    var lang=$('#ws-lang').value,vm=$('#ws-vmode').value,wantQ=$('#ws-q').checked,wantA=$('#ws-ans').checked;
     var ids=CH.filter(function(c){return sel[c.id];});
     var root=document.getElementById('ws-print');if(!root){root=document.createElement('div');root.id='ws-print';document.body.appendChild(root);}
     var h='',ah='',d=new Date();
     ids.forEach(function(c,ci){
-      var D=WS_DATA[c.id]||{},v=D.v||autoVocab(c.id),q=D.q||autoQ(c.id);
+      var D=WS_DATA[c.id]||{},E=(typeof WS_EN!=='undefined'&&WS_EN[c.id])||null,v=D.v||autoVocab(c.id),q=D.q||autoQ(c.id),lo=D.lo,loEn=E&&E.lo;
+      var isEn=lang==='en'&&E,isBoth=lang==='both'&&E;
+      if(isEn){q=E.q;lo=loEn;}
       h+='<section class="ws-sec"><div class="ws-top"><span>理科 Combined Science</span><span>姓名 Name：__________　日期 Date：__________</span></div>'+
-         '<h1>'+esc(c.name)+'</h1>'+(D.lo?'<div class="ws-lo"><b>学习目标 LO：</b>'+esc(D.lo)+'</div>':'');
+         '<h1>'+esc(c.name)+'</h1>'+(lo?'<div class="ws-lo"><b>'+(isEn?'Learning objective: ':'学习目标 LO：')+'</b>'+esc(lo)+(isBoth?'<br>'+esc(loEn)+'':'')+'</div>':'');
       if(vm!=='none'&&v.length){
         h+='<h2>词汇 Key Words'+(vm==='en'?'（写出英文）':vm==='zh'?'（写出中文）':'')+'</h2><table class="ws-v"><tr><th>#</th><th>English</th><th>中文</th></tr>';
         v.forEach(function(w,i){
@@ -3951,10 +4044,10 @@ q:[["怎样从盐水中得到食盐？","蒸发（结晶）。"],["怎样把沙�
         if(vm!=='full'){ah+='<h3>'+esc(c.name)+' · 词汇答案</h3><p class="ws-ansp">'+v.map(function(w){return esc(w[0])+' '+esc(w[1]);}).join('；')+'</p>';}
       }
       if(wantQ&&q.length){
-        h+='<h2>练习 Practice</h2><ol class="ws-q">';
-        q.forEach(function(x){h+='<li><div>'+esc(x[0])+'</div><div class="ws-lines"></div></li>';});
+        h+='<h2>'+(isEn?'Practice':'练习 Practice')+'</h2><ol class="ws-q">';
+        q.forEach(function(x,i){var zq=isBoth?'<div class="ws-zh">'+esc(D.q[i][0])+'</div>':'';h+='<li><div>'+esc(isBoth?E.q[i][0]:x[0])+'</div>'+zq+'<div class="ws-lines"></div></li>';});
         h+='</ol>';
-        ah+='<h3>'+esc(c.name)+' · 练习答案</h3><ol class="ws-ansp">'+q.map(function(x){return '<li>'+esc(x[1]||'（见笔记）')+'</li>';}).join('')+'</ol>';
+        ah+='<h3>'+esc(c.name)+' · 练习答案</h3><ol class="ws-ansp">'+q.map(function(x,i){return '<li>'+esc(isBoth?E.q[i][1]:(x[1]||'（见笔记）'))+(isBoth?' <span class="ws-zh">'+esc(D.q[i][1])+'</span>':'')+'</li>';}).join('')+'</ol>';
       }
       if(!(vm!=='none'&&v.length)&&!(wantQ&&q.length))h+='<p>这一章没有可打印的内容。</p>';
       h+='</section>';
@@ -3964,10 +4057,10 @@ q:[["怎样从盐水中得到食盐？","蒸发（结晶）。"],["怎样把沙�
   }
   $('#ws-go').onclick=function(){
     if(!build()){alert('请先勾选至少一个章节');return;}
-    m.className='';document.body.classList.add('ws-printing');
+    m.className='';wsY=window.scrollY;document.body.classList.add('ws-printing');
     setTimeout(function(){window.print();},60);
   };
-  window.addEventListener('afterprint',function(){document.body.classList.remove('ws-printing');});
+  window.addEventListener('afterprint',function(){document.body.classList.remove('ws-printing');var de=document.documentElement,old=de.style.scrollBehavior;de.style.scrollBehavior='auto';window.scrollTo(0,wsY);setTimeout(function(){window.scrollTo(0,wsY);de.style.scrollBehavior=old;},50);});
 })();
 
 </script>
