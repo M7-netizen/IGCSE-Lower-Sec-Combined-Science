@@ -3607,13 +3607,13 @@
     body.appendChild(ctl);body.appendChild(stage);body.appendChild(info);body.appendChild(chal);body.appendChild(msg);
     function draw(){
       np.textContent=S.p;nn.textContent=S.n;ne.textContent=S.e;
-      var sh=[2,8,8,2],rad=[40,68,96,122],left=S.e,svg='<svg viewBox="0 0 300 300" style="width:100%;max-width:300px;display:block;margin:auto;background:#fff;border:1px solid var(--line);border-radius:8px;">';
+      var sh=[2,8,8,2],rad=[40,68,96,122],left=S.e,svg='<svg viewBox="0 0 300 300" style="width:100%;max-width:520px;display:block;margin:auto;background:#fff;border:1px solid var(--line);border-radius:8px;">';
       for(var k=0;k<4;k++){svg+='<circle cx="150" cy="150" r="'+rad[k]+'" fill="none" stroke="#cfc6b4" stroke-dasharray="3 3"/>';}
       var A=S.p+S.n;
-      for(var i=0;i<A;i++){var r=3.4*Math.sqrt(i+0.5),a=i*2.39996,x=150+r*Math.cos(a),y=150+r*Math.sin(a),isP=i<S.p;
-        svg+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="4.3" fill="'+(isP?'#e8604f':'#9aa3ad')+'" stroke="#444" stroke-width=".6"/>';}
+      for(var i=0;i<A;i++){var r=5.2*Math.sqrt(i+0.5),a=i*2.39996,x=150+r*Math.cos(a),y=150+r*Math.sin(a),isP=i<S.p;
+        svg+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="4.9" fill="'+(isP?'#e8604f':'#9aa3ad')+'" stroke="#444" stroke-width=".6"/>';}
       for(var k=0;k<4&&left>0;k++){var c=Math.min(sh[k],left);left-=c;
-        for(var j=0;j<c;j++){var a2=j/c*6.283-1.57;svg+='<circle cx="'+(150+rad[k]*Math.cos(a2)).toFixed(1)+'" cy="'+(150+rad[k]*Math.sin(a2)).toFixed(1)+'" r="5" fill="#2c5f7c" stroke="#fff" stroke-width="1"/>';}}
+        for(var j=0;j<c;j++){var a2=j/c*6.283-1.57;svg+='<circle cx="'+(150+rad[k]*Math.cos(a2)).toFixed(1)+'" cy="'+(150+rad[k]*Math.sin(a2)).toFixed(1)+'" r="6.5" fill="#2c5f7c" stroke="#fff" stroke-width="1.2"/>';}}
       stage.innerHTML=svg+'</svg>';
       var q=S.p-S.e,E=ELS[S.p],h;
       if(!E){h='<b>没有质子，就不是任何一种元素。</b>请先加质子。';}
