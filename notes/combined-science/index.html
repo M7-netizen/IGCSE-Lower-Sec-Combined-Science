@@ -299,6 +299,29 @@
     dt{flex-basis:100%;}
     dl div{flex-direction:column;gap:0.2rem;}
   }
+  /* ---- interactive widgets (ix) ---- */
+  .ix-row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.5rem 0;}
+  .ix-btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:.4rem .85rem;cursor:pointer;font:inherit;font-size:.92rem;color:var(--ink);}
+  .ix-btn:hover{background:var(--accent-soft);}
+  .ix-btn.on{background:var(--accent-soft);border-color:var(--oxy-red);font-weight:700;}
+  .ix-btn.pure{border-color:var(--deoxy-blue);} .ix-btn.mix{border-color:var(--oxy-red);}
+  .ix-big{font-size:1.5rem;font-weight:700;text-align:center;padding:.9rem .5rem;background:#fff;border:1px solid var(--line);border-radius:10px;margin:.5rem 0;}
+  .ix-fb{margin-top:.5rem;padding:.6rem .9rem;border-radius:8px;font-size:.92rem;}
+  .ix-fb.ok{background:#e6f1e6;border-left:3px solid var(--leaf);} .ix-fb.no{background:#f7e3df;border-left:3px solid var(--oxy-red);}
+  .ix-box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;margin:.5rem 0;}
+  .ix-species{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap;font-size:1.05rem;}
+  .ix-sp{display:inline-flex;align-items:center;gap:.25rem;background:#fbf8f1;border:1px solid var(--line);border-radius:8px;padding:.25rem .5rem;}
+  .ix-sp button{width:1.7rem;height:1.7rem;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:1rem;line-height:1;}
+  .ix-sp button:hover{background:var(--accent-soft);}
+  .ix-sp b.n{display:inline-block;min-width:1.2rem;text-align:center;}
+  .ix-mols{display:flex;flex-wrap:wrap;gap:2px;min-height:54px;align-items:center;}
+  .ix-cnt{border-collapse:collapse;font-size:.92rem;margin:.4rem 0;}
+  .ix-cnt td,.ix-cnt th{padding:.2rem .7rem;text-align:center;border-bottom:1px solid var(--line);}
+  .ix-cnt .ok{color:var(--leaf);font-weight:700;} .ix-cnt .no{color:var(--oxy-red);font-weight:700;}
+  .ix-slider{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.92rem;}
+  .ix-slider input[type=range]{flex:1;min-width:140px;}
+  .ix-link{display:block;margin-top:1rem;padding:.7rem .95rem;background:#eef4f8;border-left:3px solid var(--deoxy-blue);border-radius:0 6px 6px 0;font-size:.88rem;color:var(--ink-soft);}
+  .ix-link a{color:var(--deoxy-blue);font-weight:700;}
 </style>
 </head>
 <body>
@@ -307,7 +330,7 @@
   <div class="eyebrow">IGCSE Combined Science 0653 · Biology + Chemistry + Physics</div>
   <h1>理科学习大纲<span class="en">Combined Science — Full Topic Outline</span></h1>
   <p class="subtitle">中英双语，供自学与备课参考。英文术语为考试要求原词，务必记住拼写；中文用于理解概念，不是考试用语。点击左侧（手机版：上方）章节名可直接跳转，其余章节会自动收起。生物、化学、物理三科已全部完成。</p>
-  <p class="subtitle" style="margin-top:.5rem;"><a href="vocab-c2-c8.html" style="color:var(--deoxy-blue);font-weight:700;">📖 C2 / C8 词汇表与小测（图文标注 + 元素名称）→</a></p>
+  <p class="subtitle" style="margin-top:.5rem;"><a href="vocab-c2-c8.html" style="color:var(--deoxy-blue);font-weight:700;">📖 C3 / C4 词汇表与小测（图文标注 + 元素名称）→</a></p>
   <div class="tier-legend">
     <span><span class="tag core">Core</span> = 所有学生都要学，考 Paper 1/3，上限 C 级</span>
     <span><span class="tag ext">Extended</span> = 只有报考 Extended 的学生需要学（Paper 2/4），可拿 A*</span>
@@ -353,17 +376,17 @@
     <a class="side-link" href="#b16-jump" data-target="b16">B16 生态影响</a>
 
     <div class="side-group">Chemistry 化学</div>
-    <a class="side-link" href="#c1-jump" data-target="c1">C1 状态与粒子模型</a>
-    <a class="side-link" href="#c2-jump" data-target="c2">C2 原子元素化合物</a>
-    <a class="side-link" href="#c3-jump" data-target="c3">C3 计量化学</a>
-    <a class="side-link" href="#c4-jump" data-target="c4">C4 电化学</a>
-    <a class="side-link" href="#c5-jump" data-target="c5">C5 化学能量学</a>
-    <a class="side-link" href="#c6-jump" data-target="c6">C6 化学反应</a>
+    <a class="side-link" href="#c1-jump" data-target="c1">C1 入门：物质与测量</a>
+    <a class="side-link" href="#c2-jump" data-target="c2">C2 状态与粒子模型</a>
+    <a class="side-link" href="#c3-jump" data-target="c3">C3 原子元素化合物</a>
+    <a class="side-link" href="#c4-jump" data-target="c4">C4 元素周期表</a>
+    <a class="side-link" href="#c5-jump" data-target="c5">C5 化学变化与反应</a>
+    <a class="side-link" href="#c6-jump" data-target="c6">C6 方程式与计量</a>
     <a class="side-link" href="#c7-jump" data-target="c7">C7 酸碱盐</a>
-    <a class="side-link" href="#c8-jump" data-target="c8">C8 元素周期表</a>
-    <a class="side-link" href="#c9-jump" data-target="c9">C9 金属</a>
-    <a class="side-link" href="#c10-jump" data-target="c10">C10 环境化学</a>
-    <a class="side-link" href="#c11-jump" data-target="c11">C11 有机化学</a>
+    <a class="side-link" href="#c8-jump" data-target="c8">C8 金属</a>
+    <a class="side-link" href="#c9-jump" data-target="c9">C9 能量与反应速率</a>
+    <a class="side-link" href="#c10-jump" data-target="c10">C10 环境与有机</a>
+    <a class="side-link" href="#c11-jump" data-target="c11">C11 电化学</a>
     <a class="side-link" href="#c12-jump" data-target="c12">C12 实验技巧</a>
 
     <div class="side-group">Physics 物理</div>
@@ -1422,11 +1445,172 @@
 <details class="topic" id="c1" open>
   <summary>
     <span class="sec-num">C1</span>
-    <h2>状态与粒子模型<span class="en">States of Matter</span></h2>
+    <h2>入门：物质、测量与实验安全<span class="en">Matter, Measurement and Lab Safety</span></h2>
     <span class="chev">︾</span>
   </summary>
   <div class="topic-body">
 <span id="c1-jump" class="jump-anchor" aria-hidden="true"></span>
+
+  <div class="card green">
+    <h3>这一章学什么<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <p style="margin:0 0 0.5rem;font-size:0.92rem;">化学是研究<b>物质</b>的科学。开始学反应之前，先把几个最基础的概念和工具弄清楚。学完这一章，你应该能：</p>
+    <ul class="compact">
+      <li>说出什么是<b>物质</b>，区分<b>物理性质</b>和<b>化学性质</b></li>
+      <li>区分<b>纯净物</b>和<b>混合物</b>（后面讲元素、化合物都要用到）</li>
+      <li>会用<b>天平、量筒</b>测质量和体积，并算出<b>密度</b></li>
+      <li>认识常用的实验仪器，知道做实验时的<b>安全规则</b></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>什么是物质 Matter<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <p style="margin:0 0 0.6rem;font-size:0.92rem;"><b>物质（matter）</b>是有<b>质量（mass）</b>、并且<b>占据空间（volume）</b>的东西。水、空气、铁、木头、你的身体，都是物质。</p>
+    <table>
+      <tr><th>是物质</th><th>不是物质</th></tr>
+      <tr><td>水、冰、水蒸气；铁钉；空气（虽然看不见，但有质量，会占空间）；糖、盐</td><td>光、热、声音、电（它们是能量，没有质量，也不占空间）</td></tr>
+    </table>
+    <div class="note green"><b>容易出错：</b>空气看不见，但把一个气球吹大，气球变重了、也占了空间，所以空气是物质。</div>
+  </div>
+
+  <div class="card">
+    <h3>物理性质 vs 化学性质 Properties<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <p style="margin:0 0 0.6rem;font-size:0.92rem;">每种物质都有自己的"特点"，这些特点叫<b>性质（properties）</b>。分两类：</p>
+    <table>
+      <tr><th></th><th>物理性质 Physical properties</th><th>化学性质 Chemical properties</th></tr>
+      <tr><td>怎么知道</td><td>观察或测量就能知道，<b>物质本身不会变成别的东西</b></td><td>要让它<b>发生反应</b>才能知道，反应后<b>变成了新物质</b></td></tr>
+      <tr><td>例子</td><td>颜色、状态（固/液/气）、熔点、沸点、密度、硬度、能不能导电、能不能被磁铁吸、能不能溶于水</td><td>会不会燃烧、会不会生锈、会不会和酸反应、会不会受热分解</td></tr>
+      <tr><td>铁为例</td><td>银灰色、固体、被磁铁吸引、能导电、密度约 7.9 g/cm³</td><td>在潮湿空气里会生锈、会和稀盐酸反应放出气体</td></tr>
+    </table>
+    <div class="note"><b>判断办法：</b>问自己"测这个性质的时候，物质有没有变成别的东西？"没有（只是量一量、看一看）→ 物理性质；有（烧了、锈了、冒泡了）→ 化学性质。</div>
+  </div>
+
+  <div class="card red">
+    <h3>纯净物 vs 混合物 Pure substance and mixture<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <dl>
+      <div><dt>Pure substance<span class="zh">纯净物</span></dt><dd>只由<b>一种物质</b>组成，有固定的组成和性质，有<b>固定的熔点和沸点</b>。例：蒸馏水、铁、氧气、糖。</dd></div>
+      <div><dt>Mixture<span class="zh">混合物</span></dt><dd>由<b>两种或以上物质</b>混在一起，每种物质保持自己原来的性质，<b>比例可以变</b>，没有固定的熔点和沸点。例：盐水、空气、果汁、泥土。</dd></div>
+    </dl>
+    <table>
+      <tr><th>纯净物</th><th>混合物</th></tr>
+      <tr><td>蒸馏水 distilled water<br>铁 iron<br>氧气 oxygen<br>糖 sugar</td><td>盐水 salt water<br>空气 air（氮气、氧气等混在一起）<br>果汁、牛奶<br>泥土、沙加水</td></tr>
+    </table>
+    <div class="note red"><b>日常说的"纯"不等于化学上的纯：</b>超市里的"纯牛奶""纯净水"里还含有很多物质，化学上都是<b>混合物</b>。化学上的纯净物，是真的<b>只有一种物质</b>。</div>
+    <div class="note green"><b>往后怎么学：</b>纯净物还可以再分成<b>元素和化合物</b>（C3），混合物可以用过滤、蒸发、蒸馏、色谱法等方法<b>分开</b>（C12）。</div>
+  </div>
+
+  <div class="card green" data-ix="sort">
+    <h3>互动：纯净物还是混合物？<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <p style="margin:0 0 .4rem;font-size:.92rem;color:var(--ink-soft);">看到名字，判断它是<b>纯净物</b>还是<b>混合物</b>。点完马上告诉你对不对，还会说明原因。共 8 题，每次题目顺序都不同。</p>
+    <div class="ix-body"></div>
+  </div>
+
+  <div class="card">
+    <h3>质量和体积：单位和测量 Mass and volume<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <table>
+      <tr><th></th><th>质量 mass</th><th>体积 volume</th></tr>
+      <tr><td>意思</td><td>物体里<b>含有多少物质</b></td><td>物体<b>占了多大空间</b></td></tr>
+      <tr><td>常用单位</td><td>克 g、千克 kg<br><b>1 kg = 1000 g</b></td><td>立方厘米 cm³、毫升 mL、升 L<br><b>1 mL = 1 cm³</b>，<b>1 L = 1000 mL</b></td></tr>
+      <tr><td>用什么测</td><td>天平 balance</td><td>量筒 measuring cylinder；固体用排水法</td></tr>
+    </table>
+    <div class="note green"><b>量筒怎么读：</b>量筒放平，<b>视线和液面平齐</b>。水的液面中间会向下凹（叫弯月面 meniscus），要读<b>凹面最低处</b>对应的刻度。从上往下看会读大，从下往上看会读小。</div>
+    <div class="note"><b>不规则固体（比如一块石头）的体积：排水法</b>——量筒里先倒入一些水，记下体积 V₁；把石头轻轻放进去，记下体积 V₂；石头的体积 = <b>V₂ − V₁</b>。</div>
+  </div>
+
+  <div class="card green">
+    <h3>密度 Density<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <p style="margin:0 0 0.6rem;font-size:0.92rem;"><b>密度</b>表示"<b>一定大小的体积里，装了多少质量</b>"。同样大小的一块铁和一块泡沫，铁更重，就是因为铁的密度更大。</p>
+    <div class="note green" style="font-size:1.05rem;text-align:center;"><b>密度 = 质量 ÷ 体积</b>　　<b>ρ = m ÷ V</b><br><span style="font-size:0.85rem;font-weight:400;">单位：g/cm³（质量用 g，体积用 cm³）</span></div>
+    <table>
+      <tr><th>物质</th><th>密度（约）</th><th>放进水里</th></tr>
+      <tr><td>水 water</td><td>1.0 g/cm³</td><td>——</td></tr>
+      <tr><td>冰 ice</td><td>0.92 g/cm³</td><td>浮</td></tr>
+      <tr><td>食用油 cooking oil</td><td>0.92 g/cm³</td><td>浮</td></tr>
+      <tr><td>铝 aluminium</td><td>2.7 g/cm³</td><td>沉</td></tr>
+      <tr><td>铁 iron</td><td>7.9 g/cm³</td><td>沉</td></tr>
+      <tr><td>空气 air</td><td>0.0012 g/cm³</td><td>——</td></tr>
+    </table>
+    <ul class="compact">
+      <li><b>密度比水小 → 浮；比水大 → 沉</b>（这就是冰能浮在水面、油浮在水上的原因）。</li>
+      <li>密度是物质自己的<b>性质</b>：一块铁切成两半，质量和体积各变一半，密度还是 7.9 g/cm³。</li>
+      <li>一般来说，<b>固体 > 液体 > 气体</b>（水是特例：冰比水轻）。</li>
+    </ul>
+    <div class="model-answer">
+      <span class="ma-label">答题模板 Model Answer — 计算题</span>
+      <p>Q: 一块金属质量为 54 g，体积为 20 cm³，求它的密度，并判断它放进水里会浮还是沉。<br>A: density = mass ÷ volume = 54 ÷ 20 = <b>2.7 g/cm³</b>。因为 2.7 g/cm³ <b>大于</b>水的密度（1.0 g/cm³），所以它会<b>沉</b>。</p>
+    </div>
+    <div class="note"><span class="tag bg">背景</span> 密度在物理 P1 里也会用到，那边会学到 kg/m³ 这个单位。</div>
+  </div>
+
+  <div class="card" data-ix="density">
+    <h3>互动：密度和浮沉实验室<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <p style="margin:0 0 .4rem;font-size:.92rem;color:var(--ink-soft);">换一种物体、换一种液体，再拉动体积滑块。看看<b>质量和体积一起变，密度却不变</b>，以及什么时候会浮、什么时候会沉。</p>
+    <div class="ix-body"></div>
+  </div>
+
+  <div class="card">
+    <h3>常用实验仪器 Apparatus<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <table>
+      <tr><th>仪器</th><th>中文</th><th>用来做什么</th></tr>
+      <tr><td>beaker</td><td>烧杯</td><td>盛液体、溶解、简单加热</td></tr>
+      <tr><td>conical flask</td><td>锥形瓶</td><td>盛液体、做反应（瓶口小，不容易溅出）</td></tr>
+      <tr><td>test tube</td><td>试管</td><td>少量物质的反应和加热</td></tr>
+      <tr><td>measuring cylinder</td><td>量筒</td><td>量取液体体积</td></tr>
+      <tr><td>balance</td><td>天平</td><td>称质量</td></tr>
+      <tr><td>thermometer</td><td>温度计</td><td>测温度</td></tr>
+      <tr><td>Bunsen burner</td><td>本生灯（煤气灯）</td><td>加热</td></tr>
+      <tr><td>tripod and gauze</td><td>三脚架和石棉网</td><td>架着烧杯加热，让受热均匀</td></tr>
+      <tr><td>evaporating dish</td><td>蒸发皿</td><td>蒸发溶液，得到晶体</td></tr>
+      <tr><td>filter funnel and filter paper</td><td>漏斗和滤纸</td><td>过滤，把固体和液体分开</td></tr>
+      <tr><td>glass rod</td><td>玻璃棒</td><td>搅拌、引流</td></tr>
+      <tr><td>dropper (pipette)</td><td>滴管</td><td>取少量液体</td></tr>
+      <tr><td>spatula</td><td>药匙</td><td>取粉末或固体</td></tr>
+    </table>
+  </div>
+
+  <div class="card red">
+    <h3>实验安全 Lab safety<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <ul class="compact">
+      <li>做实验要戴<b>护目镜（safety goggles）</b>，长头发要扎起来，不要在实验室里吃东西喝东西。</li>
+      <li><b>不要尝</b>任何化学品。闻气味时，用手在瓶口上方轻轻<b>扇</b>一下，让一点点气味飘过来，不要把鼻子凑到瓶口。</li>
+      <li>给试管加热时，<b>管口斜着向上，对着没有人的方向</b>，不停轻轻晃动试管；用试管夹夹住，不要用手拿。</li>
+      <li>不会用的仪器，不要乱碰。化学品用完，按老师说的处理，<b>不要倒回原来的瓶子</b>。</li>
+      <li>洒了东西、打碎玻璃、受伤了，<b>马上告诉老师</b>。</li>
+    </ul>
+    <table>
+      <tr><th>危险标志</th><th>意思</th></tr>
+      <tr><td>flammable 易燃</td><td>容易着火，要远离火源</td></tr>
+      <tr><td>corrosive 腐蚀性</td><td>会腐蚀皮肤、眼睛和金属，要戴护目镜、手套</td></tr>
+      <tr><td>toxic 有毒</td><td>吸入或吞下会中毒，不能闻、不能尝</td></tr>
+      <tr><td>irritant / harmful 刺激性、有害</td><td>会刺激皮肤、眼睛或呼吸道，少量接触也要小心</td></tr>
+    </table>
+    <div class="note"><b>本生灯火焰：</b>空气孔<b>关闭</b>时是<b>黄色火焰（安全火焰）</b>，比较冷、会有烟灰，用来"待命"；空气孔<b>打开</b>时是<b>蓝色火焰</b>，更热，用来加热。</div>
+  </div>
+
+  <div class="card">
+    <h3>小练习 Practice<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <ol style="margin:0 0 0.6rem 1.2rem;padding:0;font-size:0.92rem;line-height:1.9;">
+      <li>下面哪些是物质：空气、光、铁钉、声音、水？</li>
+      <li>"铁会生锈""铁是银灰色的"，哪个是化学性质，哪个是物理性质？</li>
+      <li>"纯牛奶"是纯净物还是混合物？为什么？</li>
+      <li>把 1 L 水换算成毫升；把 2.5 kg 换算成克。</li>
+      <li>量筒里有 30 mL 水，放进一块石头后液面升到 42 mL。石头的体积是多少？</li>
+      <li>一块金属质量 79 g，体积 10 cm³，求密度。它放进水里是浮还是沉？</li>
+      <li>一块木头放进水里会浮，说明它的密度比水大还是小？</li>
+    </ol>
+    <details style="margin-top:0.4rem;"><summary style="cursor:pointer;font-weight:700;color:var(--oxy-red);">点开看答案 Show answers</summary><ol style="margin:0.6rem 0 0 1.2rem;padding:0;font-size:0.9rem;line-height:1.9;"><li>空气、铁钉、水是物质；光、声音不是。</li><li>"铁会生锈"是<b>化学性质</b>（要反应才知道）；"银灰色"是<b>物理性质</b>。</li><li>是<b>混合物</b>，里面有水、蛋白质、脂肪等很多种物质。</li><li>1 L = <b>1000 mL</b>；2.5 kg = <b>2500 g</b>。</li><li>42 − 30 = <b>12 mL</b>（即 12 cm³）。</li><li>79 ÷ 10 = <b>7.9 g/cm³</b>，比水大，所以<b>沉</b>。</li><li>比水<b>小</b>。</li></ol></details>
+  </div>
+
+  <div class="ix-link">更多互动（外部网站）：<a href="https://phet.colorado.edu/en/simulations/density" target="_blank" rel="noopener">Density（密度）</a> — 拖动不同材料的方块，改变质量和体积，看密度怎么变、什么时候浮和沉。<br>来源：PhET Interactive Simulations, University of Colorado Boulder。点击后会在新页面打开，需要网络。</div>
+  </div>
+</details>
+
+<details class="topic" id="c2" open>
+  <summary>
+    <span class="sec-num">C2</span>
+    <h2>状态与粒子模型<span class="en">States of Matter</span></h2>
+    <span class="chev">︾</span>
+  </summary>
+  <div class="topic-body">  <span id="c2-jump" class="jump-anchor" aria-hidden="true"></span>
 
   <div class="card">
     <h3>三态的粒子模型（必背）<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
@@ -1477,7 +1661,7 @@
 
   <div class="card">
     <h3>扩散 Diffusion<span class="tag y8">Stage 8</span></h3>
-    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">Diffusion（扩散）：粒子由于随机运动，从高浓度区域<b>净移动</b>到低浓度区域的过程——在气体和液体中都会发生（固体粒子只能原地振动，不会扩散）。温度升高，粒子动能增加，扩散速率加快。<b>注：</b>在现行0653大纲里，diffusion的正式定义和考点被归在<b>生物B3（Movement in and out of cells）</b>而不是化学C1，这里放出来是帮助建立粒子模型的整体图景，正式默写定义以B3为准。</p>
+    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">Diffusion（扩散）：粒子由于随机运动，从高浓度区域<b>净移动</b>到低浓度区域的过程——在气体和液体中都会发生（固体粒子只能原地振动，不会扩散）。温度升高，粒子动能增加，扩散速率加快。<b>注：</b>在现行0653大纲里，diffusion的正式定义和考点被归在<b>生物B3（Movement in and out of cells）</b>而不是化学C2，这里放出来是帮助建立粒子模型的整体图景，正式默写定义以B3为准。</p>
   </div>
 
   <div class="card red">
@@ -1495,17 +1679,23 @@
     <p>Q: Explain, in terms of particles, why the pressure of a fixed volume of gas increases when it is heated.<br>A: When the gas is heated, its particles gain <b>kinetic energy</b> and move <b>faster</b>. This means the particles collide with the walls of the container <b>more frequently</b> and with <b>greater force</b>, which increases the pressure.</p>
   </div>
 
+  <div class="card green" data-ix="states">
+    <h3>互动：加热和冷却，看粒子怎么动<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <p style="margin:0 0 .4rem;font-size:.92rem;color:var(--ink-soft);">拖动温度滑块，看水从<b>固态 → 液态 → 气态</b>时，粒子的排列和运动怎么变化。</p>
+    <div class="ix-body"></div>
+  </div>
+
+  <div class="ix-link">更多互动（外部网站）：<a href="https://phet.colorado.edu/en/simulations/states-of-matter-basics" target="_blank" rel="noopener">States of Matter: Basics（物质三态）</a> — 加热、冷却、压缩粒子，观察固、液、气三态的变化。<br>来源：PhET Interactive Simulations, University of Colorado Boulder。点击后会在新页面打开，需要网络。</div>
   </div>
 </details>
 
-<details class="topic" id="c2" open>
+<details class="topic" id="c3" open>
   <summary>
-    <span class="sec-num">C2</span>
+    <span class="sec-num">C3</span>
     <h2>原子、元素与化合物<span class="en">Atoms, Elements and Compounds</span></h2>
     <span class="chev">︾</span>
   </summary>
-  <div class="topic-body">
-<span id="c2-jump" class="jump-anchor" aria-hidden="true"></span>
+  <div class="topic-body">  <span id="c3-jump" class="jump-anchor" aria-hidden="true"></span>
 
   <div class="card">
     <h3>原子的基本结构（必背）<span class="tag core">Core</span><span class="tag y8">Stage 8</span></h3>
@@ -1572,527 +1762,27 @@
     <p>Q: Explain the difference between a mixture and a compound, using air and water as examples.<br>A: Air is a <b>mixture</b> of gases (mainly nitrogen and oxygen) that are not chemically combined — each gas keeps its own properties, and the proportions can vary. Water is a <b>compound</b> — hydrogen and oxygen are chemically combined in a <b>fixed ratio</b> (H₂O), forming a substance with completely different properties from either hydrogen or oxygen gas.</p>
   </div>
 
-  </div>
-</details>
-
-<details class="topic" id="c3" open>
-  <summary>
-    <span class="sec-num">C3</span>
-    <h2>计量化学<span class="en">Stoichiometry</span></h2>
-    <span class="chev">︾</span>
-  </summary>
-  <div class="topic-body">
-<span id="c3-jump" class="jump-anchor" aria-hidden="true"></span>
-
-  <div class="card">
-    <h3>相对原子质量与相对分子质量<span class="tag core">Core</span><span class="tag igcse">IGCSE专属</span></h3>
-    <dl>
-      <div><dt>Relative atomic mass (Aᵣ)<span class="zh">相对原子质量</span></dt><dd>一个原子的平均质量，相对于¹²C原子质量的1/12——周期表里每个元素下方那个数字就是它。</dd></div>
-      <div><dt>Relative molecular mass (Mᵣ)<span class="zh">相对分子质量</span></dt><dd>一个分子中所有原子的相对原子质量<b>加总</b>。</dd></div>
-    </dl>
-    <div class="model-answer">
-      <span class="ma-label">答题模板 Model Answer — 计算题</span>
-      <p>Q: 求 CO₂（Aᵣ: C=12, O=16）的相对分子质量。<br>A: Mᵣ(CO₂) = 12 + (16 × 2) = 12 + 32 = <b>44</b>。</p>
-    </div>
+  <div class="card " data-ix="atom">
+    <h3>互动：搭一个原子 Build an Atom<span class="tag core">Core</span><span class="tag y8">Stage 8</span></h3>
+    <p style="margin:0 0 .4rem;font-size:.92rem;color:var(--ink-soft);">点 <b>+ / −</b> 增减质子、中子、电子，看元素、质量数和电荷怎么变，再完成下面的小任务。</p>
+    <div class="ix-body"></div>
   </div>
 
-  <div class="card">
-    <h3>化学方程式的书写与配平（必背）<span class="tag core">Core</span><span class="tag igcse">IGCSE专属</span></h3>
-    <dl>
-      <div><dt>Word equation<span class="zh">文字方程式</span></dt><dd>用反应物和生成物的名称表示反应，例：magnesium + oxygen → magnesium oxide。</dd></div>
-      <div><dt>Symbol equation<span class="zh">符号方程式</span></dt><dd>用化学式表示反应，且必须<b>配平（balanced）</b>——方程式两边每种原子的数量必须相等，例：2Mg + O₂ → 2MgO。</dd></div>
-    </dl>
-    <div class="note"><b>配平技巧：</b>只能改变化学式前面的<b>系数（coefficient）</b>，绝不能改动化学式本身的<b>下标</b>（比如不能把O₂改成O₃来凑数）——下标一旦改变，就变成了完全不同的物质。建议从数量最"特殊"或出现次数最少的原子开始配平，最后再检查O和H。<b>State symbols（状态符号）</b>：(s)固态、(l)液态、(g)气态、(aq)水溶液——Extended答题经常要求写全。</div>
-  </div>
-
-  <div class="card red">
-    <h3>摩尔 The Mole<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
-    <p style="margin:0 0 0.6rem 0;font-size:0.92rem;">Mole（摩尔，符号 mol）是化学中"数粒子个数"的计量单位，1 mol 任何物质都含有 <b>6.02 × 10²³</b> 个粒子（阿伏伽德罗常数 Avogadro constant）。</p>
-    <p style="margin:0;font-size:0.92rem;">核心公式：<b>moles = mass ÷ Mᵣ</b>（摩尔数 = 质量 ÷ 相对分子质量）</p>
-    <div class="note red"><b>常温常压下（r.t.p.）气体的摩尔体积：</b>任何气体，1 mol 在常温常压下的体积都约等于 <b>24 dm³</b>（24,000 cm³）——这个数字不需要推导，直接记住。</div>
-    <div class="model-answer">
-      <span class="ma-label">答题模板 Model Answer — 计算题</span>
-      <p>Q: 求 8.8g CO₂（Mᵣ=44）的物质的量（摩尔数）。<br>A: moles = mass ÷ Mᵣ = 8.8 ÷ 44 = <b>0.2 mol</b>。</p>
-    </div>
-  </div>
-
-  <div class="card">
-    <h3>从方程式计算<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
-    <p style="margin:0 0 0.6rem 0;font-size:0.92rem;">配平后的方程式里，各物质前的系数就是它们反应/生成时的<b>摩尔比</b>。步骤：① 把已知质量转换成摩尔数（moles = mass ÷ Mᵣ）→ ② 按方程式系数比例算出目标物质的摩尔数 → ③ 把摩尔数换算回质量（mass = moles × Mᵣ）。</p>
-    <div class="model-answer">
-      <span class="ma-label">答题模板 Model Answer — 计算题</span>
-      <p>Q: 2Mg + O₂ → 2MgO。已知 4.8g 镁（Mᵣ=24）完全反应，求生成氧化镁（Mᵣ=40）的质量。<br>A: moles of Mg = 4.8 ÷ 24 = 0.2 mol。由方程式比例 Mg : MgO = 2 : 2 = 1 : 1，所以 moles of MgO = 0.2 mol。mass of MgO = 0.2 × 40 = <b>8g</b>。</p>
-    </div>
-  </div>
-
-  <div class="card green">
-    <h3>溶液浓度 Concentration<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
-    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">Concentration（浓度）= moles ÷ volume（摩尔数 ÷ 体积，单位 mol/dm³）。溶液体积一定时，溶质的摩尔数越多，浓度越高；同一瓶溶液，取出的体积不管多少，浓度都不变（浓度是"每单位体积含多少摩尔"这个比例，不是总量）。</p>
-  </div>
-
+  <div class="ix-link">更多互动（外部网站）：<a href="https://phet.colorado.edu/en/simulations/build-an-atom" target="_blank" rel="noopener">Build an Atom（搭一个原子）</a> — 自己放入质子、中子、电子，看元素、电荷和质量怎么变。<br>来源：PhET Interactive Simulations, University of Colorado Boulder。点击后会在新页面打开，需要网络。</div>
   </div>
 </details>
 
 <details class="topic" id="c4" open>
   <summary>
     <span class="sec-num">C4</span>
-    <h2>电化学<span class="en">Electrochemistry</span></h2>
-    <span class="chev">︾</span>
-  </summary>
-  <div class="topic-body">
-<span id="c4-jump" class="jump-anchor" aria-hidden="true"></span>
-
-  <div class="card">
-    <h3>电解的基本概念（必背）<span class="tag core">Core</span><span class="tag igcse">IGCSE专属</span></h3>
-    <dl>
-      <div><dt>Electrolysis<span class="zh">电解</span></dt><dd>用电流分解一种含离子的化合物（electrolyte）的过程（the breakdown of an ionic compound, molten or in aqueous solution, by electricity）。</dd></div>
-      <div><dt>Electrolyte<span class="zh">电解质</span></dt><dd>能导电、并在电解时发生分解的物质——必须是<b>熔融态</b>或<b>水溶液</b>状态（固态时离子不能自由移动，不导电）。</dd></div>
-      <div><dt>Electrode<span class="zh">电极</span></dt><dd>插入电解质、连接电源的导体。</dd></div>
-    </dl>
-    <table>
-      <tr><th>电极</th><th>连接电源</th><th>发生的反应</th></tr>
-      <tr><td><b>Cathode 阴极</b></td><td>负极</td><td>吸引<b>阳离子</b>（cation），阳离子在此<b>得到电子</b>（reduction 还原）</td></tr>
-      <tr><td><b>Anode 阳极</b></td><td>正极</td><td>吸引<b>阴离子</b>（anion），阴离子在此<b>失去电子</b>（oxidation 氧化）</td></tr>
-    </table>
-    <div class="note"><b>记忆技巧：</b>"阳离子去阴极，阴离子去阳极"——听起来反直觉，但记住原理就不会搞混：阳离子带正电，被带负电的阴极吸引；阴离子带负电，被带正电的阳极吸引，异性相吸。</div>
-  </div>
-
-  <div class="card red">
-    <h3>熔融化合物的电解（举例）<span class="tag core">Core</span><span class="tag igcse">IGCSE专属</span></h3>
-    <p style="margin:0 0 0.6rem 0;font-size:0.92rem;">以电解熔融溴化铅（molten lead bromide, PbBr₂）为例：熔融状态下，Pb²⁺ 和 Br⁻ 离子都能自由移动。</p>
-    <ul class="compact">
-      <li><b>阴极</b>：Pb²⁺ 离子移向阴极，得到2个电子，被还原成<b>银白色的铅金属</b> — Pb²⁺ + 2e⁻ → Pb</li>
-      <li><b>阳极</b>：Br⁻ 离子移向阳极，失去电子，被氧化成<b>橙棕色的溴气</b> — 2Br⁻ → Br₂ + 2e⁻</li>
-    </ul>
-    <div class="note red">这是Extended常考的半反应式（half equation）写法基础——阴极得电子的反应叫reduction（还原），阳极失电子的反应叫oxidation（氧化），合起来叫redox reaction（氧化还原反应）。</div>
-  </div>
-
-  <div class="card">
-    <h3>电解的应用<span class="tag core">Core</span><span class="tag igcse">IGCSE专属</span></h3>
-    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">最主要的应用是<b>提取活性很强的金属</b>（见C9活性顺序表）——钾、钠、钙、镁、铝这些金属活性太强，无法用碳还原法从其化合物中提取出来，只能用电解（例如电解熔融氧化铝提取铝）。虽然电解耗电量大、成本高，但对这些金属来说是唯一可行的提取方式。</p>
-  </div>
-
-  <div class="card green">
-    <h3>电镀 Electroplating<span class="tag bg">背景拓展</span></h3>
-    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">Electroplating（电镀）：用电解的方法，在一种金属表面镀上一层薄薄的另一种金属。做法：把要镀的金属物件接<b>阴极</b>，镀层金属的纯金属块接<b>阳极</b>，电解质用含镀层金属离子的溶液（例如镀铜就用硫酸铜溶液）——阳极的铜不断溶解补充溶液中的Cu²⁺，阴极上的Cu²⁺不断被还原、沉积在物件表面，形成一层均匀的铜镀层。用途：防止腐蚀（如镀锌防锈，见C9）、增加美观（首饰镀金银）、提高导电性。</p>
-  </div>
-
-  <div class="model-answer">
-    <span class="ma-label">答题模板 Model Answer</span>
-    <p>Q: During the electrolysis of molten lead bromide, explain what happens at the cathode.<br>A: <b>Pb²⁺ ions</b> (cations) move towards the cathode, attracted by the negative electrode. At the cathode, each Pb²⁺ ion <b>gains two electrons</b> (reduction) and is discharged as <b>lead metal</b>: Pb²⁺ + 2e⁻ → Pb.</p>
-  </div>
-
-  </div>
-</details>
-
-<details class="topic" id="c5" open>
-  <summary>
-    <span class="sec-num">C5</span>
-    <h2>化学能量学<span class="en">Chemical Energetics</span></h2>
-    <span class="chev">︾</span>
-  </summary>
-  <div class="topic-body">
-<span id="c5-jump" class="jump-anchor" aria-hidden="true"></span>
-
-  <div class="card red">
-    <h3>放热反应 vs 吸热反应（必背区分）<span class="tag core">Core</span><span class="tag y8">Stage 8</span></h3>
-    <table>
-      <tr><th></th><th>Exothermic <span style="font-weight:400;">放热反应</span></th><th>Endothermic <span style="font-weight:400;">吸热反应</span></th></tr>
-      <tr><td>能量变化</td><td><b>释放</b>能量到周围环境</td><td>从周围环境<b>吸收</b>能量</td></tr>
-      <tr><td>周围温度变化</td><td>周围温度<b>升高</b></td><td>周围温度<b>降低</b></td></tr>
-      <tr><td>常见例子</td><td>燃烧（combustion）、中和反应（neutralisation）</td><td>热分解（thermal decomposition）、光合作用（photosynthesis）</td></tr>
-    </table>
-    <div class="note red"><span class="tag bg">背景</span> 这里的"放热/吸热"和B6光合作用、B12呼吸作用是同一件事从化学角度的说法——呼吸作用释放能量（放热），光合作用需要吸收光能才能进行（吸热）。</div>
-  </div>
-
-  <div class="card">
-    <h3>实验：柠檬酸 + 小苏打（吸热反应）<span class="tag core">Core</span><span class="tag y8">Stage 8</span></h3>
-    <p style="margin:0 0 10px;font-size:0.92rem;color:var(--ink-soft);">两种白色粉末加入纯净水后，温度从约22°C明显下降，同时冒出气泡。<b>温度下降 = 反应从周围吸收热量</b>，所以是<b>吸热反应（endothermic）</b>；气泡是<b>二氧化碳</b>。</p>
-    <img src="../../shared/images/chemistry/endothermic-citric-acid-experiment.jpg" alt="实验示意图：柠檬酸和碳酸氢钠加水，温度从22°C降到0°C并产生气泡 Citric acid and sodium hydrogencarbonate with water" style="width:100%;height:auto;border-radius:8px;border:1px solid var(--line);display:block;margin:0 auto 0.9rem auto;">
-    <table>
-      <tr><th>试剂 Reagent</th><th>英文</th><th>化学式</th></tr>
-      <tr><td>柠檬酸（白色粉末）</td><td>citric acid</td><td>C₆H₈O₇</td></tr>
-      <tr><td>小苏打（白色粉末）</td><td>sodium hydrogencarbonate (baking soda)</td><td>NaHCO₃</td></tr>
-      <tr><td>纯净水</td><td>pure water</td><td>H₂O</td></tr>
-    </table>
-    <table>
-      <tr><th>观察 Observation</th><th>说明 Explanation</th></tr>
-      <tr><td>干粉混合时没有反应</td><td>固体之间接触很少；加水后离子才能自由移动、互相碰撞</td></tr>
-      <tr><td>加水后冒出大量气泡</td><td>生成<b>二氧化碳 CO₂</b>（可用澄清石灰水检验，会变浑浊）</td></tr>
-      <tr><td>温度明显下降（22°C → 课上观察到约0°C）</td><td>反应从水和周围<b>吸收热量</b>，<b>吸热反应</b></td></tr>
-    </table>
-    <div class="note green"><b>化学方程式 Equation</b><br>
-      <span style="font-size:1.25rem;font-weight:700;">C₆H₈O₇ + 3NaHCO₃ → Na₃C₆H₅O₇ + 3H₂O + 3CO₂</span><br>
-      citric acid + sodium hydrogencarbonate → sodium citrate + water + carbon dioxide</div>
-    <div class="note"><b>对比：铁 + 硫</b>（C2）加热后发红光、温度升高 → <b>放热</b>；本实验温度降低 → <b>吸热</b>。<br>
-      <b>化学反应的证据</b>不止变色：<b>产生气体</b>和<b>温度变化</b>也是。</div>
-    <div class="note red"><span class="tag bg">注意</span> 只降温、没有气泡的话，更像硝酸铵溶于水——那是<b>溶解</b>吸热，不是化学反应。本实验有气泡并生成新物质，才是化学反应。</div>
-  </div>
-
-  <div class="card green">
-    <h3>怎么证明气泡是什么气体？气体检验 Tests for Gases<span class="tag core">Core</span><span class="tag y8">Stage 8</span></h3>
-    <p style="margin:0 0 10px;font-size:0.92rem;color:var(--ink-soft);">上面的实验里只看到"冒气泡"，还不能直接说是CO₂，要<b>做检验</b>才算证据。三种气体的检验方法要会背：</p>
-    <img src="../../shared/images/chemistry/splint-test-hydrogen-oxygen.jpg" alt="木条检验氢气和氧气示意图 The splint test for hydrogen and oxygen" style="width:100%;height:auto;border-radius:8px;border:1px solid var(--line);display:block;margin:0 auto 0.9rem auto;">
-    <table>
-      <tr><th>气体 Gas</th><th>检验方法 Test</th><th>阳性现象 Positive result</th><th>反应 / 原因</th></tr>
-      <tr><td><b>Hydrogen</b> 氢气 H₂</td><td>用<b>点燃的木条</b>（lit splint）靠近试管口</td><td>发出<b>"噗"的爆鸣声</b>（squeaky pop）</td><td>2H₂ + O₂ → 2H₂O<br><span style="color:var(--ink-soft);font-size:0.88rem;">氢气和空气中的氧气快速燃烧，生成水</span></td></tr>
-      <tr><td><b>Oxygen</b> 氧气 O₂</td><td>用<b>带火星的木条</b>（glowing splint）伸入试管</td><td>木条<b>复燃</b>（relights）</td><td><span style="color:var(--ink-soft);font-size:0.88rem;">氧气助燃（supports combustion），浓度高于空气</span></td></tr>
-      <tr><td><b>Carbon dioxide</b> 二氧化碳 CO₂</td><td>把气体通入<b>澄清石灰水</b>（limewater）</td><td>石灰水变<b>浑浊</b>（milky / cloudy）</td><td>Ca(OH)₂ + CO₂ → CaCO₃ + H₂O<br><span style="color:var(--ink-soft);font-size:0.88rem;">生成不溶于水的碳酸钙（白色沉淀）</span></td></tr>
-    </table>
-    <ul class="compact">
-      <li><b>氢气</b>的"噗"声很短，木条<b>点着</b>才用；<b>氧气</b>用的是<b>只有火星</b>的木条，不是火焰。</li>
-      <li><b>石灰水</b>是氢氧化钙溶液 calcium hydroxide solution。气体要<b>通入</b>溶液里（bubble through），不是在上方闻。</li>
-      <li>CO₂继续通入过量，浑浊会<b>变回澄清</b>（生成可溶的碳酸氢钙 calcium hydrogencarbonate）。要写"<b>变浑浊</b>"，别写成"变白"。</li>
-    </ul>
-    <img src="../../shared/images/chemistry/limewater-test-co2.jpg" alt="二氧化碳通入石灰水变浑浊示意图 Limewater test for carbon dioxide" style="width:100%;height:auto;border-radius:8px;border:1px solid var(--line);display:block;margin:0.9rem auto;">
-    <div class="note green"><b>回到本实验：</b>把柠檬酸和小苏打反应产生的气体导入石灰水，石灰水<b>变浑浊</b> → 证明气泡是<b>二氧化碳</b>。常见气体检验的总表在 C12（实验技巧与化学分析）。</div>
-  </div>
-
-  <div class="model-answer">
-    <span class="ma-label">答题模板 Model Answer</span>
-    <p>Q: Describe a test to show that the gas given off is carbon dioxide.<br>A: <b>Bubble</b> the gas through <b>limewater</b>. If the gas is carbon dioxide, the limewater turns <b>milky (cloudy)</b>.</p>
-  </div>
-
-  <div class="card">
-    <h3>能量变化图 Energy Level Diagrams<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
-    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">用图像表示反应物和生成物的能量高低：<b>放热反应</b>——生成物的能量线画得<b>比反应物低</b>（能量净释放）；<b>吸热反应</b>——生成物的能量线画得<b>比反应物高</b>（能量净吸收）。反应物能量线到图中最高点之间的差距，代表<b>活化能（activation energy）</b>——反应要发生所需跨过的能量门槛（见C6碰撞理论）。</p>
-  </div>
-
-  <div class="card green">
-    <h3>从化学键角度理解（为什么会放热/吸热）<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
-    <ul class="compact">
-      <li><b>断开化学键（bond breaking）需要吸收能量</b> — 因为要克服原子间的吸引力</li>
-      <li><b>形成化学键（bond making）会释放能量</b> — 原子结合成更稳定的状态</li>
-    </ul>
-    <div class="note green"><b>净能量变化 = 断键吸收的能量 − 成键释放的能量</b>。如果成键释放的能量<b>大于</b>断键吸收的能量，多余的能量就以热的形式释放出来，整体表现为<b>放热反应</b>；反过来，如果断键需要的能量<b>大于</b>成键释放的能量，反应就需要持续从外界吸收能量，表现为<b>吸热反应</b>。</div>
-  </div>
-
-  <div class="model-answer">
-    <span class="ma-label">答题模板 Model Answer</span>
-    <p>Q: Explain, in terms of bond breaking and bond making, why combustion is an exothermic reaction.<br>A: During combustion, chemical bonds in the reactants are <b>broken</b>, which requires an input of energy. New bonds form in the products, which <b>releases</b> energy. In combustion, the energy released when the new bonds form is <b>greater than</b> the energy needed to break the original bonds, so there is a net release of energy to the surroundings — the temperature of the surroundings increases.</p>
-  </div>
-
-  </div>
-</details>
-
-<details class="topic" id="c6" open>
-  <summary>
-    <span class="sec-num">C6</span>
-    <h2>化学反应<span class="en">Chemical Reactions</span></h2>
-    <span class="chev">︾</span>
-  </summary>
-  <div class="topic-body">
-<span id="c6-jump" class="jump-anchor" aria-hidden="true"></span>
-
-  <div class="card">
-    <h3>物理变化 vs 化学变化（必背区分）<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
-    <table>
-      <tr><th></th><th class="yn-head">物理变化 Physical</th><th class="yn-head">化学变化 Chemical</th></tr>
-      <tr><td>是否生成新物质</td><td class="yn-cell"><span class="yn no">✗</span></td><td class="yn-cell"><span class="yn yes">✓</span></td></tr>
-      <tr><td>是否容易逆转</td><td class="yn-cell"><span class="yn yes">✓</span><br><span class="zh" style="font-size:0.78rem;">通常容易逆转</span></td><td class="yn-cell"><span class="yn no">✗</span><br><span class="zh" style="font-size:0.78rem;">通常难以逆转</span></td></tr>
-      <tr><td>常见例子</td><td>物态变化（熔化/沸腾）、溶解、切割</td><td>燃烧、生锈、加热分解、沉淀反应</td></tr>
-    </table>
-  </div>
-
-  <div class="card">
-    <h3>常见反应类型<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
-    <dl>
-      <div><dt>Combustion<span class="zh">燃烧</span></dt><dd>物质与氧气反应，放出能量（放热），常伴随光和热，例：甲烷燃烧 CH₄ + 2O₂ → CO₂ + 2H₂O。</dd></div>
-      <div><dt>Thermal decomposition<span class="zh">热分解</span></dt><dd>一种化合物受热分解成两种或以上更简单的物质，例：碳酸钙受热分解 CaCO₃ → CaO + CO₂。</dd></div>
-      <div><dt>Precipitation<span class="zh">沉淀反应</span></dt><dd>两种可溶性溶液混合，生成一种不溶性固体（沉淀 precipitate），例：硝酸银溶液 + 氯化钠溶液 → 氯化银沉淀（白色）+ 硝酸钠溶液。</dd></div>
-    </dl>
-  </div>
-
-  <div class="card red">
-    <h3>反应速率的影响因素（必背，碰撞理论）<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
-    <ul class="compact">
-      <li><b>Concentration 浓度升高</b> — 单位体积内粒子数增多，碰撞频率增加 → 反应加快</li>
-      <li><b>Temperature 温度升高</b> — 粒子动能增大、运动更快，碰撞更频繁<b>且更有效</b>（更多碰撞能量超过反应所需的最低能量）→ 反应加快</li>
-      <li><b>Surface area 表面积增大</b>（如把固体磨成粉末）— 暴露在外、能接触到其他反应物的粒子增多 → 反应加快</li>
-      <li><b>Catalyst 加入催化剂</b> — 降低反应所需的最低能量门槛 → 反应加快（见下方）</li>
-    </ul>
-    <div class="note red"><b>碰撞理论（collision theory）核心逻辑：</b>反应要发生，粒子之间必须<b>碰撞</b>，而且碰撞时的能量要达到<b>活化能（activation energy）</b>这个最低门槛，这样的碰撞才叫"有效碰撞"。上面四个因素本质上都是在增加"碰撞频率"或"有效碰撞比例"，没有第三条路。</div>
-  </div>
-
-  <div class="card">
-    <h3>实验：碘钟反应（版本一：铁(III)版）Iodine Clock — Version 1<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
-    <img src="../../shared/images/chemistry/iodine-clock-experiment.jpg" alt="碘钟实验示意图：原理、试剂、步骤、颜色变化和影响因素 Iodine clock experiment overview" style="width:100%;height:auto;border-radius:8px;border:1px solid var(--line);display:block;margin:0 auto 0.9rem auto;">
-    <p style="margin:0 0 0.6rem 0;font-size:0.92rem;">碘钟有三种常见配方，下面依次介绍：<b>版本一 铁(III)版</b>、<b>版本二 过氧化氢版</b>、<b>版本三 维生素 C 家用版</b>。现象都很相似：<b>两瓶透明溶液倒在一起，先什么都没发生，过几秒到几十秒后，突然变成深蓝（蓝黑）色</b>。变色前的等待时间可以用秒表计时，所以叫"化学秒表"（chemical clock）。</p>
-    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>① 试剂 Reagents</b></p>
-    <table>
-      <thead><tr><th>溶液 Solution</th><th>成分 Substance</th><th>化学式 Formula</th><th>作用 Role</th></tr></thead>
-      <tbody>
-        <tr><td rowspan="2"><b>A</b></td><td>氯化铁(III) iron(III) chloride</td><td>FeCl₃</td><td>提供 Fe³⁺，把 I⁻ 氧化成 I₂ oxidising agent；溶液本身是<b>淡黄色</b></td></tr>
-        <tr><td>稀硫酸 dilute sulfuric acid</td><td>H₂SO₄</td><td>让溶液保持酸性，Fe³⁺ 不会变成沉淀 keeps the solution acidic</td></tr>
-        <tr><td rowspan="3"><b>B</b></td><td>碘化钾 potassium iodide</td><td>KI</td><td>提供碘离子 I⁻ source of iodide ions</td></tr>
-        <tr><td>硫代硫酸钠 sodium thiosulfate</td><td>Na₂S₂O₃</td><td>"吃掉"碘、决定等待时间 uses up I₂ and sets the delay</td></tr>
-        <tr><td>淀粉 starch</td><td>(C₆H₁₀O₅)ₙ</td><td>指示剂：遇碘变蓝黑 indicator (blue-black with iodine)</td></tr>
-      </tbody>
-    </table>
-    <p style="margin:0.9rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>② 现象 Observations</b></p>
-    <table>
-      <thead><tr><th>阶段</th><th>你看到的</th><th>其实发生了什么（简单版）</th></tr></thead>
-      <tbody>
-        <tr><td>① 混合 A + B</td><td>两瓶透明液体混合，<b>无色或很淡的黄色</b>（来自 Fe³⁺）</td><td>反应已经开始了，只是看不出来</td></tr>
-        <tr><td>② 等待</td><td>颜色不变，几秒～几十秒</td><td>反应不断生成<b>碘</b>，但碘马上被溶液里的硫代硫酸钠"吃掉"，所以看不到碘的颜色</td></tr>
-        <tr><td>③ 突然变色</td><td><b>瞬间变深蓝/蓝黑</b></td><td>"吃碘"的物质用完了，碘开始积累，遇到<b>淀粉</b>就变蓝黑（和 B4 检验淀粉的碘液实验是同一个反应）</td></tr>
-        <tr><td>④ 颜色变深、变化</td><td>越来越深，看起来偏<b>深绿/墨绿</b>，有时会偏<b>黄褐色</b></td><td>蓝黑色的淀粉-碘复合物，加上溶液里本来就有的<b>黄色 Fe³⁺</b>，叠在一起就显得偏绿；碘继续增多、淀粉"装不下"时，多出来的<b>游离碘是黄褐色</b>，颜色就会偏黄</td></tr>
-        <tr><td>⑤ 再加一种透明液体</td><td>整杯的颜色褪去，变回<b>透明（无色或很淡的颜色）</b></td><td>加入的是<b>硫代硫酸钠溶液</b>（还原剂），把碘变回无色的碘离子；没有碘，淀粉就不显蓝</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="card green">
-    <h3>版本一：解释与化学式 Why It Works<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
-    <p style="margin:0 0 0.5rem 0;font-size:0.92rem;">这一张是超前内容，Y8 现在可以跳过。</p>
-    <ul class="compact">
-      <li><b>慢反应：</b>铁(III)离子 Fe³⁺ 把碘离子 I⁻ 氧化成碘 I₂，自己被还原成铁(II)离子 Fe²⁺。</li>
-      <li><b>快反应：</b>硫代硫酸钠立刻把 I₂ 变回无色的 I⁻，所以<b>硫代硫酸钠没用完之前不会变色</b>。</li>
-      <li>硫代硫酸钠用完后，I₂ 积累，与淀粉形成<b>蓝黑色复合物</b>。</li>
-      <li>最后再加硫代硫酸钠，I₂ 又被还原成 I⁻，蓝色消失。</li>
-      <li>这是<b>氧化还原反应</b>：Fe³⁺ 得电子变成 Fe²⁺，I⁻ 失电子变成 I₂。</li>
-    </ul>
-    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>离子方程式 Ionic equations</b></p>
-    <div style="margin:0.3rem 0;padding:0.7rem 0.8rem;background:#fff;border:1.5px solid var(--line);border-radius:8px;font-family:Georgia,'Times New Roman',serif;font-size:1.05rem;line-height:1.9;">
-      <b>slow（慢，决定速率）:</b> 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂<br>
-      <b>fast（快）:</b> I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻
-    </div>
-    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>完整化学方程式 Full equations</b></p>
-    <div style="margin:0.3rem 0;padding:0.7rem 0.8rem;background:#fff;border:1.5px solid var(--line);border-radius:8px;font-family:Georgia,'Times New Roman',serif;font-size:1.05rem;line-height:1.9;">
-      <b>slow（慢）:</b> 2FeCl₃ + 2KI → 2FeCl₂ + 2KCl + I₂<br>
-      <b>fast（快）:</b> I₂ + 2Na₂S₂O₃ → 2NaI + Na₂S₄O₆<br>
-      <span style="font-size:0.85rem;color:var(--ink-soft);font-family:-apple-system,'Segoe UI','PingFang SC',sans-serif;">FeCl₂ = 氯化亚铁 iron(II) chloride；Na₂S₄O₆ = 连四硫酸钠 sodium tetrathionate</span>
-    </div>
-    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>最后一步：加硫代硫酸钠褪色 Decolourising</b></p>
-    <div style="margin:0.3rem 0 0.6rem 0;padding:0.7rem 0.8rem;background:#fff;border:1.5px solid var(--line);border-radius:8px;font-family:Georgia,'Times New Roman',serif;font-size:1.05rem;line-height:1.9;">
-      I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻
-    </div>
-    <div class="note"><b>颜色小贴士：</b>Fe³⁺ 的溶液是<b>黄色</b>，Fe²⁺ 的溶液是<b>很淡的绿色</b>，所以反应结束后溶液可能带一点点淡黄或淡绿，不一定是完全无色。硫代硫酸钠遇较强的酸会慢慢分解（析出硫、放出 SO₂），所以 A、B 要<b>做实验时才混合</b>，不要提前混在一起。</div>
-  </div>
-
-  <div class="card">
-    <h3>实验：碘钟反应（版本二：过氧化氢版）Iodine Clock — Version 2<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
-    <p style="margin:0 0 0.6rem 0;font-size:0.92rem;">这个版本用<b>过氧化氢</b>来氧化碘离子，两瓶溶液都是<b>无色透明</b>的，是英国皇家化学会（RSC）课堂演示里最常见的配方。</p>
-    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>① 试剂 Reagents</b></p>
-    <table>
-      <thead><tr><th>溶液 Solution</th><th>成分 Substance</th><th>化学式 Formula</th><th>作用 Role</th></tr></thead>
-      <tbody>
-        <tr><td rowspan="3"><b>A</b></td><td>淀粉 starch</td><td>(C₆H₁₀O₅)ₙ</td><td>指示剂：遇碘变蓝黑 indicator (blue-black with iodine)</td></tr>
-        <tr><td>碘化钾 potassium iodide</td><td>KI</td><td>提供碘离子 I⁻ source of iodide ions</td></tr>
-        <tr><td>硫代硫酸钠 sodium thiosulfate</td><td>Na₂S₂O₃</td><td>"吃掉"碘、决定等待时间 uses up I₂ and sets the delay</td></tr>
-        <tr><td rowspan="2"><b>B</b></td><td>过氧化氢 hydrogen peroxide</td><td>H₂O₂</td><td>氧化剂：把 I⁻ 氧化成 I₂ oxidising agent</td></tr>
-        <tr><td>乙酸 ethanoic acid</td><td>CH₃COOH</td><td>提供氢离子 H⁺ source of H⁺ ions</td></tr>
-      </tbody>
-    </table>
-    <p style="margin:0.9rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>② 现象 Observations</b></p>
-    <table>
-      <thead><tr><th>阶段</th><th>你看到的</th><th>其实发生了什么（简单版）</th></tr></thead>
-      <tbody>
-        <tr><td>① 混合 A + B</td><td>两瓶无色液体混合，仍然是<b>无色</b></td><td>反应已经开始了，只是看不出来</td></tr>
-        <tr><td>② 等待</td><td>无色，几秒～几十秒</td><td>反应不断生成<b>碘</b>，但碘马上被溶液里的硫代硫酸钠"吃掉"，所以没有颜色</td></tr>
-        <tr><td>③ 突然变色</td><td><b>瞬间变深蓝/蓝黑</b></td><td>"吃碘"的物质用完了，碘开始积累，遇到<b>淀粉</b>就变蓝黑（和 B4 检验淀粉的碘液实验是同一个反应）</td></tr>
-        <tr><td>④ 颜色变深、变化</td><td>越来越深，可能偏<b>深绿/墨绿</b>，也可能偏<b>黄褐色</b></td><td>碘越来越多：蓝黑色的淀粉-碘复合物，加上黄褐色的游离碘溶液，叠在一起看起来可能偏绿；碘再多一些，整杯会偏黄褐</td></tr>
-        <tr><td>⑤ 再加一种透明液体</td><td>变回<b>无色</b></td><td>加入的是<b>还原剂</b>（常见的是硫代硫酸钠溶液或维生素 C 溶液），把碘变回无色的碘离子；没有碘，淀粉就不显蓝</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="card green">
-    <h3>版本二：解释与化学式 Why It Works<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
-    <p style="margin:0 0 0.5rem 0;font-size:0.92rem;">这一张是超前内容，Y8 现在可以跳过。</p>
-    <ul class="compact">
-      <li><b>慢反应</b>不断生成 I₂，但<b>快反应</b>立刻把 I₂ 变回无色的 I⁻，所以<b>硫代硫酸钠没用完之前不会变色</b>。</li>
-      <li>硫代硫酸钠用完后，I₂ 积累，与淀粉形成<b>蓝黑色复合物</b>。</li>
-      <li>最后再加硫代硫酸钠（或维生素 C），I₂ 又被还原成 I⁻，蓝色消失。</li>
-      <li>这是<b>氧化还原反应</b>：I⁻ 被氧化成 I₂，I₂ 又被还原回 I⁻。</li>
-    </ul>
-    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>离子方程式 Ionic equations</b></p>
-    <div style="margin:0.3rem 0;padding:0.7rem 0.8rem;background:#fff;border:1.5px solid var(--line);border-radius:8px;font-family:Georgia,'Times New Roman',serif;font-size:1.05rem;line-height:1.9;">
-      <b>slow（慢，决定速率）:</b> H₂O₂ + 2I⁻ + 2H⁺ → I₂ + 2H₂O<br>
-      <b>fast（快）:</b> I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻
-    </div>
-    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>完整化学方程式 Full equations</b></p>
-    <div style="margin:0.3rem 0;padding:0.7rem 0.8rem;background:#fff;border:1.5px solid var(--line);border-radius:8px;font-family:Georgia,'Times New Roman',serif;font-size:1.05rem;line-height:1.9;">
-      <b>slow（慢）:</b> H₂O₂ + 2KI + 2CH₃COOH → I₂ + 2CH₃COOK + 2H₂O<br>
-      <b>fast（快）:</b> I₂ + 2Na₂S₂O₃ → 2NaI + Na₂S₄O₆<br>
-      <span style="font-size:0.85rem;color:var(--ink-soft);font-family:-apple-system,'Segoe UI','PingFang SC',sans-serif;">Na₂S₄O₆ = 连四硫酸钠 sodium tetrathionate；CH₃COOK = 乙酸钾 potassium ethanoate</span>
-    </div>
-    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>最后一步：加硫代硫酸钠褪色 Decolourising</b></p>
-    <div style="margin:0.3rem 0 0.6rem 0;padding:0.7rem 0.8rem;background:#fff;border:1.5px solid var(--line);border-radius:8px;font-family:Georgia,'Times New Roman',serif;font-size:1.05rem;line-height:1.9;">
-      I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻
-    </div>
-    <div class="note">硫代硫酸钠和酸不能提前混在同一瓶里（会放出有毒的 SO₂、析出硫），所以配方里把它们分在 A、B 两瓶。</div>
-  </div>
-
-  <div class="card">
-    <h3>实验：碘钟反应（版本三：维生素 C 家用版）Vitamin C Clock — Version 3<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
-    <p style="margin:0 0 0.6rem 0;font-size:0.92rem;">用家里和药店就能买到的东西做的碘钟，现象和前两个版本一样：<b>两杯无色透明的溶液混合，等一会儿，突然变深蓝（蓝黑）</b>。再加一点维生素 C 溶液，又变回<b>无色</b>。这里是<b>维生素 C</b> 在"吃碘"，作用相当于版本一、二里的硫代硫酸钠。</p>
-    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>① 试剂 Reagents</b></p>
-    <table>
-      <thead><tr><th>溶液 Solution</th><th>成分 Substance</th><th>化学式 Formula</th><th>说明 Note</th></tr></thead>
-      <tbody>
-        <tr><td rowspan="3"><b>A</b>（无色）</td><td>水 water</td><td>H₂O</td><td></td></tr>
-        <tr><td>维生素 C vitamin C（抗坏血酸 ascorbic acid）</td><td>C₆H₈O₆</td><td>维生素 C 药片压碎溶于水</td></tr>
-        <tr><td>碘酒 iodine tincture</td><td>I₂（溶在酒精 ethanol C₂H₅OH 里）</td><td>本来是红褐色，加入维生素 C 后立刻变<b>无色</b></td></tr>
-        <tr><td rowspan="3"><b>B</b>（无色）</td><td>水 water</td><td>H₂O</td><td></td></tr>
-        <tr><td>过氧化氢 hydrogen peroxide（3%）</td><td>H₂O₂</td><td>氧化剂 oxidising agent</td></tr>
-        <tr><td>淀粉 starch</td><td>(C₆H₁₀O₅)ₙ</td><td>遇碘变蓝黑 turns blue-black with iodine</td></tr>
-      </tbody>
-    </table>
-    <p style="margin:0.9rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>② 现象 Observations</b></p>
-    <table>
-      <thead><tr><th>阶段</th><th>你看到的</th><th>其实发生了什么（简单版）</th></tr></thead>
-      <tbody>
-        <tr><td>① 碘酒加进维生素 C</td><td>红褐色<b>马上消失</b>，变无色</td><td>维生素 C 把碘变成无色的碘离子</td></tr>
-        <tr><td>② 混合 A + B</td><td>保持<b>无色透明</b>，等待</td><td>过氧化氢不断把碘离子变回碘，维生素 C 又马上把碘"吃掉"，所以看不到碘</td></tr>
-        <tr><td>③ 维生素 C 用完</td><td><b>突然变深蓝/蓝黑</b></td><td>没有东西"吃碘"了，碘积累，遇淀粉变色</td></tr>
-        <tr><td>④ 再加维生素 C 溶液</td><td>变回<b>无色</b></td><td>碘又被还原成无色的碘离子</td></tr>
-      </tbody>
-    </table>
-    <div class="note"><b>气味 Smell：</b>
-      <ul class="compact">
-        <li><b>碘酒</b>有明显的<b>碘味</b>（有点像药水、碘伏的味道），而且含酒精，是整个实验里最主要的气味来源。</li>
-        <li>3% 的<b>过氧化氢</b>、<b>淀粉</b>、<b>维生素 C</b> 本身一般没有明显的气味。</li>
-        <li>所以混合后，一般只会闻到淡淡的碘味；变成蓝黑色、碘变多以后，碘味可能更明显一点。</li>
-        <li>闻气味的正确方法：用手把气味往鼻子的方向<b>扇</b>过来（waft），不要把鼻子凑到杯口。</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="card green">
-    <h3>版本三：解释与化学式 Why It Works<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
-    <p style="margin:0 0 0.5rem 0;font-size:0.92rem;">这一张是超前内容，Y8 现在可以跳过。</p>
-    <ul class="compact">
-      <li><b>维生素 C 把碘还原</b>成无色的 I⁻，同时自己被氧化。</li>
-      <li><b>过氧化氢又把 I⁻ 氧化</b>回 I₂，所以碘不断生成、又不断被维生素 C 吃掉，溶液一直无色。</li>
-      <li>维生素 C 用完后，I₂ 积累，与淀粉形成<b>蓝黑色复合物</b>。</li>
-      <li>再加维生素 C，I₂ 又被还原成 I⁻，蓝色消失。</li>
-    </ul>
-    <div style="margin:0.6rem 0 0.3rem 0;padding:0.7rem 0.8rem;background:#fff;border:1.5px solid var(--line);border-radius:8px;font-family:Georgia,'Times New Roman',serif;font-size:1.05rem;line-height:1.9;">
-      <b>vitamin C 吃碘:</b> C₆H₈O₆ + I₂ → C₆H₆O₆ + 2HI<br>
-      <b>H₂O₂ 把 I⁻ 变回 I₂:</b> H₂O₂ + 2I⁻ + 2H⁺ → I₂ + 2H₂O
-    </div>
-  </div>
-
-  <div class="card red">
-    <h3>碘钟的学习要点 Learning Points<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
-    <table>
-      <thead><tr><th></th><th>版本一 铁(III)版</th><th>版本二 过氧化氢版</th><th>版本三 维生素 C 版</th></tr></thead>
-      <tbody>
-        <tr><td><b>生成碘的方式</b></td><td>Fe³⁺ 把 I⁻ 氧化成 I₂</td><td>H₂O₂ 把 I⁻ 氧化成 I₂</td><td>碘酒本身有 I₂，被维生素 C 还原后，由 H₂O₂ 再生成</td></tr>
-        <tr><td><b>"吃碘"的物质</b></td><td>硫代硫酸钠</td><td>硫代硫酸钠</td><td>维生素 C</td></tr>
-        <tr><td><b>指示剂</b></td><td>淀粉</td><td>淀粉</td><td>淀粉</td></tr>
-        <tr><td><b>混合前溶液的颜色</b></td><td>氯化铁带淡黄色</td><td>无色</td><td>无色</td></tr>
-        <tr><td><b>变色后看到的</b></td><td>偏深绿（蓝黑 + 黄色 Fe³⁺）</td><td>蓝黑，浓时近黑</td><td>蓝黑</td></tr>
-        <tr><td><b>变回无色，要加</b></td><td>硫代硫酸钠</td><td>硫代硫酸钠（或维生素 C）</td><td>维生素 C</td></tr>
-      </tbody>
-    </table>
-    <div class="note red"><b>这个实验是想讲什么？</b>
-      <ul class="compact">
-        <li><b>反应速率可以测量：</b>"变色前的时间"越短 = 反应越快。</li>
-        <li><b>影响因素：</b>溶液<b>更浓</b>或<b>更热</b>，变蓝的时间会<b>缩短</b>（对应上一张卡片的浓度、温度）。</li>
-        <li><b>颜色变化是化学反应的证据</b>（C6 第一张卡片）；而且颜色是"突然"出现的，说明反应一直在悄悄进行。</li>
-        <li><b>为什么要先等一会儿：</b>反应一开始就在生成碘，但碘马上被"吃掉"，等"吃碘"的物质用完才看得见。</li>
-        <li><b>蓝黑色是什么：</b>淀粉遇碘变蓝黑，稀的时候偏蓝，浓的时候偏黑，和 B4 检验淀粉用的碘液是同一个反应。</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="model-answer">
-    <span class="ma-label">答题模板 Model Answer</span>
-    <p>Q: In the iodine clock reaction, two colourless solutions are mixed. After a short time the mixture suddenly turns dark blue. Explain why, and suggest how to make the colour appear sooner.<br>A: The reaction makes <b>iodine</b> from the start. At first the iodine is used up straight away by another substance in the mixture, so the solution stays <b>colourless</b>. When that substance has been used up, iodine builds up and reacts with <b>starch</b> to give a <b>dark blue</b> colour. To make the colour appear sooner, use <b>more concentrated</b> solutions or <b>warm</b> the solutions, because the particles collide <b>more often</b> and with <b>more energy</b>, so the reaction is faster.</p>
-  </div>
-
-  <div class="card">
-    <h3>催化剂 Catalysts<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
-    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">Catalyst（催化剂）：能加快化学反应速率、但<b>反应前后本身质量和化学性质不变</b>（不被消耗）的物质。它的作用机制是<b>降低反应所需的活化能</b>，让更多碰撞能达到"有效碰撞"的门槛，而不是给粒子额外增加动能。<span class="tag bg">背景</span> 这个概念和B5讲的"酶"本质上是同一回事——酶就是一种生物催化剂，作用原理相通。</p>
-  </div>
-
-  <div class="card green">
-    <h3>可逆反应 Reversible Reactions<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
-    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">Reversible reaction（可逆反应）：反应生成的产物，在一定条件下又能<b>反过来</b>重新生成原来的反应物，用符号 ⇌ 表示（而不是普通的单向箭头 →）。当正反应速率和逆反应速率相等时，反应达到<b>平衡（equilibrium）</b>——此时反应物和生成物的量不再随时间变化（但反应本身并没有停止，是动态平衡）。</p>
-  </div>
-
-  <div class="model-answer">
-    <span class="ma-label">答题模板 Model Answer</span>
-    <p>Q: Explain, using collision theory, why increasing the temperature increases the rate of a reaction.<br>A: At a higher temperature, particles have <b>more kinetic energy</b> and move faster. This means they collide <b>more frequently</b>, and a <b>greater proportion of collisions have energy equal to or greater than the activation energy</b>, so more collisions are successful. Both effects increase the rate of reaction.</p>
-  </div>
-
-  </div>
-</details>
-
-<details class="topic" id="c7" open>
-  <summary>
-    <span class="sec-num">C7</span>
-    <h2>酸、碱与盐<span class="en">Acids, Bases and Salts</span></h2>
-    <span class="chev">︾</span>
-  </summary>
-  <div class="topic-body">
-<span id="c7-jump" class="jump-anchor" aria-hidden="true"></span>
-
-  <div class="card">
-    <h3>酸、碱、碱性物质的定义（必背）<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
-    <dl>
-      <div><dt>Acid<span class="zh">酸</span></dt><dd>溶于水时释放出<b>H⁺离子</b>（氢离子）的物质（a substance that forms aqueous solutions with a pH of less than 7）。</dd></div>
-      <div><dt>Base<span class="zh">碱性物质</span></dt><dd>能中和酸的物质（a substance that can neutralise an acid），氧化物和氢氧化物都可能是base。</dd></div>
-      <div><dt>Alkali<span class="zh">碱</span></dt><dd>能<b>溶于水</b>的base，溶于水时释放出<b>OH⁻离子</b>（氢氧根离子）（a soluble base that forms aqueous solutions with a pH greater than 7）。</dd></div>
-    </dl>
-    <div class="note"><b>Base 和 Alkali 的关系：</b>所有alkali都是base，但不是所有base都是alkali——base只有能<b>溶于水</b>才叫alkali（比如氧化铜CuO是base但不溶于水，所以不是alkali；氢氧化钠NaOH是base且能溶于水，所以是alkali）。</div>
-  </div>
-
-  <div class="card">
-    <h3>pH值与指示剂<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
-    <p style="margin:0 0 0.6rem 0;font-size:0.92rem;">pH scale（pH值范围）：0-14，<b>pH &lt; 7</b> 为酸性，<b>pH = 7</b> 为中性，<b>pH &gt; 7</b> 为碱性。数值越接近0酸性越强，越接近14碱性越强。</p>
-    <div class="note">Universal indicator（通用指示剂）遇不同pH会显示不同颜色，从红（强酸）→橙→黄→绿（中性）→蓝→紫（强碱），是判断溶液酸碱性最直接的实验工具。Litmus（石蕊）更简单，只能粗略判断：酸使石蕊变红，碱使石蕊变蓝。</div>
-  </div>
-
-  <div class="card red">
-    <h3>酸的三大通用反应（必背）<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
-    <table>
-      <tr><th>反应类型</th><th>反应物</th><th>生成物</th></tr>
-      <tr><td>与活泼金属反应</td><td>Acid + Metal</td><td>Salt + <b>Hydrogen 氢气</b></td></tr>
-      <tr><td>与碱/金属氧化物反应（中和）</td><td>Acid + Base</td><td>Salt + <b>Water 水</b></td></tr>
-      <tr><td>与碳酸盐反应</td><td>Acid + Carbonate</td><td>Salt + Water + <b>Carbon dioxide 二氧化碳</b></td></tr>
-    </table>
-    <div class="note red"><b>三个反应共同点：</b>都会生成一种<b>盐（salt）</b>，只是另一个生成物不同——记住"和金属反应产气体氢气""和碳酸盐反应产气体二氧化碳""和碱反应只产水（中和）"这三条，考试常要求写出对应的气体检验方法：氢气用点燃的木条靠近，会发出"噗"的一声（squeaky pop）；二氧化碳通入澄清石灰水会使其变浑浊。</div>
-  </div>
-
-  <div class="card green">
-    <h3>盐的命名规则<span class="tag core">Core</span><span class="tag igcse">IGCSE专属</span></h3>
-    <table>
-      <tr><th>使用的酸</th><th>生成的盐后缀</th></tr>
-      <tr><td>Hydrochloric acid 盐酸</td><td>-chloride 氯化物</td></tr>
-      <tr><td>Sulfuric acid 硫酸</td><td>-sulfate 硫酸盐</td></tr>
-      <tr><td>Nitric acid 硝酸</td><td>-nitrate 硝酸盐</td></tr>
-    </table>
-    <p style="margin:0.6rem 0 0 0;font-size:0.9rem;color:var(--ink-soft);">盐的前半部分名称来自参与反应的金属/碱，例：氢氧化铜 + 盐酸 → <b>copper chloride</b>（氯化铜）+ 水。</p>
-  </div>
-
-  <div class="card">
-    <h3>可溶性盐的制备<span class="tag ext">Extended</span><span class="tag y8">Stage 9</span></h3>
-    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">常用"过量固体法（excess solid method）"制备可溶性盐（当金属或不溶碱可以和酸反应时）：① 把不溶性的碱/金属/碳酸盐<b>过量</b>加入酸中，确保酸完全反应完；② 过滤（filter）去除多余未反应的固体；③ 把得到的盐溶液加热蒸发浓缩（evaporate），再冷却结晶（crystallise），得到盐的固体晶体。</p>
-  </div>
-
-  <div class="model-answer">
-    <span class="ma-label">答题模板 Model Answer</span>
-    <p>Q: Describe a test to show that a gas produced is carbon dioxide.<br>A: Bubble the gas through <b>limewater</b> (calcium hydroxide solution). If carbon dioxide is present, the limewater turns from colourless to <b>cloudy/milky</b>.</p>
-  </div>
-
-  </div>
-</details>
-
-<details class="topic" id="c8" open>
-  <summary>
-    <span class="sec-num">C8</span>
     <h2>元素周期表<span class="en">The Periodic Table</span></h2>
     <span class="chev">︾</span>
   </summary>
-  <div class="topic-body">
-<span id="c8-jump" class="jump-anchor" aria-hidden="true"></span>
+  <div class="topic-body">  <span id="c4-jump" class="jump-anchor" aria-hidden="true"></span>
 
   <div class="card">
     <h3>元素周期表全览（完整版，含相对原子质量）<span class="tag core">Core</span><span class="tag y8">Stage 7/9</span></h3>
-    <p style="margin:0 0 0.4rem 0;font-size:0.88rem;color:var(--ink-soft);">这是完整的 118 号元素周期表，和 0653 正式考试时发给学生的那张附表内容一致——每格从上到下是：<b>原子序数、元素符号、相对原子质量（relative atomic mass）、名称</b>。方框颜色代表金属/类金属/非金属/镧系/锕系，彩色描边代表 Group I、Group VII、Group 0 这三个重点族。Period 5–7 里绝大部分元素（尤其 104 号之后的人工合成元素）只是为了图完整，<b>不需要背，只有 Group I/VII/0 和过渡元素这几块是 C8 真正会考的内容</b>。</p>
+    <p style="margin:0 0 0.4rem 0;font-size:0.88rem;color:var(--ink-soft);">这是完整的 118 号元素周期表，和 0653 正式考试时发给学生的那张附表内容一致——每格从上到下是：<b>原子序数、元素符号、相对原子质量（relative atomic mass）、名称</b>。方框颜色代表金属/类金属/非金属/镧系/锕系，彩色描边代表 Group I、Group VII、Group 0 这三个重点族。Period 5–7 里绝大部分元素（尤其 104 号之后的人工合成元素）只是为了图完整，<b>不需要背，只有 Group I/VII/0 和过渡元素这几块是 C4 真正会考的内容</b>。</p>
     <div class="pt-wrap">
       <div class="pt-grid">
         <div class="pt-cell pt-axis" style="grid-column:1;grid-row:1;"><span class="pt-axis-label">Period ↓<br>Group →</span></div>
@@ -2335,14 +2025,263 @@
   </div>
 </details>
 
-<details class="topic" id="c9" open>
+<details class="topic" id="c5" open>
   <summary>
-    <span class="sec-num">C9</span>
+    <span class="sec-num">C5</span>
+    <h2>化学变化与化学反应<span class="en">Chemical Changes and Reactions</span></h2>
+    <span class="chev">︾</span>
+  </summary>
+  <div class="topic-body">  <span id="c5-jump" class="jump-anchor" aria-hidden="true"></span>
+
+  <div class="card">
+    <h3>物理变化 vs 化学变化（必背区分）<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <table>
+      <tr><th></th><th class="yn-head">物理变化 Physical</th><th class="yn-head">化学变化 Chemical</th></tr>
+      <tr><td>是否生成新物质</td><td class="yn-cell"><span class="yn no">✗</span></td><td class="yn-cell"><span class="yn yes">✓</span></td></tr>
+      <tr><td>是否容易逆转</td><td class="yn-cell"><span class="yn yes">✓</span><br><span class="zh" style="font-size:0.78rem;">通常容易逆转</span></td><td class="yn-cell"><span class="yn no">✗</span><br><span class="zh" style="font-size:0.78rem;">通常难以逆转</span></td></tr>
+      <tr><td>常见例子</td><td>物态变化（熔化/沸腾）、溶解、切割</td><td>燃烧、生锈、加热分解、沉淀反应</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h3>常见反应类型<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <dl>
+      <div><dt>Combustion<span class="zh">燃烧</span></dt><dd>物质与氧气反应，放出能量（放热），常伴随光和热，例：甲烷燃烧 CH₄ + 2O₂ → CO₂ + 2H₂O。</dd></div>
+      <div><dt>Thermal decomposition<span class="zh">热分解</span></dt><dd>一种化合物受热分解成两种或以上更简单的物质，例：碳酸钙受热分解 CaCO₃ → CaO + CO₂。</dd></div>
+      <div><dt>Precipitation<span class="zh">沉淀反应</span></dt><dd>两种可溶性溶液混合，生成一种不溶性固体（沉淀 precipitate），例：硝酸银溶液 + 氯化钠溶液 → 氯化银沉淀（白色）+ 硝酸钠溶液。</dd></div>
+    </dl>
+  </div>
+
+  <div class="card green">
+    <h3>怎么证明气泡是什么气体？气体检验 Tests for Gases<span class="tag core">Core</span><span class="tag y8">Stage 8</span></h3>
+    <p style="margin:0 0 10px;font-size:0.92rem;color:var(--ink-soft);">化学反应常常会"冒气泡"（比如 C9 里的柠檬酸 + 小苏打实验）。但只看到气泡，还不能直接说是什么气体，要<b>做检验</b>才算证据。三种气体的检验方法要会背：</p>
+    <img src="../../shared/images/chemistry/splint-test-hydrogen-oxygen.jpg" alt="木条检验氢气和氧气示意图 The splint test for hydrogen and oxygen" style="width:100%;height:auto;border-radius:8px;border:1px solid var(--line);display:block;margin:0 auto 0.9rem auto;">
+    <table>
+      <tr><th>气体 Gas</th><th>检验方法 Test</th><th>阳性现象 Positive result</th><th>反应 / 原因</th></tr>
+      <tr><td><b>Hydrogen</b> 氢气 H₂</td><td>用<b>点燃的木条</b>（lit splint）靠近试管口</td><td>发出<b>"噗"的爆鸣声</b>（squeaky pop）</td><td>2H₂ + O₂ → 2H₂O<br><span style="color:var(--ink-soft);font-size:0.88rem;">氢气和空气中的氧气快速燃烧，生成水</span></td></tr>
+      <tr><td><b>Oxygen</b> 氧气 O₂</td><td>用<b>带火星的木条</b>（glowing splint）伸入试管</td><td>木条<b>复燃</b>（relights）</td><td><span style="color:var(--ink-soft);font-size:0.88rem;">氧气助燃（supports combustion），浓度高于空气</span></td></tr>
+      <tr><td><b>Carbon dioxide</b> 二氧化碳 CO₂</td><td>把气体通入<b>澄清石灰水</b>（limewater）</td><td>石灰水变<b>浑浊</b>（milky / cloudy）</td><td>Ca(OH)₂ + CO₂ → CaCO₃ + H₂O<br><span style="color:var(--ink-soft);font-size:0.88rem;">生成不溶于水的碳酸钙（白色沉淀）</span></td></tr>
+    </table>
+    <ul class="compact">
+      <li><b>氢气</b>的"噗"声很短，木条<b>点着</b>才用；<b>氧气</b>用的是<b>只有火星</b>的木条，不是火焰。</li>
+      <li><b>石灰水</b>是氢氧化钙溶液 calcium hydroxide solution。气体要<b>通入</b>溶液里（bubble through），不是在上方闻。</li>
+      <li>CO₂继续通入过量，浑浊会<b>变回澄清</b>（生成可溶的碳酸氢钙 calcium hydrogencarbonate）。要写"<b>变浑浊</b>"，别写成"变白"。</li>
+    </ul>
+    <img src="../../shared/images/chemistry/limewater-test-co2.jpg" alt="二氧化碳通入石灰水变浑浊示意图 Limewater test for carbon dioxide" style="width:100%;height:auto;border-radius:8px;border:1px solid var(--line);display:block;margin:0.9rem auto;">
+    <div class="note green"><b>回到柠檬酸 + 小苏打实验（C9）：</b>把反应产生的气体导入石灰水，石灰水<b>变浑浊</b> → 证明气泡是<b>二氧化碳</b>。常见气体检验的总表在 C12（实验技巧与化学分析）。</div>
+  </div>
+
+  <div class="model-answer">
+    <span class="ma-label">答题模板 Model Answer</span>
+    <p>Q: Describe a test to show that the gas given off is carbon dioxide.<br>A: <b>Bubble</b> the gas through <b>limewater</b>. If the gas is carbon dioxide, the limewater turns <b>milky (cloudy)</b>.</p>
+  </div>
+  </div>
+</details>
+
+<details class="topic" id="c6" open>
+  <summary>
+    <span class="sec-num">C6</span>
+    <h2>化学方程式与计量<span class="en">Chemical Equations and Stoichiometry</span></h2>
+    <span class="chev">︾</span>
+  </summary>
+  <div class="topic-body">  <span id="c6-jump" class="jump-anchor" aria-hidden="true"></span>
+
+  <div class="card green">
+    <h3>从粒子图看懂化学反应：原子"重新组合"<span class="tag core">Core</span><span class="tag y8">Stage 8</span></h3>
+    <p style="margin:0 0 10px;font-size:0.92rem;color:var(--ink-soft);">化学反应就像<b>拆积木再重新拼</b>：反应物里的原子被拆开，换一种方式重新拼成生成物。<b>积木（原子）只是换了拼法，一块都不会多，也不会少。</b>这也是为什么方程式一定要"配平"。</p>
+    <svg viewBox="0 0 640 40" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;"><circle cx="40" cy="20" r="16" fill="#6b7380" stroke="#3d434d" stroke-width="1.5"/><text x="40" y="24" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">C</text><text x="64" y="25" font-size="13" fill="#444">碳 carbon</text><circle cx="180" cy="20" r="14" fill="#e8604f" stroke="#a83a2c" stroke-width="1.5"/><text x="180" y="24" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">O</text><text x="202" y="25" font-size="13" fill="#444">氧 oxygen</text><circle cx="320" cy="20" r="9" fill="#ffffff" stroke="#444" stroke-width="1.5"/><text x="320" y="24" text-anchor="middle" font-size="11" font-weight="700" fill="#222">H</text><text x="338" y="25" font-size="13" fill="#444">氢 hydrogen</text><circle cx="470" cy="20" r="15" fill="#c3ccd6" stroke="#6c7785" stroke-width="1.5"/><text x="470" y="24" text-anchor="middle" font-size="11" font-weight="700" fill="#222">Mg</text><text x="492" y="25" font-size="13" fill="#444">镁 magnesium</text></svg>
+    <p style="margin:12px 0 6px;font-size:0.9rem;"><b>例 1：碳 + 氧气 → 二氧化碳</b><br><span style="color:var(--ink-soft);">carbon + oxygen → carbon dioxide</span>　　<b>C + O₂ → CO₂</b></p>
+    <svg viewBox="0 0 640 118" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="碳加氧生成二氧化碳" style="width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:8px;"><circle cx="80.0" cy="48" r="16" fill="#6b7380" stroke="#3d434d" stroke-width="1.5"/><text x="80.0" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">C</text><circle cx="208.0" cy="48" r="14" fill="#e8604f" stroke="#a83a2c" stroke-width="1.5"/><text x="208.0" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">O</text><circle cx="232.0" cy="48" r="14" fill="#e8604f" stroke="#a83a2c" stroke-width="1.5"/><text x="232.0" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">O</text><text x="150.0" y="54" text-anchor="middle" font-size="22" fill="#555">+</text><circle cx="462.0" cy="48" r="14" fill="#e8604f" stroke="#a83a2c" stroke-width="1.5"/><text x="462.0" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">O</text><circle cx="490.0" cy="48" r="16" fill="#6b7380" stroke="#3d434d" stroke-width="1.5"/><text x="490.0" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">C</text><circle cx="518.0" cy="48" r="14" fill="#e8604f" stroke="#a83a2c" stroke-width="1.5"/><text x="518.0" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">O</text><text x="320" y="55" text-anchor="middle" font-size="26" fill="#2f7d4f">→</text><text x="150" y="108" text-anchor="middle" font-size="12" fill="#444">1 C + 1 O₂</text><text x="490" y="108" text-anchor="middle" font-size="12" fill="#444">1 CO₂</text></svg>
+    <p style="margin:12px 0 6px;font-size:0.9rem;"><b>例 2：氢气 + 氧气 → 水</b><br><span style="color:var(--ink-soft);">hydrogen + oxygen → water</span>　　<b>2H₂ + O₂ → 2H₂O</b></p>
+    <svg viewBox="0 0 640 118" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="氢气加氧气生成水" style="width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:8px;"><circle cx="49.666666666666664" cy="48" r="9" fill="#ffffff" stroke="#444" stroke-width="1.5"/><text x="49.666666666666664" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#222">H</text><circle cx="63.666666666666664" cy="48" r="9" fill="#ffffff" stroke="#444" stroke-width="1.5"/><text x="63.666666666666664" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#222">H</text><circle cx="143.0" cy="48" r="9" fill="#ffffff" stroke="#444" stroke-width="1.5"/><text x="143.0" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#222">H</text><circle cx="157.0" cy="48" r="9" fill="#ffffff" stroke="#444" stroke-width="1.5"/><text x="157.0" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#222">H</text><text x="103.33333333333333" y="54" text-anchor="middle" font-size="22" fill="#555">+</text><circle cx="231.33333333333334" cy="48" r="14" fill="#e8604f" stroke="#a83a2c" stroke-width="1.5"/><text x="231.33333333333334" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">O</text><circle cx="255.33333333333334" cy="48" r="14" fill="#e8604f" stroke="#a83a2c" stroke-width="1.5"/><text x="255.33333333333334" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">O</text><text x="196.66666666666669" y="54" text-anchor="middle" font-size="22" fill="#555">+</text><circle cx="403.0" cy="37" r="9" fill="#ffffff" stroke="#444" stroke-width="1.5"/><text x="403.0" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#222">H</text><circle cx="437.0" cy="37" r="9" fill="#ffffff" stroke="#444" stroke-width="1.5"/><text x="437.0" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#222">H</text><circle cx="420.0" cy="53" r="14" fill="#e8604f" stroke="#a83a2c" stroke-width="1.5"/><text x="420.0" y="57" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">O</text><circle cx="543.0" cy="37" r="9" fill="#ffffff" stroke="#444" stroke-width="1.5"/><text x="543.0" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#222">H</text><circle cx="577.0" cy="37" r="9" fill="#ffffff" stroke="#444" stroke-width="1.5"/><text x="577.0" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#222">H</text><circle cx="560.0" cy="53" r="14" fill="#e8604f" stroke="#a83a2c" stroke-width="1.5"/><text x="560.0" y="57" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">O</text><text x="490.0" y="54" text-anchor="middle" font-size="22" fill="#555">+</text><text x="320" y="55" text-anchor="middle" font-size="26" fill="#2f7d4f">→</text><text x="150" y="108" text-anchor="middle" font-size="12" fill="#444">2 H₂ + 1 O₂</text><text x="490" y="108" text-anchor="middle" font-size="12" fill="#444">2 H₂O</text></svg>
+    <p style="margin:12px 0 6px;font-size:0.9rem;"><b>例 3：镁 + 氧气 → 氧化镁</b><br><span style="color:var(--ink-soft);">magnesium + oxygen → magnesium oxide</span>　　<b>2Mg + O₂ → 2MgO</b></p>
+    <svg viewBox="0 0 640 118" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="镁加氧气生成氧化镁" style="width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:8px;"><circle cx="56.666666666666664" cy="48" r="15" fill="#c3ccd6" stroke="#6c7785" stroke-width="1.5"/><text x="56.666666666666664" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#222">Mg</text><circle cx="150.0" cy="48" r="15" fill="#c3ccd6" stroke="#6c7785" stroke-width="1.5"/><text x="150.0" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#222">Mg</text><text x="103.33333333333333" y="54" text-anchor="middle" font-size="22" fill="#555">+</text><circle cx="231.33333333333334" cy="48" r="14" fill="#e8604f" stroke="#a83a2c" stroke-width="1.5"/><text x="231.33333333333334" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">O</text><circle cx="255.33333333333334" cy="48" r="14" fill="#e8604f" stroke="#a83a2c" stroke-width="1.5"/><text x="255.33333333333334" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">O</text><text x="196.66666666666669" y="54" text-anchor="middle" font-size="22" fill="#555">+</text><circle cx="407.0" cy="48" r="15" fill="#c3ccd6" stroke="#6c7785" stroke-width="1.5"/><text x="407.0" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#222">Mg</text><circle cx="434.0" cy="48" r="14" fill="#e8604f" stroke="#a83a2c" stroke-width="1.5"/><text x="434.0" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">O</text><circle cx="547.0" cy="48" r="15" fill="#c3ccd6" stroke="#6c7785" stroke-width="1.5"/><text x="547.0" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#222">Mg</text><circle cx="574.0" cy="48" r="14" fill="#e8604f" stroke="#a83a2c" stroke-width="1.5"/><text x="574.0" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">O</text><text x="490.0" y="54" text-anchor="middle" font-size="22" fill="#555">+</text><text x="320" y="55" text-anchor="middle" font-size="26" fill="#2f7d4f">→</text><text x="150" y="108" text-anchor="middle" font-size="12" fill="#444">2 Mg + 1 O₂</text><text x="490" y="108" text-anchor="middle" font-size="12" fill="#444">2 MgO</text></svg>
+    <div class="note green"><b>画粒子图的检查规则：</b>数一数<b>左边每种颜色的圆圈有几个，右边这种颜色就必须有几个</b>。例 2 里左边 4 个白圈（H）、2 个红圈（O），右边 2 个水分子也恰好是 4 个白圈、2 个红圈。<br>颜色以学校讲义的规定为准，这里用的是：灰=碳、红=氧、白=氢、银灰=镁。</div>
+    <div class="note"><span class="tag bg">背景</span> 氧化镁其实是由离子构成的，不是分子。初学阶段为了方便数原子，把它画成"一个镁和一个氧连在一起"。</div>
+  </div>
+
+  <div class="card">
+    <h3>系数和下标：别搞混<span class="tag core">Core</span><span class="tag y8">Stage 8</span></h3>
+    <table>
+      <tr><th>写法</th><th>读作</th><th>含义</th></tr>
+      <tr><td><b>H₂O</b></td><td>1 个水分子</td><td>右下角小数字叫<b>下标 subscript</b>：<b>一个分子里</b>有几个这种原子。H₂O 里有 2 个 H、1 个 O。</td></tr>
+      <tr><td><b>2H₂O</b></td><td>2 个水分子</td><td>前面的大数字叫<b>系数 coefficient</b>：有<b>几个这样的分子</b>。数原子时，系数要<b>乘上</b>整个分子：H：2×2=<b>4</b>，O：2×1=<b>2</b>。</td></tr>
+      <tr><td><b>3CO₂</b></td><td>3 个二氧化碳分子</td><td>C：3×1=<b>3</b>，O：3×2=<b>6</b></td></tr>
+    </table>
+    <div class="note red"><b>记忆办法：</b>系数是"<b>几份</b>"（几盒），下标是"<b>一份里面有几个</b>"（一盒里有几个）。配平时<b>只能改系数（盒数），不能改下标</b>——改了下标，物质就变成另一种东西了（H₂O 是水，H₂O₂ 是双氧水）。</div>
+  </div>
+
+  <div class="card">
+    <h3>化学方程式的书写与配平（必背）<span class="tag core">Core</span><span class="tag igcse">IGCSE专属</span></h3>
+    <dl>
+      <div><dt>Word equation<span class="zh">文字方程式</span></dt><dd>用反应物和生成物的名称表示反应，例：magnesium + oxygen → magnesium oxide。</dd></div>
+      <div><dt>Symbol equation<span class="zh">符号方程式</span></dt><dd>用化学式表示反应，且必须<b>配平（balanced）</b>——方程式两边每种原子的数量必须相等，例：2Mg + O₂ → 2MgO。</dd></div>
+    </dl>
+    <div class="note"><b>配平技巧：</b>只能改变化学式前面的<b>系数（coefficient）</b>，绝不能改动化学式本身的<b>下标</b>（比如不能把O₂改成O₃来凑数）——下标一旦改变，就变成了完全不同的物质。建议从数量最"特殊"或出现次数最少的原子开始配平，最后再检查O和H。<b>State symbols（状态符号）</b>：(s)固态、(l)液态、(g)气态、(aq)水溶液——Extended答题经常要求写全。</div>
+  </div>
+
+  <div class="card green">
+    <h3>配平四步法：从文字到符号方程式<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
+    <ol style="margin:0 0 0.6rem 1.2rem;padding:0;font-size:0.92rem;line-height:1.7;">
+      <li><b>写文字方程式</b>（word equation）：magnesium + oxygen → magnesium oxide</li>
+      <li><b>换成化学式</b>：Mg + O₂ → MgO（氧气是 O₂，不是 O）</li>
+      <li><b>数原子</b>：左右两边每种原子各有几个，写成表格</li>
+      <li><b>加系数</b>：哪边少就在那边的化学式前面加系数，改完<b>重新数一遍</b>，直到两边都相等</li>
+    </ol>
+    <p style="margin:6px 0;font-size:0.9rem;"><b>例：Mg + O₂ → MgO</b></p>
+    <table>
+      <tr><th></th><th>左边</th><th>右边</th><th>相等吗？</th></tr>
+      <tr><td>第一次数</td><td>Mg 1，O 2</td><td>Mg 1，O 1</td><td>O 不相等 ✗</td></tr>
+      <tr><td>MgO 前面加 2</td><td>Mg 1，O 2</td><td>Mg 2，O 2</td><td>Mg 不相等 ✗</td></tr>
+      <tr><td>Mg 前面加 2</td><td>Mg 2，O 2</td><td>Mg 2，O 2</td><td>全部相等 ✓</td></tr>
+    </table>
+    <div class="note green"><b>结果：2Mg + O₂ → 2MgO</b>。每次改完系数，另一种原子的数量也会跟着变，所以要<b>反复数</b>，不是一步到位。</div>
+    <div class="note"><b>常见错误：</b>想让 H₂ + O₂ → H₂O 配平，就把右边改成 H₂O₂。这是<b>改下标</b>，H₂O₂ 是双氧水，不是水了。正确做法是改系数：<b>2H₂ + O₂ → 2H₂O</b>。</div>
+  </div>
+
+  <div class="card red" data-ix="balance">
+    <h3>互动：配平挑战 Balance it!<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
+    <p style="margin:0 0 .4rem;font-size:.92rem;color:var(--ink-soft);">点 <b>+ / −</b> 改<b>系数</b>（前面的大数字），看粒子图和原子数量表怎么变。左右两边每种原子的数量都相等，就配平了。注意：<b>只能改系数，不能改下标</b>。</p>
+    <div class="ix-body"></div>
+  </div>
+
+  <div class="card">
+    <h3>小练习 Practice<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
+    <ol style="margin:0 0 0.6rem 1.2rem;padding:0;font-size:0.92rem;line-height:1.9;">
+      <li>写出文字方程式：碳在氧气中燃烧，生成二氧化碳。</li>
+      <li>数原子：<b>3H₂O</b> 里有几个 H、几个 O？<b>2CO₂</b> 里有几个 C、几个 O？</li>
+      <li>配平：Mg + O₂ → MgO</li>
+      <li>配平：H₂ + O₂ → H₂O</li>
+      <li>小明把 H₂ + O₂ → H₂O 配成 H₂ + O₂ → H₂O₂，错在哪里？</li>
+      <li><span class="tag ext">Extended</span> 配平：Fe + O₂ → Fe₂O₃</li>
+    </ol>
+    <details style="margin-top:0.4rem;">
+      <summary style="cursor:pointer;font-weight:700;color:var(--oxy-red);">点开看答案 Show answers</summary>
+      <ol style="margin:0.6rem 0 0 1.2rem;padding:0;font-size:0.9rem;line-height:1.9;">
+        <li>carbon + oxygen → carbon dioxide（C + O₂ → CO₂）</li>
+        <li>3H₂O：H 有 3×2 = <b>6</b>，O 有 3×1 = <b>3</b>；2CO₂：C 有 <b>2</b>，O 有 2×2 = <b>4</b></li>
+        <li><b>2Mg + O₂ → 2MgO</b></li>
+        <li><b>2H₂ + O₂ → 2H₂O</b></li>
+        <li>他改了<b>下标</b>，生成的 H₂O₂ 是双氧水，已经不是水了。配平只能改系数。</li>
+        <li><b>4Fe + 3O₂ → 2Fe₂O₃</b>（左边 Fe 4、O 6；右边 Fe 4、O 6）</li>
+      </ol>
+    </details>
+  </div>
+
+  <div class="card">
+    <h3>相对原子质量与相对分子质量<span class="tag core">Core</span><span class="tag igcse">IGCSE专属</span></h3>
+    <dl>
+      <div><dt>Relative atomic mass (Aᵣ)<span class="zh">相对原子质量</span></dt><dd>一个原子的平均质量，相对于¹²C原子质量的1/12——周期表里每个元素下方那个数字就是它。</dd></div>
+      <div><dt>Relative molecular mass (Mᵣ)<span class="zh">相对分子质量</span></dt><dd>一个分子中所有原子的相对原子质量<b>加总</b>。</dd></div>
+    </dl>
+    <div class="model-answer">
+      <span class="ma-label">答题模板 Model Answer — 计算题</span>
+      <p>Q: 求 CO₂（Aᵣ: C=12, O=16）的相对分子质量。<br>A: Mᵣ(CO₂) = 12 + (16 × 2) = 12 + 32 = <b>44</b>。</p>
+    </div>
+  </div>
+
+  <div class="card red">
+    <h3>摩尔 The Mole<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
+    <p style="margin:0 0 0.6rem 0;font-size:0.92rem;">Mole（摩尔，符号 mol）是化学中"数粒子个数"的计量单位，1 mol 任何物质都含有 <b>6.02 × 10²³</b> 个粒子（阿伏伽德罗常数 Avogadro constant）。</p>
+    <p style="margin:0;font-size:0.92rem;">核心公式：<b>moles = mass ÷ Mᵣ</b>（摩尔数 = 质量 ÷ 相对分子质量）</p>
+    <div class="note red"><b>常温常压下（r.t.p.）气体的摩尔体积：</b>任何气体，1 mol 在常温常压下的体积都约等于 <b>24 dm³</b>（24,000 cm³）——这个数字不需要推导，直接记住。</div>
+    <div class="model-answer">
+      <span class="ma-label">答题模板 Model Answer — 计算题</span>
+      <p>Q: 求 8.8g CO₂（Mᵣ=44）的物质的量（摩尔数）。<br>A: moles = mass ÷ Mᵣ = 8.8 ÷ 44 = <b>0.2 mol</b>。</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>从方程式计算<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
+    <p style="margin:0 0 0.6rem 0;font-size:0.92rem;">配平后的方程式里，各物质前的系数就是它们反应/生成时的<b>摩尔比</b>。步骤：① 把已知质量转换成摩尔数（moles = mass ÷ Mᵣ）→ ② 按方程式系数比例算出目标物质的摩尔数 → ③ 把摩尔数换算回质量（mass = moles × Mᵣ）。</p>
+    <div class="model-answer">
+      <span class="ma-label">答题模板 Model Answer — 计算题</span>
+      <p>Q: 2Mg + O₂ → 2MgO。已知 4.8g 镁（Mᵣ=24）完全反应，求生成氧化镁（Mᵣ=40）的质量。<br>A: moles of Mg = 4.8 ÷ 24 = 0.2 mol。由方程式比例 Mg : MgO = 2 : 2 = 1 : 1，所以 moles of MgO = 0.2 mol。mass of MgO = 0.2 × 40 = <b>8g</b>。</p>
+    </div>
+  </div>
+
+  <div class="card green">
+    <h3>溶液浓度 Concentration<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
+    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">Concentration（浓度）= moles ÷ volume（摩尔数 ÷ 体积，单位 mol/dm³）。溶液体积一定时，溶质的摩尔数越多，浓度越高；同一瓶溶液，取出的体积不管多少，浓度都不变（浓度是"每单位体积含多少摩尔"这个比例，不是总量）。</p>
+  </div>
+
+  <div class="ix-link">更多互动（外部网站）：<a href="https://phet.colorado.edu/en/simulations/balancing-chemical-equations" target="_blank" rel="noopener">Balancing Chemical Equations（配平化学方程式）</a> — 有关卡和游戏的配平练习，可以切换成中文。<br>来源：PhET Interactive Simulations, University of Colorado Boulder。点击后会在新页面打开，需要网络。</div>
+  </div>
+</details>
+
+<details class="topic" id="c7" open>
+  <summary>
+    <span class="sec-num">C7</span>
+    <h2>酸、碱与盐<span class="en">Acids, Bases and Salts</span></h2>
+    <span class="chev">︾</span>
+  </summary>
+  <div class="topic-body">  <span id="c7-jump" class="jump-anchor" aria-hidden="true"></span>
+
+  <div class="card">
+    <h3>酸、碱、碱性物质的定义（必背）<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <dl>
+      <div><dt>Acid<span class="zh">酸</span></dt><dd>溶于水时释放出<b>H⁺离子</b>（氢离子）的物质（a substance that forms aqueous solutions with a pH of less than 7）。</dd></div>
+      <div><dt>Base<span class="zh">碱性物质</span></dt><dd>能中和酸的物质（a substance that can neutralise an acid），氧化物和氢氧化物都可能是base。</dd></div>
+      <div><dt>Alkali<span class="zh">碱</span></dt><dd>能<b>溶于水</b>的base，溶于水时释放出<b>OH⁻离子</b>（氢氧根离子）（a soluble base that forms aqueous solutions with a pH greater than 7）。</dd></div>
+    </dl>
+    <div class="note"><b>Base 和 Alkali 的关系：</b>所有alkali都是base，但不是所有base都是alkali——base只有能<b>溶于水</b>才叫alkali（比如氧化铜CuO是base但不溶于水，所以不是alkali；氢氧化钠NaOH是base且能溶于水，所以是alkali）。</div>
+  </div>
+
+  <div class="card">
+    <h3>pH值与指示剂<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <p style="margin:0 0 0.6rem 0;font-size:0.92rem;">pH scale（pH值范围）：0-14，<b>pH &lt; 7</b> 为酸性，<b>pH = 7</b> 为中性，<b>pH &gt; 7</b> 为碱性。数值越接近0酸性越强，越接近14碱性越强。</p>
+    <div class="note">Universal indicator（通用指示剂）遇不同pH会显示不同颜色，从红（强酸）→橙→黄→绿（中性）→蓝→紫（强碱），是判断溶液酸碱性最直接的实验工具。Litmus（石蕊）更简单，只能粗略判断：酸使石蕊变红，碱使石蕊变蓝。</div>
+  </div>
+
+  <div class="card red">
+    <h3>酸的三大通用反应（必背）<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
+    <table>
+      <tr><th>反应类型</th><th>反应物</th><th>生成物</th></tr>
+      <tr><td>与活泼金属反应</td><td>Acid + Metal</td><td>Salt + <b>Hydrogen 氢气</b></td></tr>
+      <tr><td>与碱/金属氧化物反应（中和）</td><td>Acid + Base</td><td>Salt + <b>Water 水</b></td></tr>
+      <tr><td>与碳酸盐反应</td><td>Acid + Carbonate</td><td>Salt + Water + <b>Carbon dioxide 二氧化碳</b></td></tr>
+    </table>
+    <div class="note red"><b>三个反应共同点：</b>都会生成一种<b>盐（salt）</b>，只是另一个生成物不同——记住"和金属反应产气体氢气""和碳酸盐反应产气体二氧化碳""和碱反应只产水（中和）"这三条，考试常要求写出对应的气体检验方法：氢气用点燃的木条靠近，会发出"噗"的一声（squeaky pop）；二氧化碳通入澄清石灰水会使其变浑浊。</div>
+  </div>
+
+  <div class="card green">
+    <h3>盐的命名规则<span class="tag core">Core</span><span class="tag igcse">IGCSE专属</span></h3>
+    <table>
+      <tr><th>使用的酸</th><th>生成的盐后缀</th></tr>
+      <tr><td>Hydrochloric acid 盐酸</td><td>-chloride 氯化物</td></tr>
+      <tr><td>Sulfuric acid 硫酸</td><td>-sulfate 硫酸盐</td></tr>
+      <tr><td>Nitric acid 硝酸</td><td>-nitrate 硝酸盐</td></tr>
+    </table>
+    <p style="margin:0.6rem 0 0 0;font-size:0.9rem;color:var(--ink-soft);">盐的前半部分名称来自参与反应的金属/碱，例：氢氧化铜 + 盐酸 → <b>copper chloride</b>（氯化铜）+ 水。</p>
+  </div>
+
+  <div class="card">
+    <h3>可溶性盐的制备<span class="tag ext">Extended</span><span class="tag y8">Stage 9</span></h3>
+    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">常用"过量固体法（excess solid method）"制备可溶性盐（当金属或不溶碱可以和酸反应时）：① 把不溶性的碱/金属/碳酸盐<b>过量</b>加入酸中，确保酸完全反应完；② 过滤（filter）去除多余未反应的固体；③ 把得到的盐溶液加热蒸发浓缩（evaporate），再冷却结晶（crystallise），得到盐的固体晶体。</p>
+  </div>
+
+  <div class="model-answer">
+    <span class="ma-label">答题模板 Model Answer</span>
+    <p>Q: Describe a test to show that a gas produced is carbon dioxide.<br>A: Bubble the gas through <b>limewater</b> (calcium hydroxide solution). If carbon dioxide is present, the limewater turns from colourless to <b>cloudy/milky</b>.</p>
+  </div>
+
+  <div class="card " data-ix="ph">
+    <h3>互动：pH 实验室<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
+    <p style="margin:0 0 .4rem;font-size:.92rem;color:var(--ink-soft);">选一种日常液体，看它的 pH、加了通用指示剂后的颜色，还有石蕊试纸的反应。再试试"加水稀释"。</p>
+    <div class="ix-body"></div>
+  </div>
+
+  <div class="ix-link">更多互动（外部网站）：<a href="https://phet.colorado.edu/en/simulations/ph-scale-basics" target="_blank" rel="noopener">pH Scale: Basics（pH 标度）</a> — 测试咖啡、肥皂等日常液体的 pH，看稀释会怎样。<br>来源：PhET Interactive Simulations, University of Colorado Boulder。点击后会在新页面打开，需要网络。</div>
+  </div>
+</details>
+
+<details class="topic" id="c8" open>
+  <summary>
+    <span class="sec-num">C8</span>
     <h2>金属<span class="en">Metals</span></h2>
     <span class="chev">︾</span>
   </summary>
-  <div class="topic-body">
-<span id="c9-jump" class="jump-anchor" aria-hidden="true"></span>
+  <div class="topic-body">  <span id="c8-jump" class="jump-anchor" aria-hidden="true"></span>
 
   <div class="card red">
     <h3>金属活性顺序表（必背）<span class="tag core">Core</span><span class="tag y8">Stage 8</span></h3>
@@ -2407,14 +2346,301 @@
   </div>
 </details>
 
+<details class="topic" id="c9" open>
+  <summary>
+    <span class="sec-num">C9</span>
+    <h2>能量与反应速率<span class="en">Energetics and Rates of Reaction</span></h2>
+    <span class="chev">︾</span>
+  </summary>
+  <div class="topic-body">  <span id="c9-jump" class="jump-anchor" aria-hidden="true"></span>
+
+  <div class="card red">
+    <h3>放热反应 vs 吸热反应（必背区分）<span class="tag core">Core</span><span class="tag y8">Stage 8</span></h3>
+    <table>
+      <tr><th></th><th>Exothermic <span style="font-weight:400;">放热反应</span></th><th>Endothermic <span style="font-weight:400;">吸热反应</span></th></tr>
+      <tr><td>能量变化</td><td><b>释放</b>能量到周围环境</td><td>从周围环境<b>吸收</b>能量</td></tr>
+      <tr><td>周围温度变化</td><td>周围温度<b>升高</b></td><td>周围温度<b>降低</b></td></tr>
+      <tr><td>常见例子</td><td>燃烧（combustion）、中和反应（neutralisation）</td><td>热分解（thermal decomposition）、光合作用（photosynthesis）</td></tr>
+    </table>
+    <div class="note red"><span class="tag bg">背景</span> 这里的"放热/吸热"和B6光合作用、B12呼吸作用是同一件事从化学角度的说法——呼吸作用释放能量（放热），光合作用需要吸收光能才能进行（吸热）。</div>
+  </div>
+
+  <div class="card">
+    <h3>实验：柠檬酸 + 小苏打（吸热反应）<span class="tag core">Core</span><span class="tag y8">Stage 8</span></h3>
+    <p style="margin:0 0 10px;font-size:0.92rem;color:var(--ink-soft);">两种白色粉末加入纯净水后，温度从约22°C明显下降，同时冒出气泡。<b>温度下降 = 反应从周围吸收热量</b>，所以是<b>吸热反应（endothermic）</b>；气泡是<b>二氧化碳</b>。</p>
+    <img src="../../shared/images/chemistry/endothermic-citric-acid-experiment.jpg" alt="实验示意图：柠檬酸和碳酸氢钠加水，温度从22°C降到0°C并产生气泡 Citric acid and sodium hydrogencarbonate with water" style="width:100%;height:auto;border-radius:8px;border:1px solid var(--line);display:block;margin:0 auto 0.9rem auto;">
+    <table>
+      <tr><th>试剂 Reagent</th><th>英文</th><th>化学式</th></tr>
+      <tr><td>柠檬酸（白色粉末）</td><td>citric acid</td><td>C₆H₈O₇</td></tr>
+      <tr><td>小苏打（白色粉末）</td><td>sodium hydrogencarbonate (baking soda)</td><td>NaHCO₃</td></tr>
+      <tr><td>纯净水</td><td>pure water</td><td>H₂O</td></tr>
+    </table>
+    <table>
+      <tr><th>观察 Observation</th><th>说明 Explanation</th></tr>
+      <tr><td>干粉混合时没有反应</td><td>固体之间接触很少；加水后离子才能自由移动、互相碰撞</td></tr>
+      <tr><td>加水后冒出大量气泡</td><td>生成<b>二氧化碳 CO₂</b>（可用澄清石灰水检验，会变浑浊）</td></tr>
+      <tr><td>温度明显下降（22°C → 课上观察到约0°C）</td><td>反应从水和周围<b>吸收热量</b>，<b>吸热反应</b></td></tr>
+    </table>
+    <div class="note green"><b>化学方程式 Equation</b><br>
+      <span style="font-size:1.25rem;font-weight:700;">C₆H₈O₇ + 3NaHCO₃ → Na₃C₆H₅O₇ + 3H₂O + 3CO₂</span><br>
+      citric acid + sodium hydrogencarbonate → sodium citrate + water + carbon dioxide</div>
+    <div class="note"><b>对比：铁 + 硫</b>（C3）加热后发红光、温度升高 → <b>放热</b>；本实验温度降低 → <b>吸热</b>。<br>
+      <b>化学反应的证据</b>不止变色：<b>产生气体</b>和<b>温度变化</b>也是。</div>
+    <div class="note green"><b>怎么证明气泡是二氧化碳？</b>把气体通入石灰水，看会不会变浑浊——检验方法在 <b>C5（化学变化与化学反应）</b>的"气体检验"卡片里。</div>
+    <div class="note red"><span class="tag bg">注意</span> 只降温、没有气泡的话，更像硝酸铵溶于水——那是<b>溶解</b>吸热，不是化学反应。本实验有气泡并生成新物质，才是化学反应。</div>
+  </div>
+
+  <div class="card">
+    <h3>能量变化图 Energy Level Diagrams<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
+    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">用图像表示反应物和生成物的能量高低：<b>放热反应</b>——生成物的能量线画得<b>比反应物低</b>（能量净释放）；<b>吸热反应</b>——生成物的能量线画得<b>比反应物高</b>（能量净吸收）。反应物能量线到图中最高点之间的差距，代表<b>活化能（activation energy）</b>——反应要发生所需跨过的能量门槛（见本章"反应速率"一节的碰撞理论）。</p>
+  </div>
+
+  <div class="card green">
+    <h3>从化学键角度理解（为什么会放热/吸热）<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
+    <ul class="compact">
+      <li><b>断开化学键（bond breaking）需要吸收能量</b> — 因为要克服原子间的吸引力</li>
+      <li><b>形成化学键（bond making）会释放能量</b> — 原子结合成更稳定的状态</li>
+    </ul>
+    <div class="note green"><b>净能量变化 = 断键吸收的能量 − 成键释放的能量</b>。如果成键释放的能量<b>大于</b>断键吸收的能量，多余的能量就以热的形式释放出来，整体表现为<b>放热反应</b>；反过来，如果断键需要的能量<b>大于</b>成键释放的能量，反应就需要持续从外界吸收能量，表现为<b>吸热反应</b>。</div>
+  </div>
+
+  <div class="model-answer">
+    <span class="ma-label">答题模板 Model Answer</span>
+    <p>Q: Explain, in terms of bond breaking and bond making, why combustion is an exothermic reaction.<br>A: During combustion, chemical bonds in the reactants are <b>broken</b>, which requires an input of energy. New bonds form in the products, which <b>releases</b> energy. In combustion, the energy released when the new bonds form is <b>greater than</b> the energy needed to break the original bonds, so there is a net release of energy to the surroundings — the temperature of the surroundings increases.</p>
+  </div>
+
+
+  <div class="card red">
+    <h3>反应速率的影响因素（必背，碰撞理论）<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
+    <ul class="compact">
+      <li><b>Concentration 浓度升高</b> — 单位体积内粒子数增多，碰撞频率增加 → 反应加快</li>
+      <li><b>Temperature 温度升高</b> — 粒子动能增大、运动更快，碰撞更频繁<b>且更有效</b>（更多碰撞能量超过反应所需的最低能量）→ 反应加快</li>
+      <li><b>Surface area 表面积增大</b>（如把固体磨成粉末）— 暴露在外、能接触到其他反应物的粒子增多 → 反应加快</li>
+      <li><b>Catalyst 加入催化剂</b> — 降低反应所需的最低能量门槛 → 反应加快（见下方）</li>
+    </ul>
+    <div class="note red"><b>碰撞理论（collision theory）核心逻辑：</b>反应要发生，粒子之间必须<b>碰撞</b>，而且碰撞时的能量要达到<b>活化能（activation energy）</b>这个最低门槛，这样的碰撞才叫"有效碰撞"。上面四个因素本质上都是在增加"碰撞频率"或"有效碰撞比例"，没有第三条路。</div>
+  </div>
+
+  <div class="model-answer">
+    <span class="ma-label">答题模板 Model Answer</span>
+    <p>Q: Explain, using collision theory, why increasing the temperature increases the rate of a reaction.<br>A: At a higher temperature, particles have <b>more kinetic energy</b> and move faster. This means they collide <b>more frequently</b>, and a <b>greater proportion of collisions have energy equal to or greater than the activation energy</b>, so more collisions are successful. Both effects increase the rate of reaction.</p>
+  </div>
+
+
+  <div class="card red" data-ix="rate">
+    <h3>互动：碰撞与反应速率<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
+    <p style="margin:0 0 .4rem;font-size:.92rem;color:var(--ink-soft);">蓝色和红色粒子要<b>碰撞</b>，并且<b>能量够大</b>，才会发生反应（黄色圈）。调整温度、浓度、催化剂，看有效碰撞怎么变。</p>
+    <div class="ix-body"></div>
+  </div>
+
+  <div class="card">
+    <h3>催化剂 Catalysts<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
+    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">Catalyst（催化剂）：能加快化学反应速率、但<b>反应前后本身质量和化学性质不变</b>（不被消耗）的物质。它的作用机制是<b>降低反应所需的活化能</b>，让更多碰撞能达到"有效碰撞"的门槛，而不是给粒子额外增加动能。<span class="tag bg">背景</span> 这个概念和B5讲的"酶"本质上是同一回事——酶就是一种生物催化剂，作用原理相通。</p>
+  </div>
+
+  <div class="card green">
+    <h3>可逆反应 Reversible Reactions<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
+    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">Reversible reaction（可逆反应）：反应生成的产物，在一定条件下又能<b>反过来</b>重新生成原来的反应物，用符号 ⇌ 表示（而不是普通的单向箭头 →）。当正反应速率和逆反应速率相等时，反应达到<b>平衡（equilibrium）</b>——此时反应物和生成物的量不再随时间变化（但反应本身并没有停止，是动态平衡）。</p>
+  </div>
+
+  <div class="card">
+    <h3>实验：碘钟反应（版本一：铁(III)版）Iodine Clock — Version 1<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
+    <img src="../../shared/images/chemistry/iodine-clock-experiment.jpg" alt="碘钟实验示意图：原理、试剂、步骤、颜色变化和影响因素 Iodine clock experiment overview" style="width:100%;height:auto;border-radius:8px;border:1px solid var(--line);display:block;margin:0 auto 0.9rem auto;">
+    <p style="margin:0 0 0.6rem 0;font-size:0.92rem;">碘钟有三种常见配方，下面依次介绍：<b>版本一 铁(III)版</b>、<b>版本二 过氧化氢版</b>、<b>版本三 维生素 C 家用版</b>。现象都很相似：<b>两瓶透明溶液倒在一起，先什么都没发生，过几秒到几十秒后，突然变成深蓝（蓝黑）色</b>。变色前的等待时间可以用秒表计时，所以叫"化学秒表"（chemical clock）。</p>
+    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>① 试剂 Reagents</b></p>
+    <table>
+      <thead><tr><th>溶液 Solution</th><th>成分 Substance</th><th>化学式 Formula</th><th>作用 Role</th></tr></thead>
+      <tbody>
+        <tr><td rowspan="2"><b>A</b></td><td>氯化铁(III) iron(III) chloride</td><td>FeCl₃</td><td>提供 Fe³⁺，把 I⁻ 氧化成 I₂ oxidising agent；溶液本身是<b>淡黄色</b></td></tr>
+        <tr><td>稀硫酸 dilute sulfuric acid</td><td>H₂SO₄</td><td>让溶液保持酸性，Fe³⁺ 不会变成沉淀 keeps the solution acidic</td></tr>
+        <tr><td rowspan="3"><b>B</b></td><td>碘化钾 potassium iodide</td><td>KI</td><td>提供碘离子 I⁻ source of iodide ions</td></tr>
+        <tr><td>硫代硫酸钠 sodium thiosulfate</td><td>Na₂S₂O₃</td><td>"吃掉"碘、决定等待时间 uses up I₂ and sets the delay</td></tr>
+        <tr><td>淀粉 starch</td><td>(C₆H₁₀O₅)ₙ</td><td>指示剂：遇碘变蓝黑 indicator (blue-black with iodine)</td></tr>
+      </tbody>
+    </table>
+    <p style="margin:0.9rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>② 现象 Observations</b></p>
+    <table>
+      <thead><tr><th>阶段</th><th>你看到的</th><th>其实发生了什么（简单版）</th></tr></thead>
+      <tbody>
+        <tr><td>① 混合 A + B</td><td>两瓶透明液体混合，<b>无色或很淡的黄色</b>（来自 Fe³⁺）</td><td>反应已经开始了，只是看不出来</td></tr>
+        <tr><td>② 等待</td><td>颜色不变，几秒～几十秒</td><td>反应不断生成<b>碘</b>，但碘马上被溶液里的硫代硫酸钠"吃掉"，所以看不到碘的颜色</td></tr>
+        <tr><td>③ 突然变色</td><td><b>瞬间变深蓝/蓝黑</b></td><td>"吃碘"的物质用完了，碘开始积累，遇到<b>淀粉</b>就变蓝黑（和 B4 检验淀粉的碘液实验是同一个反应）</td></tr>
+        <tr><td>④ 颜色变深、变化</td><td>越来越深，看起来偏<b>深绿/墨绿</b>，有时会偏<b>黄褐色</b></td><td>蓝黑色的淀粉-碘复合物，加上溶液里本来就有的<b>黄色 Fe³⁺</b>，叠在一起就显得偏绿；碘继续增多、淀粉"装不下"时，多出来的<b>游离碘是黄褐色</b>，颜色就会偏黄</td></tr>
+        <tr><td>⑤ 再加一种透明液体</td><td>整杯的颜色褪去，变回<b>透明（无色或很淡的颜色）</b></td><td>加入的是<b>硫代硫酸钠溶液</b>（还原剂），把碘变回无色的碘离子；没有碘，淀粉就不显蓝</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card green">
+    <h3>版本一：解释与化学式 Why It Works<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
+    <p style="margin:0 0 0.5rem 0;font-size:0.92rem;">这一张是超前内容，Y8 现在可以跳过。</p>
+    <ul class="compact">
+      <li><b>慢反应：</b>铁(III)离子 Fe³⁺ 把碘离子 I⁻ 氧化成碘 I₂，自己被还原成铁(II)离子 Fe²⁺。</li>
+      <li><b>快反应：</b>硫代硫酸钠立刻把 I₂ 变回无色的 I⁻，所以<b>硫代硫酸钠没用完之前不会变色</b>。</li>
+      <li>硫代硫酸钠用完后，I₂ 积累，与淀粉形成<b>蓝黑色复合物</b>。</li>
+      <li>最后再加硫代硫酸钠，I₂ 又被还原成 I⁻，蓝色消失。</li>
+      <li>这是<b>氧化还原反应</b>：Fe³⁺ 得电子变成 Fe²⁺，I⁻ 失电子变成 I₂。</li>
+    </ul>
+    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>离子方程式 Ionic equations</b></p>
+    <div style="margin:0.3rem 0;padding:0.7rem 0.8rem;background:#fff;border:1.5px solid var(--line);border-radius:8px;font-family:Georgia,'Times New Roman',serif;font-size:1.05rem;line-height:1.9;">
+      <b>slow（慢，决定速率）:</b> 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂<br>
+      <b>fast（快）:</b> I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻
+    </div>
+    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>完整化学方程式 Full equations</b></p>
+    <div style="margin:0.3rem 0;padding:0.7rem 0.8rem;background:#fff;border:1.5px solid var(--line);border-radius:8px;font-family:Georgia,'Times New Roman',serif;font-size:1.05rem;line-height:1.9;">
+      <b>slow（慢）:</b> 2FeCl₃ + 2KI → 2FeCl₂ + 2KCl + I₂<br>
+      <b>fast（快）:</b> I₂ + 2Na₂S₂O₃ → 2NaI + Na₂S₄O₆<br>
+      <span style="font-size:0.85rem;color:var(--ink-soft);font-family:-apple-system,'Segoe UI','PingFang SC',sans-serif;">FeCl₂ = 氯化亚铁 iron(II) chloride；Na₂S₄O₆ = 连四硫酸钠 sodium tetrathionate</span>
+    </div>
+    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>最后一步：加硫代硫酸钠褪色 Decolourising</b></p>
+    <div style="margin:0.3rem 0 0.6rem 0;padding:0.7rem 0.8rem;background:#fff;border:1.5px solid var(--line);border-radius:8px;font-family:Georgia,'Times New Roman',serif;font-size:1.05rem;line-height:1.9;">
+      I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻
+    </div>
+    <div class="note"><b>颜色小贴士：</b>Fe³⁺ 的溶液是<b>黄色</b>，Fe²⁺ 的溶液是<b>很淡的绿色</b>，所以反应结束后溶液可能带一点点淡黄或淡绿，不一定是完全无色。硫代硫酸钠遇较强的酸会慢慢分解（析出硫、放出 SO₂），所以 A、B 要<b>做实验时才混合</b>，不要提前混在一起。</div>
+  </div>
+
+  <div class="card">
+    <h3>实验：碘钟反应（版本二：过氧化氢版）Iodine Clock — Version 2<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
+    <p style="margin:0 0 0.6rem 0;font-size:0.92rem;">这个版本用<b>过氧化氢</b>来氧化碘离子，两瓶溶液都是<b>无色透明</b>的，是英国皇家化学会（RSC）课堂演示里最常见的配方。</p>
+    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>① 试剂 Reagents</b></p>
+    <table>
+      <thead><tr><th>溶液 Solution</th><th>成分 Substance</th><th>化学式 Formula</th><th>作用 Role</th></tr></thead>
+      <tbody>
+        <tr><td rowspan="3"><b>A</b></td><td>淀粉 starch</td><td>(C₆H₁₀O₅)ₙ</td><td>指示剂：遇碘变蓝黑 indicator (blue-black with iodine)</td></tr>
+        <tr><td>碘化钾 potassium iodide</td><td>KI</td><td>提供碘离子 I⁻ source of iodide ions</td></tr>
+        <tr><td>硫代硫酸钠 sodium thiosulfate</td><td>Na₂S₂O₃</td><td>"吃掉"碘、决定等待时间 uses up I₂ and sets the delay</td></tr>
+        <tr><td rowspan="2"><b>B</b></td><td>过氧化氢 hydrogen peroxide</td><td>H₂O₂</td><td>氧化剂：把 I⁻ 氧化成 I₂ oxidising agent</td></tr>
+        <tr><td>乙酸 ethanoic acid</td><td>CH₃COOH</td><td>提供氢离子 H⁺ source of H⁺ ions</td></tr>
+      </tbody>
+    </table>
+    <p style="margin:0.9rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>② 现象 Observations</b></p>
+    <table>
+      <thead><tr><th>阶段</th><th>你看到的</th><th>其实发生了什么（简单版）</th></tr></thead>
+      <tbody>
+        <tr><td>① 混合 A + B</td><td>两瓶无色液体混合，仍然是<b>无色</b></td><td>反应已经开始了，只是看不出来</td></tr>
+        <tr><td>② 等待</td><td>无色，几秒～几十秒</td><td>反应不断生成<b>碘</b>，但碘马上被溶液里的硫代硫酸钠"吃掉"，所以没有颜色</td></tr>
+        <tr><td>③ 突然变色</td><td><b>瞬间变深蓝/蓝黑</b></td><td>"吃碘"的物质用完了，碘开始积累，遇到<b>淀粉</b>就变蓝黑（和 B4 检验淀粉的碘液实验是同一个反应）</td></tr>
+        <tr><td>④ 颜色变深、变化</td><td>越来越深，可能偏<b>深绿/墨绿</b>，也可能偏<b>黄褐色</b></td><td>碘越来越多：蓝黑色的淀粉-碘复合物，加上黄褐色的游离碘溶液，叠在一起看起来可能偏绿；碘再多一些，整杯会偏黄褐</td></tr>
+        <tr><td>⑤ 再加一种透明液体</td><td>变回<b>无色</b></td><td>加入的是<b>还原剂</b>（常见的是硫代硫酸钠溶液或维生素 C 溶液），把碘变回无色的碘离子；没有碘，淀粉就不显蓝</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card green">
+    <h3>版本二：解释与化学式 Why It Works<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
+    <p style="margin:0 0 0.5rem 0;font-size:0.92rem;">这一张是超前内容，Y8 现在可以跳过。</p>
+    <ul class="compact">
+      <li><b>慢反应</b>不断生成 I₂，但<b>快反应</b>立刻把 I₂ 变回无色的 I⁻，所以<b>硫代硫酸钠没用完之前不会变色</b>。</li>
+      <li>硫代硫酸钠用完后，I₂ 积累，与淀粉形成<b>蓝黑色复合物</b>。</li>
+      <li>最后再加硫代硫酸钠（或维生素 C），I₂ 又被还原成 I⁻，蓝色消失。</li>
+      <li>这是<b>氧化还原反应</b>：I⁻ 被氧化成 I₂，I₂ 又被还原回 I⁻。</li>
+    </ul>
+    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>离子方程式 Ionic equations</b></p>
+    <div style="margin:0.3rem 0;padding:0.7rem 0.8rem;background:#fff;border:1.5px solid var(--line);border-radius:8px;font-family:Georgia,'Times New Roman',serif;font-size:1.05rem;line-height:1.9;">
+      <b>slow（慢，决定速率）:</b> H₂O₂ + 2I⁻ + 2H⁺ → I₂ + 2H₂O<br>
+      <b>fast（快）:</b> I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻
+    </div>
+    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>完整化学方程式 Full equations</b></p>
+    <div style="margin:0.3rem 0;padding:0.7rem 0.8rem;background:#fff;border:1.5px solid var(--line);border-radius:8px;font-family:Georgia,'Times New Roman',serif;font-size:1.05rem;line-height:1.9;">
+      <b>slow（慢）:</b> H₂O₂ + 2KI + 2CH₃COOH → I₂ + 2CH₃COOK + 2H₂O<br>
+      <b>fast（快）:</b> I₂ + 2Na₂S₂O₃ → 2NaI + Na₂S₄O₆<br>
+      <span style="font-size:0.85rem;color:var(--ink-soft);font-family:-apple-system,'Segoe UI','PingFang SC',sans-serif;">Na₂S₄O₆ = 连四硫酸钠 sodium tetrathionate；CH₃COOK = 乙酸钾 potassium ethanoate</span>
+    </div>
+    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>最后一步：加硫代硫酸钠褪色 Decolourising</b></p>
+    <div style="margin:0.3rem 0 0.6rem 0;padding:0.7rem 0.8rem;background:#fff;border:1.5px solid var(--line);border-radius:8px;font-family:Georgia,'Times New Roman',serif;font-size:1.05rem;line-height:1.9;">
+      I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻
+    </div>
+    <div class="note">硫代硫酸钠和酸不能提前混在同一瓶里（会放出有毒的 SO₂、析出硫），所以配方里把它们分在 A、B 两瓶。</div>
+  </div>
+
+  <div class="card">
+    <h3>实验：碘钟反应（版本三：维生素 C 家用版）Vitamin C Clock — Version 3<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
+    <p style="margin:0 0 0.6rem 0;font-size:0.92rem;">用家里和药店就能买到的东西做的碘钟，现象和前两个版本一样：<b>两杯无色透明的溶液混合，等一会儿，突然变深蓝（蓝黑）</b>。再加一点维生素 C 溶液，又变回<b>无色</b>。这里是<b>维生素 C</b> 在"吃碘"，作用相当于版本一、二里的硫代硫酸钠。</p>
+    <p style="margin:0.8rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>① 试剂 Reagents</b></p>
+    <table>
+      <thead><tr><th>溶液 Solution</th><th>成分 Substance</th><th>化学式 Formula</th><th>说明 Note</th></tr></thead>
+      <tbody>
+        <tr><td rowspan="3"><b>A</b>（无色）</td><td>水 water</td><td>H₂O</td><td></td></tr>
+        <tr><td>维生素 C vitamin C（抗坏血酸 ascorbic acid）</td><td>C₆H₈O₆</td><td>维生素 C 药片压碎溶于水</td></tr>
+        <tr><td>碘酒 iodine tincture</td><td>I₂（溶在酒精 ethanol C₂H₅OH 里）</td><td>本来是红褐色，加入维生素 C 后立刻变<b>无色</b></td></tr>
+        <tr><td rowspan="3"><b>B</b>（无色）</td><td>水 water</td><td>H₂O</td><td></td></tr>
+        <tr><td>过氧化氢 hydrogen peroxide（3%）</td><td>H₂O₂</td><td>氧化剂 oxidising agent</td></tr>
+        <tr><td>淀粉 starch</td><td>(C₆H₁₀O₅)ₙ</td><td>遇碘变蓝黑 turns blue-black with iodine</td></tr>
+      </tbody>
+    </table>
+    <p style="margin:0.9rem 0 0.3rem 0;font-size:0.88rem;color:var(--ink-soft);"><b>② 现象 Observations</b></p>
+    <table>
+      <thead><tr><th>阶段</th><th>你看到的</th><th>其实发生了什么（简单版）</th></tr></thead>
+      <tbody>
+        <tr><td>① 碘酒加进维生素 C</td><td>红褐色<b>马上消失</b>，变无色</td><td>维生素 C 把碘变成无色的碘离子</td></tr>
+        <tr><td>② 混合 A + B</td><td>保持<b>无色透明</b>，等待</td><td>过氧化氢不断把碘离子变回碘，维生素 C 又马上把碘"吃掉"，所以看不到碘</td></tr>
+        <tr><td>③ 维生素 C 用完</td><td><b>突然变深蓝/蓝黑</b></td><td>没有东西"吃碘"了，碘积累，遇淀粉变色</td></tr>
+        <tr><td>④ 再加维生素 C 溶液</td><td>变回<b>无色</b></td><td>碘又被还原成无色的碘离子</td></tr>
+      </tbody>
+    </table>
+    <div class="note"><b>气味 Smell：</b>
+      <ul class="compact">
+        <li><b>碘酒</b>有明显的<b>碘味</b>（有点像药水、碘伏的味道），而且含酒精，是整个实验里最主要的气味来源。</li>
+        <li>3% 的<b>过氧化氢</b>、<b>淀粉</b>、<b>维生素 C</b> 本身一般没有明显的气味。</li>
+        <li>所以混合后，一般只会闻到淡淡的碘味；变成蓝黑色、碘变多以后，碘味可能更明显一点。</li>
+        <li>闻气味的正确方法：用手把气味往鼻子的方向<b>扇</b>过来（waft），不要把鼻子凑到杯口。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card green">
+    <h3>版本三：解释与化学式 Why It Works<span class="tag ext">Extended</span><span class="tag igcse">IGCSE专属</span></h3>
+    <p style="margin:0 0 0.5rem 0;font-size:0.92rem;">这一张是超前内容，Y8 现在可以跳过。</p>
+    <ul class="compact">
+      <li><b>维生素 C 把碘还原</b>成无色的 I⁻，同时自己被氧化。</li>
+      <li><b>过氧化氢又把 I⁻ 氧化</b>回 I₂，所以碘不断生成、又不断被维生素 C 吃掉，溶液一直无色。</li>
+      <li>维生素 C 用完后，I₂ 积累，与淀粉形成<b>蓝黑色复合物</b>。</li>
+      <li>再加维生素 C，I₂ 又被还原成 I⁻，蓝色消失。</li>
+    </ul>
+    <div style="margin:0.6rem 0 0.3rem 0;padding:0.7rem 0.8rem;background:#fff;border:1.5px solid var(--line);border-radius:8px;font-family:Georgia,'Times New Roman',serif;font-size:1.05rem;line-height:1.9;">
+      <b>vitamin C 吃碘:</b> C₆H₈O₆ + I₂ → C₆H₆O₆ + 2HI<br>
+      <b>H₂O₂ 把 I⁻ 变回 I₂:</b> H₂O₂ + 2I⁻ + 2H⁺ → I₂ + 2H₂O
+    </div>
+  </div>
+
+  <div class="card red">
+    <h3>碘钟的学习要点 Learning Points<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
+    <table>
+      <thead><tr><th></th><th>版本一 铁(III)版</th><th>版本二 过氧化氢版</th><th>版本三 维生素 C 版</th></tr></thead>
+      <tbody>
+        <tr><td><b>生成碘的方式</b></td><td>Fe³⁺ 把 I⁻ 氧化成 I₂</td><td>H₂O₂ 把 I⁻ 氧化成 I₂</td><td>碘酒本身有 I₂，被维生素 C 还原后，由 H₂O₂ 再生成</td></tr>
+        <tr><td><b>"吃碘"的物质</b></td><td>硫代硫酸钠</td><td>硫代硫酸钠</td><td>维生素 C</td></tr>
+        <tr><td><b>指示剂</b></td><td>淀粉</td><td>淀粉</td><td>淀粉</td></tr>
+        <tr><td><b>混合前溶液的颜色</b></td><td>氯化铁带淡黄色</td><td>无色</td><td>无色</td></tr>
+        <tr><td><b>变色后看到的</b></td><td>偏深绿（蓝黑 + 黄色 Fe³⁺）</td><td>蓝黑，浓时近黑</td><td>蓝黑</td></tr>
+        <tr><td><b>变回无色，要加</b></td><td>硫代硫酸钠</td><td>硫代硫酸钠（或维生素 C）</td><td>维生素 C</td></tr>
+      </tbody>
+    </table>
+    <div class="note red"><b>这个实验是想讲什么？</b>
+      <ul class="compact">
+        <li><b>反应速率可以测量：</b>"变色前的时间"越短 = 反应越快。</li>
+        <li><b>影响因素：</b>溶液<b>更浓</b>或<b>更热</b>，变蓝的时间会<b>缩短</b>（对应上一张卡片的浓度、温度）。</li>
+        <li><b>颜色变化是化学反应的证据</b>（C5 第一张卡片）；而且颜色是"突然"出现的，说明反应一直在悄悄进行。</li>
+        <li><b>为什么要先等一会儿：</b>反应一开始就在生成碘，但碘马上被"吃掉"，等"吃碘"的物质用完才看得见。</li>
+        <li><b>蓝黑色是什么：</b>淀粉遇碘变蓝黑，稀的时候偏蓝，浓的时候偏黑，和 B4 检验淀粉用的碘液是同一个反应。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="model-answer">
+    <span class="ma-label">答题模板 Model Answer</span>
+    <p>Q: In the iodine clock reaction, two colourless solutions are mixed. After a short time the mixture suddenly turns dark blue. Explain why, and suggest how to make the colour appear sooner.<br>A: The reaction makes <b>iodine</b> from the start. At first the iodine is used up straight away by another substance in the mixture, so the solution stays <b>colourless</b>. When that substance has been used up, iodine builds up and reacts with <b>starch</b> to give a <b>dark blue</b> colour. To make the colour appear sooner, use <b>more concentrated</b> solutions or <b>warm</b> the solutions, because the particles collide <b>more often</b> and with <b>more energy</b>, so the reaction is faster.</p>
+  </div>
+  </div>
+</details>
+
 <details class="topic" id="c10" open>
   <summary>
     <span class="sec-num">C10</span>
-    <h2>环境化学<span class="en">Chemistry of the Environment</span></h2>
+    <h2>环境与有机化学<span class="en">Environment and Organic Chemistry</span></h2>
     <span class="chev">︾</span>
   </summary>
-  <div class="topic-body">
-<span id="c10-jump" class="jump-anchor" aria-hidden="true"></span>
+  <div class="topic-body">  <span id="c10-jump" class="jump-anchor" aria-hidden="true"></span>
 
   <div class="card">
     <h3>大气组成（必背）<span class="tag core">Core</span><span class="tag y8">Stage 7</span></h3>
@@ -2428,7 +2654,7 @@
 
   <div class="card green">
     <h3>碳循环 Carbon Cycle<span class="tag bg">背景</span><span class="tag y8">Stage 9</span></h3>
-    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">这部分内容在B15/B16已经从生物角度讲过：photosynthesis（光合作用，固定CO₂）、respiration（呼吸作用，释放CO₂）、combustion（燃烧化石燃料，释放CO₂）、decomposition（分解，释放CO₂）——化学视角补充的重点是：<b>燃烧化石燃料是大气CO₂浓度上升的主要人为来源</b>，这也是C5讲的"燃烧是放热反应"在环境尺度上的体现。</p>
+    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">这部分内容在B15/B16已经从生物角度讲过：photosynthesis（光合作用，固定CO₂）、respiration（呼吸作用，释放CO₂）、combustion（燃烧化石燃料，释放CO₂）、decomposition（分解，释放CO₂）——化学视角补充的重点是：<b>燃烧化石燃料是大气CO₂浓度上升的主要人为来源</b>，这也是C9讲的"燃烧是放热反应"在环境尺度上的体现。</p>
   </div>
 
   <div class="card red">
@@ -2441,7 +2667,7 @@
     <h3>空气污染物<span class="tag core">Core</span><span class="tag igcse">IGCSE专属</span></h3>
     <table>
       <tr><th>污染物</th><th>主要来源</th><th>危害</th></tr>
-      <tr><td>Carbon monoxide 一氧化碳</td><td>燃料<b>不完全燃烧</b>（见C11）</td><td>与血红蛋白结合能力比氧气强，降低血液携氧能力，严重时致命</td></tr>
+      <tr><td>Carbon monoxide 一氧化碳</td><td>燃料<b>不完全燃烧</b>（见本章后半部分的有机化学）</td><td>与血红蛋白结合能力比氧气强，降低血液携氧能力，严重时致命</td></tr>
       <tr><td>Sulfur dioxide 二氧化硫</td><td>燃烧含硫杂质的化石燃料（尤其煤）</td><td>溶于雨水形成<b>酸雨</b>，腐蚀建筑、损害水生生态</td></tr>
       <tr><td>Nitrogen oxides 氮氧化物</td><td>高温下汽车引擎内 N₂ 和 O₂ 反应生成</td><td>同样导致酸雨、引发呼吸道疾病</td></tr>
       <tr><td>Particulates 颗粒物（烟尘）</td><td>不完全燃烧产生的碳颗粒</td><td>造成雾霾、损害呼吸系统</td></tr>
@@ -2463,17 +2689,8 @@
     <p>Q: Explain how burning fossil fuels containing sulfur can lead to damage of buildings and lakes far away.<br>A: Burning fuel containing sulfur produces <b>sulfur dioxide</b> gas. This gas dissolves in water droplets in clouds, forming <b>acid rain</b>. Wind can carry these clouds long distances before the acid rain falls, damaging buildings (by reacting with carbonate rock) and lowering the pH of lakes, harming aquatic life far from the original source.</p>
   </div>
 
-  </div>
-</details>
 
-<details class="topic" id="c11" open>
-  <summary>
-    <span class="sec-num">C11</span>
-    <h2>有机化学<span class="en">Organic Chemistry</span></h2>
-    <span class="chev">︾</span>
-  </summary>
-  <div class="topic-body">
-<span id="c11-jump" class="jump-anchor" aria-hidden="true"></span>
+  <div class="note blue"><b>下面开始：有机化学 Organic Chemistry</b>——前面讲的是空气、水和污染，接下来看燃料和碳氢化合物。</div>
 
   <div class="card">
     <h3>化石燃料 Fossil Fuels<span class="tag core">Core</span><span class="tag igcse">IGCSE专属</span></h3>
@@ -2524,14 +2741,64 @@
   </div>
 </details>
 
+<details class="topic" id="c11" open>
+  <summary>
+    <span class="sec-num">C11</span>
+    <h2>电化学<span class="en">Electrochemistry</span></h2>
+    <span class="chev">︾</span>
+  </summary>
+  <div class="topic-body">  <span id="c11-jump" class="jump-anchor" aria-hidden="true"></span>
+
+  <div class="card">
+    <h3>电解的基本概念（必背）<span class="tag core">Core</span><span class="tag igcse">IGCSE专属</span></h3>
+    <dl>
+      <div><dt>Electrolysis<span class="zh">电解</span></dt><dd>用电流分解一种含离子的化合物（electrolyte）的过程（the breakdown of an ionic compound, molten or in aqueous solution, by electricity）。</dd></div>
+      <div><dt>Electrolyte<span class="zh">电解质</span></dt><dd>能导电、并在电解时发生分解的物质——必须是<b>熔融态</b>或<b>水溶液</b>状态（固态时离子不能自由移动，不导电）。</dd></div>
+      <div><dt>Electrode<span class="zh">电极</span></dt><dd>插入电解质、连接电源的导体。</dd></div>
+    </dl>
+    <table>
+      <tr><th>电极</th><th>连接电源</th><th>发生的反应</th></tr>
+      <tr><td><b>Cathode 阴极</b></td><td>负极</td><td>吸引<b>阳离子</b>（cation），阳离子在此<b>得到电子</b>（reduction 还原）</td></tr>
+      <tr><td><b>Anode 阳极</b></td><td>正极</td><td>吸引<b>阴离子</b>（anion），阴离子在此<b>失去电子</b>（oxidation 氧化）</td></tr>
+    </table>
+    <div class="note"><b>记忆技巧：</b>"阳离子去阴极，阴离子去阳极"——听起来反直觉，但记住原理就不会搞混：阳离子带正电，被带负电的阴极吸引；阴离子带负电，被带正电的阳极吸引，异性相吸。</div>
+  </div>
+
+  <div class="card red">
+    <h3>熔融化合物的电解（举例）<span class="tag core">Core</span><span class="tag igcse">IGCSE专属</span></h3>
+    <p style="margin:0 0 0.6rem 0;font-size:0.92rem;">以电解熔融溴化铅（molten lead bromide, PbBr₂）为例：熔融状态下，Pb²⁺ 和 Br⁻ 离子都能自由移动。</p>
+    <ul class="compact">
+      <li><b>阴极</b>：Pb²⁺ 离子移向阴极，得到2个电子，被还原成<b>银白色的铅金属</b> — Pb²⁺ + 2e⁻ → Pb</li>
+      <li><b>阳极</b>：Br⁻ 离子移向阳极，失去电子，被氧化成<b>橙棕色的溴气</b> — 2Br⁻ → Br₂ + 2e⁻</li>
+    </ul>
+    <div class="note red">这是Extended常考的半反应式（half equation）写法基础——阴极得电子的反应叫reduction（还原），阳极失电子的反应叫oxidation（氧化），合起来叫redox reaction（氧化还原反应）。</div>
+  </div>
+
+  <div class="card">
+    <h3>电解的应用<span class="tag core">Core</span><span class="tag igcse">IGCSE专属</span></h3>
+    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">最主要的应用是<b>提取活性很强的金属</b>（见C8活性顺序表）——钾、钠、钙、镁、铝这些金属活性太强，无法用碳还原法从其化合物中提取出来，只能用电解（例如电解熔融氧化铝提取铝）。虽然电解耗电量大、成本高，但对这些金属来说是唯一可行的提取方式。</p>
+  </div>
+
+  <div class="card green">
+    <h3>电镀 Electroplating<span class="tag bg">背景拓展</span></h3>
+    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">Electroplating（电镀）：用电解的方法，在一种金属表面镀上一层薄薄的另一种金属。做法：把要镀的金属物件接<b>阴极</b>，镀层金属的纯金属块接<b>阳极</b>，电解质用含镀层金属离子的溶液（例如镀铜就用硫酸铜溶液）——阳极的铜不断溶解补充溶液中的Cu²⁺，阴极上的Cu²⁺不断被还原、沉积在物件表面，形成一层均匀的铜镀层。用途：防止腐蚀（如镀锌防锈，见C8）、增加美观（首饰镀金银）、提高导电性。</p>
+  </div>
+
+  <div class="model-answer">
+    <span class="ma-label">答题模板 Model Answer</span>
+    <p>Q: During the electrolysis of molten lead bromide, explain what happens at the cathode.<br>A: <b>Pb²⁺ ions</b> (cations) move towards the cathode, attracted by the negative electrode. At the cathode, each Pb²⁺ ion <b>gains two electrons</b> (reduction) and is discharged as <b>lead metal</b>: Pb²⁺ + 2e⁻ → Pb.</p>
+  </div>
+
+  </div>
+</details>
+
 <details class="topic" id="c12" open>
   <summary>
     <span class="sec-num">C12</span>
     <h2>实验技巧与化学分析<span class="en">Experimental Techniques and Chemical Analysis</span></h2>
     <span class="chev">︾</span>
   </summary>
-  <div class="topic-body">
-<span id="c12-jump" class="jump-anchor" aria-hidden="true"></span>
+  <div class="topic-body">  <span id="c12-jump" class="jump-anchor" aria-hidden="true"></span>
 
   <div class="card">
     <h3>分离技术总览（必背用途）<span class="tag core">Core</span><span class="tag y8">Stage 8/9</span></h3>
@@ -2564,7 +2831,7 @@
       <tr><td>Carbon dioxide 二氧化碳</td><td>通入澄清石灰水（limewater）</td><td>石灰水变<b>浑浊</b></td></tr>
       <tr><td>Ammonia 氨气 <span class="tag igcse">IGCSE专属</span></td><td>用湿润的红色石蕊试纸靠近</td><td>试纸变<b>蓝色</b>，有刺激性气味</td></tr>
     </table>
-    <div class="note green">这四个是全书最常考的气体检验，之前在B4/C7/C9等章节里分散出现过——放在这里集中整理，方便考前速查。</div>
+    <div class="note green">这四个是全书最常考的气体检验，之前在B4/C7/C8等章节里分散出现过——放在这里集中整理，方便考前速查。</div>
   </div>
 
   <div class="card">
@@ -2715,7 +2982,7 @@
 
   <div class="card">
     <h3>粒子动理论回顾<span class="tag bg">背景</span><span class="tag y8">Stage 7</span></h3>
-    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">本章大量用到 C1（状态与粒子模型）里的语言：固态粒子只能原地振动，液态粒子可以滑动，气态粒子自由快速运动。加热的本质，就是给粒子<b>增加动能</b>，让它们振动/运动得更快。</p>
+    <p style="margin:0;font-size:0.92rem;color:var(--ink-soft);">本章大量用到 C2（状态与粒子模型）里的语言：固态粒子只能原地振动，液态粒子可以滑动，气态粒子自由快速运动。加热的本质，就是给粒子<b>增加动能</b>，让它们振动/运动得更快。</p>
   </div>
 
   <div class="card">
@@ -3100,6 +3367,346 @@
     applyFilter(savedMode);
   })();
 
+</script>
+
+<script>
+/* ---- interactive widgets for the chemistry notes (no external libraries) ---- */
+(function(){
+  function $(s,r){return (r||document).querySelector(s);}
+  function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e;}
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+  /* 1. Pure substance or mixture? */
+  var ITEMS=[
+    ['蒸馏水','distilled water','pure','只有水（H₂O）这一种物质。'],
+    ['盐水','salt water','mix','水和盐混在一起，盐放多放少都可以，所以是混合物。'],
+    ['空气','air','mix','氮气、氧气、二氧化碳等混在一起。'],
+    ['铁','iron','pure','只有铁这一种物质（一种元素）。'],
+    ['氧气','oxygen','pure','只有氧气这一种物质。'],
+    ['果汁','fruit juice','mix','水、糖、果肉、维生素等很多物质混在一起。'],
+    ['纯牛奶','"pure" milk','mix','日常说的"纯"只是没加别的东西，里面仍有水、蛋白质、脂肪等很多物质。'],
+    ['泥土','soil','mix','沙、黏土、水、腐殖质等混在一起。'],
+    ['二氧化碳','carbon dioxide','pure','只有 CO₂ 这一种物质（它是一种化合物，但仍然是纯净物）。'],
+    ['海水','sea water','mix','水里溶有盐和其他物质。'],
+    ['铜','copper','pure','只有铜这一种物质。'],
+    ['糖水','sugar solution','mix','糖溶在水里，两种物质混在一起。']
+  ];
+  function initSort(root){
+    var body=$('.ix-body',root),order,i,score;
+    function start(){order=shuffle(ITEMS).slice(0,8);i=0;score=0;show();}
+    function show(){
+      body.innerHTML='';
+      if(i>=order.length){
+        body.appendChild(el('div','ix-big','得分：'+score+' / '+order.length));
+        body.appendChild(el('p','', score>=7?'很棒！这两个概念你已经分清楚了。':'再来一次吧，注意判断标准：<b>里面是不是只有一种物质</b>。'));
+        var b=el('button','ix-btn','再来一次');b.onclick=start;body.appendChild(b);return;
+      }
+      var it=order[i];
+      body.appendChild(el('div','',' 第 '+(i+1)+' / '+order.length+' 题'));
+      body.appendChild(el('div','ix-big',it[0]+' <span style="font-size:.9rem;font-weight:400;color:var(--ink-soft);">'+it[1]+'</span>'));
+      var row=el('div','ix-row');
+      var bp=el('button','ix-btn pure','纯净物 pure substance'),bm=el('button','ix-btn mix','混合物 mixture');
+      row.appendChild(bp);row.appendChild(bm);body.appendChild(row);
+      var fb=el('div');body.appendChild(fb);
+      function pick(ans){
+        bp.disabled=bm.disabled=true;
+        var ok=(ans===it[2]);if(ok)score++;
+        fb.className='ix-fb '+(ok?'ok':'no');
+        fb.innerHTML=(ok?'答对了！':'不对哦。')+' 正确答案：<b>'+(it[2]==='pure'?'纯净物':'混合物')+'</b>。'+it[3];
+        var nx=el('button','ix-btn',i+1>=order.length?'看结果':'下一题');nx.style.marginTop='.6rem';
+        nx.onclick=function(){i++;show();};body.appendChild(nx);
+      }
+      bp.onclick=function(){pick('pure');};bm.onclick=function(){pick('mix');};
+    }
+    start();
+  }
+
+  /* 2. Density, floating and sinking */
+  var SOL=[['木块 wood',0.6],['冰 ice',0.92],['铝 aluminium',2.7],['铁 iron',7.9],['铜 copper',8.96]];
+  var LIQ=[['水 water',1.0],['食用油 cooking oil',0.92],['饱和盐水 salt water',1.2]];
+  function initDensity(root){
+    var body=$('.ix-body',root);
+    var ms=el('select','ix-btn'),ls=el('select','ix-btn'),sl=el('input');
+    SOL.forEach(function(s,k){ms.add(new Option(s[0]+'（'+s[1]+' g/cm³）',k));});
+    LIQ.forEach(function(s,k){ls.add(new Option(s[0]+'（'+s[1]+' g/cm³）',k));});
+    ms.value=2;sl.type='range';sl.min=10;sl.max=100;sl.step=5;sl.value=50;
+    var r1=el('div','ix-row','<span>物体：</span>'),r2=el('div','ix-row','<span>液体：</span>'),r3=el('div','ix-slider','<span>体积：</span>');
+    r1.appendChild(ms);r2.appendChild(ls);r3.appendChild(sl);var vv=el('b','','50 cm³');r3.appendChild(vv);
+    var out=el('div','ix-box'),svg=el('div');
+    body.appendChild(r1);body.appendChild(r2);body.appendChild(r3);body.appendChild(svg);body.appendChild(out);
+    function draw(){
+      var o=SOL[ms.value],l=LIQ[ls.value],V=+sl.value,rho=o[1],rl=l[1];
+      vv.textContent=V+' cm³';
+      var m=Math.round(rho*V*10)/10,sz=14*Math.cbrt(V),surf=60,bot=170,x=130-sz/2;
+      var floats=rho<rl,by=floats?surf+Math.min(sz*rho/rl,bot-surf):bot, ty=by-sz;
+      var col={'木块 wood':'#b98b55','冰 ice':'#cfe8f3','铝 aluminium':'#b9c2cc','铁 iron':'#7a8590','铜 copper':'#c47a45'}[o[0]]||'#999';
+      svg.innerHTML='<svg viewBox="0 0 260 190" style="width:100%;max-width:340px;display:block;margin:auto;background:#fff;border:1px solid var(--line);border-radius:8px;">'+
+        '<rect x="30" y="'+surf+'" width="200" height="'+(bot-surf)+'" fill="'+(ls.value==1?'#f3df9a':ls.value==2?'#cfe0ef':'#cfe8f6')+'"/>'+
+        '<path d="M30 20 V'+bot+' H230 V20" fill="none" stroke="#555" stroke-width="3"/>'+
+        '<rect x="'+x+'" y="'+ty+'" width="'+sz+'" height="'+sz+'" fill="'+col+'" stroke="#444" stroke-width="1.5"/>'+
+        '<text x="130" y="184" text-anchor="middle" font-size="11" fill="#444">'+(floats?'浮 float':'沉 sink')+'</text></svg>';
+      out.innerHTML='<div>质量 mass = 密度 × 体积 = '+rho+' × '+V+' = <b>'+m+' g</b></div>'+
+        '<div>密度 density = 质量 ÷ 体积 = '+m+' ÷ '+V+' = <b>'+rho+' g/cm³</b>　（把体积拉大或拉小，密度不变）</div>'+
+        '<div style="margin-top:.4rem;">'+o[0].split(' ')[0]+'的密度 '+rho+' '+(rho<rl?'<b>小于</b>':rho>rl?'<b>大于</b>':'等于')+' '+l[0].split(' ')[0]+'的密度 '+rl+'，所以它会<b>'+(rho<rl?'浮在液面上':rho>rl?'沉到底部':'悬浮')+'</b>。</div>';
+    }
+    ms.onchange=ls.onchange=sl.oninput=draw;draw();
+  }
+
+  /* 3. Balancing challenge */
+  var COL={H:['#fff','#444',8],O:['#e8604f','#a83a2c',12],C:['#6b7380','#3d434d',14],Mg:['#c3ccd6','#6c7785',13],N:['#5b8fd6','#2f5c9c',12],Fe:['#c98b4b','#8a5a26',14]};
+  var LAY={H2:[['H',-7,0],['H',7,0]],O2:[['O',-10,0],['O',10,0]],H2O:[['O',0,5],['H',-14,-8],['H',14,-8]],Mg:[['Mg',0,0]],MgO:[['Mg',-11,0],['O',12,0]],C:[['C',0,0]],CO2:[['O',-24,0],['C',0,0],['O',24,0]],CH4:[['C',0,0],['H',-16,-12],['H',16,-12],['H',-16,12],['H',16,12]],N2:[['N',-10,0],['N',10,0]],NH3:[['N',0,4],['H',-15,-8],['H',15,-8],['H',0,18]],Fe:[['Fe',0,0]],Fe2O3:[['Fe',-14,-4],['Fe',14,-4],['O',-18,14],['O',0,18],['O',18,14]]};
+  function molSvg(k){
+    var s='<svg viewBox="-40 -26 80 52" width="64" height="42">';
+    LAY[k].forEach(function(a){var c=COL[a[0]];s+='<circle cx="'+a[1]+'" cy="'+a[2]+'" r="'+c[2]+'" fill="'+c[0]+'" stroke="'+c[1]+'" stroke-width="1.5"/>';});
+    return s+'</svg>';
+  }
+  var RX=[
+    {n:'H₂ + O₂ → H₂O',L:[['H2','H₂',{H:2}],['O2','O₂',{O:2}]],R:[['H2O','H₂O',{H:2,O:1}]],ans:[2,1,2]},
+    {n:'Mg + O₂ → MgO',L:[['Mg','Mg',{Mg:1}],['O2','O₂',{O:2}]],R:[['MgO','MgO',{Mg:1,O:1}]],ans:[2,1,2]},
+    {n:'C + O₂ → CO₂',L:[['C','C',{C:1}],['O2','O₂',{O:2}]],R:[['CO2','CO₂',{C:1,O:2}]],ans:[1,1,1],tip:'这一个本来就是平的，你要做的是<b>检查</b>，不是乱改！'},
+    {n:'CH₄ + O₂ → CO₂ + H₂O',L:[['CH4','CH₄',{C:1,H:4}],['O2','O₂',{O:2}]],R:[['CO2','CO₂',{C:1,O:2}],['H2O','H₂O',{H:2,O:1}]],ans:[1,2,1,2]},
+    {n:'N₂ + H₂ → NH₃  (Extended)',L:[['N2','N₂',{N:2}],['H2','H₂',{H:2}]],R:[['NH3','NH₃',{N:1,H:3}]],ans:[1,3,2]},
+    {n:'Fe + O₂ → Fe₂O₃  (Extended)',L:[['Fe','Fe',{Fe:1}],['O2','O₂',{O:2}]],R:[['Fe2O3','Fe₂O₃',{Fe:2,O:3}]],ans:[4,3,2]}
+  ];
+  function gcd(a,b){return b?gcd(b,a%b):a;}
+  function initBalance(root){
+    var body=$('.ix-body',root),cur=0,co;
+    var tabs=el('div','ix-row'),stage=el('div');body.appendChild(tabs);body.appendChild(stage);
+    RX.forEach(function(r,k){var b=el('button','ix-btn',r.n);b.onclick=function(){cur=k;load();};tabs.appendChild(b);r.btn=b;});
+    function load(){co=RX[cur].L.concat(RX[cur].R).map(function(){return 1;});RX.forEach(function(r,k){r.btn.className='ix-btn'+(k===cur?' on':'');});render();}
+    function render(){
+      var r=RX[cur],sp=r.L.concat(r.R),nl=r.L.length;
+      stage.innerHTML='';
+      if(r.tip)stage.appendChild(el('div','note green',r.tip));
+      var box=el('div','ix-box');
+      var line=el('div','ix-species');
+      sp.forEach(function(s,k){
+        if(k===nl){line.appendChild(el('span','','→'));}
+        else if(k>0){line.appendChild(el('span','','+'));}
+        var w=el('span','ix-sp');
+        var m=el('button','','−'),p=el('button','','+'),n=el('b','n',co[k]);
+        m.onclick=function(){if(co[k]>0){co[k]--;render();}};p.onclick=function(){if(co[k]<9){co[k]++;render();}};
+        w.appendChild(m);w.appendChild(n);w.appendChild(p);w.appendChild(el('span','','<b>'+s[1]+'</b>'));line.appendChild(w);
+      });
+      box.appendChild(line);stage.appendChild(box);
+      // particles
+      var pr=el('div','ix-box'),cols=el('div','ix-row');
+      [['反应物 reactants',0,nl],['生成物 products',nl,sp.length]].forEach(function(g){
+        var c=el('div','');c.style.flex='1';c.style.minWidth='200px';c.appendChild(el('div','',' <b>'+g[0]+'</b>'));
+        var m=el('div','ix-mols');
+        for(var k=g[1];k<g[2];k++){for(var j=0;j<co[k];j++)m.insertAdjacentHTML('beforeend',molSvg(sp[k][0]));}
+        c.appendChild(m);cols.appendChild(c);
+      });
+      pr.appendChild(cols);stage.appendChild(pr);
+      // atom counts
+      var els={};sp.forEach(function(s,k){Object.keys(s[2]).forEach(function(e){els[e]=1;});});
+      var tb='<table class="ix-cnt"><tr><th>原子</th><th>左边</th><th>右边</th><th></th></tr>',all=true;
+      Object.keys(els).forEach(function(e){
+        var L=0,R=0;sp.forEach(function(s,k){var c=(s[2][e]||0)*co[k];if(k<nl)L+=c;else R+=c;});
+        var ok=L===R;if(!ok)all=false;
+        tb+='<tr><td><b>'+e+'</b></td><td>'+L+'</td><td>'+R+'</td><td class="'+(ok?'ok':'no')+'">'+(ok?'✓':'✗')+'</td></tr>';
+      });
+      stage.appendChild(el('div','',tb+'</table>'));
+      var zero=co.some(function(c){return c===0;});
+      var g=co.reduce(function(a,b){return gcd(a,b);},0);
+      var fb=el('div','ix-fb');
+      if(zero){fb.className+=' no';fb.innerHTML='每种物质至少要有 1 个，不能是 0。';}
+      else if(all&&g===1){fb.className+=' ok';fb.innerHTML='<b>配平成功！✓</b> 方程式：'+sp.map(function(s,k){return (k===nl?' → ':k>0?' + ':'')+(co[k]>1?co[k]:'')+s[1];}).join('')+'<br>每种原子左右两边数量相等，而且系数是最简整数比。';}
+      else if(all){fb.className+=' no';fb.innerHTML='数量是相等了，但系数还能<b>同时除以 '+g+'</b> 化简，请用最小的整数。';}
+      else{fb.className+=' no';fb.innerHTML='还没有配平。看看上面哪个原子的左右数量不一样，调整<b>它所在物质的系数</b>（只能改系数，不能改下标）。';}
+      stage.appendChild(fb);
+      var row=el('div','ix-row'),rs=el('button','ix-btn','重置'),sh=el('button','ix-btn','看答案');
+      rs.onclick=load;sh.onclick=function(){co=RX[cur].ans.slice();render();};
+      row.appendChild(rs);row.appendChild(sh);stage.appendChild(row);
+    }
+    load();
+  }
+  /* helper: run an animation only while its canvas is on screen */
+  function runWhileVisible(node,step){
+    var vis=false,raf=0;
+    function loop(){if(!vis||document.hidden){raf=0;return;}step();raf=requestAnimationFrame(loop);}
+    function kick(){if(!raf&&vis)raf=requestAnimationFrame(loop);}
+    if('IntersectionObserver' in window){new IntersectionObserver(function(es){vis=es[0].isIntersecting;kick();},{threshold:0.05}).observe(node);}
+    else{vis=true;kick();}
+    document.addEventListener('visibilitychange',kick);
+  }
+  function mkCanvas(){var c=el('canvas');c.width=360;c.height=220;c.style.cssText='width:100%;max-width:440px;display:block;margin:.4rem auto;background:#fff;border:1px solid var(--line);border-radius:8px;';return c;}
+
+  /* 4. States of matter: temperature slider */
+  function initStates(root){
+    var body=$('.ix-body',root),cv=mkCanvas(),g=cv.getContext('2d');
+    var sl=el('input');sl.type='range';sl.min=-30;sl.max=130;sl.step=1;sl.value=25;
+    var lab=el('b','', '25 °C'),row=el('div','ix-slider','<span>水的温度：</span>');row.appendChild(sl);row.appendChild(lab);
+    var b1=el('button','ix-btn','冷却 −10 °C'),b2=el('button','ix-btn','加热 +10 °C'),br=el('div','ix-row');br.appendChild(b1);br.appendChild(b2);
+    var info=el('div','ix-box');
+    body.appendChild(row);body.appendChild(br);body.appendChild(cv);body.appendChild(info);
+    var P=[],cols=6,rows=5,dx=24,dy=22,x0=(360-(cols-1)*dx)/2,y0=212-(rows-1)*dy-4;
+    for(var r=0;r<rows;r++)for(var c=0;c<cols;c++){var hx=x0+c*dx,hy=y0+r*dy;P.push({x:hx,y:hy,vx:0,vy:0,hx:hx,hy:hy});}
+    var TXT={solid:['固态 solid','整齐排列，几乎没有空隙','只在原地<b>振动</b>','很小'],liquid:['液态 liquid','紧挨着，但排得不整齐','<b>滑动</b>、互相挤过去','很小'],gas:['气态 gas','散开，到处都是空隙','<b>高速</b>乱飞，到处碰撞','很大']};
+    var lastState='';
+    function state(T){return T<0?'solid':T<100?'liquid':'gas';}
+    function speed(T){return 0.25+(T+30)/160*2.2;}
+    function setInfo(st,T){
+      var t=TXT[st];
+      info.innerHTML='<div style="font-size:1.05rem;margin-bottom:.3rem;">水现在是：<b>'+t[0]+'</b>'+(T===0?'　（0 °C 是冰熔化的温度）':T===100?'　（100 °C 是水沸腾的温度）':'')+'</div>'+
+        '<table style="width:100%;font-size:.9rem;"><tr><th>粒子排列</th><th>粒子运动</th><th>粒子间距</th></tr><tr><td>'+t[1]+'</td><td>'+t[2]+'</td><td>'+t[3]+'</td></tr></table>'+
+        '<div style="font-size:.85rem;color:var(--ink-soft);margin-top:.3rem;">温度越高，粒子的<b>动能越大</b>，运动越快。冰熔化、水沸腾时，温度先不变，能量用来拉开粒子之间的距离。</div>';
+    }
+    function step(){
+      var T=+sl.value,st=state(T),s=speed(T);
+      if(st!==lastState){lastState=st;setInfo(st,T);}
+      lab.textContent=T+' °C';
+      g.clearRect(0,0,360,220);
+      var top=st==='gas'?8:112;
+      for(var i=0;i<P.length;i++){
+        var p=P[i];
+        if(st==='solid'){
+          p.vx+=(p.hx-p.x)*0.12+(Math.random()-.5)*s*0.9;p.vy+=(p.hy-p.y)*0.12+(Math.random()-.5)*s*0.9;p.vx*=0.8;p.vy*=0.8;
+        }else{
+          var target=st==='liquid'?s*0.9:s*1.7,sp=Math.hypot(p.vx,p.vy)||0.1;
+          if(sp<0.2){var a=Math.random()*6.283;p.vx=Math.cos(a)*target;p.vy=Math.sin(a)*target;sp=target;}
+          p.vx+=(Math.random()-.5)*0.25;p.vy+=(Math.random()-.5)*0.25;
+          var k=target/(Math.hypot(p.vx,p.vy)||1);p.vx=p.vx*(0.9+0.1*k);p.vy=p.vy*(0.9+0.1*k);
+          if(st==='liquid'){p.vy+=0.04;for(var j=0;j<P.length;j++){if(j===i)continue;var q=P[j],ddx=p.x-q.x,ddy=p.y-q.y,d=Math.hypot(ddx,ddy);if(d<17&&d>0.01){p.vx+=ddx/d*0.12;p.vy+=ddy/d*0.12;}}}
+        }
+        p.x+=p.vx;p.y+=p.vy;
+        if(st!=='solid'){
+          if(p.x<8){p.x=8;p.vx=Math.abs(p.vx);} if(p.x>352){p.x=352;p.vx=-Math.abs(p.vx);}
+          if(p.y>212){p.y=212;p.vy=-Math.abs(p.vy);}
+          if(p.y<top){p.y=top;p.vy=Math.abs(p.vy)+0.3;}
+        }
+        g.beginPath();g.arc(p.x,p.y,7,0,6.283);g.fillStyle='#8fc1ea';g.fill();g.strokeStyle='#2c5f7c';g.lineWidth=1.2;g.stroke();
+      }
+    }
+    b1.onclick=function(){sl.value=Math.max(-30,+sl.value-10);};b2.onclick=function(){sl.value=Math.min(130,+sl.value+10);};
+    runWhileVisible(cv,step);
+  }
+
+  /* 5. Build an atom */
+  var ELS=[null,['H','氢','hydrogen'],['He','氦','helium'],['Li','锂','lithium'],['Be','铍','beryllium'],['B','硼','boron'],['C','碳','carbon'],['N','氮','nitrogen'],['O','氧','oxygen'],['F','氟','fluorine'],['Ne','氖','neon'],['Na','钠','sodium'],['Mg','镁','magnesium'],['Al','铝','aluminium'],['Si','硅','silicon'],['P','磷','phosphorus'],['S','硫','sulfur'],['Cl','氯','chlorine'],['Ar','氩','argon'],['K','钾','potassium'],['Ca','钙','calcium']];
+  var CH=[
+    {t:'搭出一个<b>碳-12</b> 原子（中性）',p:6,n:6,e:6},
+    {t:'搭出一个<b>钠离子 Na⁺</b>（质量数 23）',p:11,n:12,e:10},
+    {t:'搭出一个<b>氯离子 Cl⁻</b>（质量数 35）',p:17,n:18,e:18},
+    {t:'搭出一个<b>镁离子 Mg²⁺</b>（质量数 24）',p:12,n:12,e:10},
+    {t:'搭出<b>氢-2</b>（氘，中性原子）',p:1,n:1,e:1},
+    {t:'搭出一个<b>氖原子</b>（质量数 20，最外层装满）',p:10,n:10,e:10}
+  ];
+  function initAtom(root){
+    var body=$('.ix-body',root),S={p:6,n:6,e:6},cur=-1;
+    var ctl=el('div','ix-row'),stage=el('div'),info=el('div','ix-box'),chal=el('div','ix-row'),msg=el('div');
+    function ctrl(key,label){
+      var w=el('span','ix-sp'),m=el('button','','−'),p=el('button','','+'),n=el('b','n','0');
+      m.onclick=function(){if(S[key]>0){S[key]--;draw();}};p.onclick=function(){if(S[key]<(key==='n'?24:20)){S[key]++;draw();}};
+      w.appendChild(el('span','',label));w.appendChild(m);w.appendChild(n);w.appendChild(p);ctl.appendChild(w);return n;
+    }
+    var np=ctrl('p','质子 proton <span style="color:#c0392b">⊕</span>'),nn=ctrl('n','中子 neutron'),ne=ctrl('e','电子 electron <span style="color:#2c5f7c">⊖</span>');
+    chal.appendChild(el('span','','挑战：'));
+    CH.forEach(function(c,k){var b=el('button','ix-btn','任务 '+(k+1));b.onclick=function(){cur=k;draw();};c.b=b;chal.appendChild(b);});
+    var fr=el('button','ix-btn','自由玩');fr.onclick=function(){cur=-1;draw();};chal.appendChild(fr);
+    body.appendChild(ctl);body.appendChild(stage);body.appendChild(info);body.appendChild(chal);body.appendChild(msg);
+    function draw(){
+      np.textContent=S.p;nn.textContent=S.n;ne.textContent=S.e;
+      var sh=[2,8,8,2],rad=[40,68,96,122],left=S.e,svg='<svg viewBox="0 0 300 300" style="width:100%;max-width:300px;display:block;margin:auto;background:#fff;border:1px solid var(--line);border-radius:8px;">';
+      for(var k=0;k<4;k++){svg+='<circle cx="150" cy="150" r="'+rad[k]+'" fill="none" stroke="#cfc6b4" stroke-dasharray="3 3"/>';}
+      var A=S.p+S.n;
+      for(var i=0;i<A;i++){var r=3.4*Math.sqrt(i+0.5),a=i*2.39996,x=150+r*Math.cos(a),y=150+r*Math.sin(a),isP=i<S.p;
+        svg+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="4.3" fill="'+(isP?'#e8604f':'#9aa3ad')+'" stroke="#444" stroke-width=".6"/>';}
+      for(var k=0;k<4&&left>0;k++){var c=Math.min(sh[k],left);left-=c;
+        for(var j=0;j<c;j++){var a2=j/c*6.283-1.57;svg+='<circle cx="'+(150+rad[k]*Math.cos(a2)).toFixed(1)+'" cy="'+(150+rad[k]*Math.sin(a2)).toFixed(1)+'" r="5" fill="#2c5f7c" stroke="#fff" stroke-width="1"/>';}}
+      stage.innerHTML=svg+'</svg>';
+      var q=S.p-S.e,E=ELS[S.p],h;
+      if(!E){h='<b>没有质子，就不是任何一种元素。</b>请先加质子。';}
+      else{
+        var sym=E[0]+(q===0?'':'<sup>'+(Math.abs(q)>1?Math.abs(q):'')+(q>0?'+':'−')+'</sup>');
+        h='<div style="font-size:1.1rem;"><b>'+E[1]+' '+E[2]+'</b>　符号：<b style="font-size:1.4rem;">'+sym+'</b></div>'+
+          '<table class="ix-cnt"><tr><th>原子序数<br>（质子数）</th><th>质量数<br>（质子+中子）</th><th>电荷<br>（质子−电子）</th></tr><tr><td><b>'+S.p+'</b></td><td><b>'+A+'</b></td><td><b>'+(q>0?'+'+q:q)+'</b></td></tr></table>'+
+          '<div>'+(q===0?'<b>中性原子</b>：质子数 = 电子数。':q>0?'<b>阳离子 cation</b>：电子比质子少 '+q+' 个（失去了电子）。':'<b>阴离子 anion</b>：电子比质子多 '+(-q)+' 个（得到了电子）。')+'</div>'+
+          '<div style="color:var(--ink-soft);font-size:.88rem;margin-top:.3rem;">试试：只改<b>质子数</b>，元素名字变不变？只改<b>中子数</b>呢（它们是同位素）？只改<b>电子数</b>呢？</div>';
+      }
+      info.innerHTML=h;
+      CH.forEach(function(c,k){c.b.className='ix-btn'+(k===cur?' on':'');});fr.className='ix-btn'+(cur===-1?' on':'');
+      msg.innerHTML='';
+      if(cur>=0){var c=CH[cur],ok=S.p===c.p&&S.n===c.n&&S.e===c.e;
+        msg.className='ix-fb '+(ok?'ok':'no');msg.innerHTML=c.t+'<br>'+(ok?'<b>完成！✓</b> 质子 '+c.p+'、中子 '+c.n+'、电子 '+c.e+'。':'还没有达到，继续调整。想想：元素种类看质子，质量数＝质子＋中子，电荷＝质子−电子。');}
+      else msg.className='';
+    }
+    draw();
+  }
+
+  /* 6. pH scale */
+  var PHL=[['盐酸 hydrochloric acid',1],['柠檬汁 lemon juice',2],['白醋 vinegar',3],['咖啡 coffee',5],['牛奶 milk',6.5],['纯水 pure water',7],['海水 sea water',8],['小苏打溶液 baking soda',8.5],['肥皂水 soapy water',10],['家用氨水 ammonia',11.5],['漂白水 bleach',12.5],['氢氧化钠 NaOH',14]];
+  var STOPS=[[0,[229,57,53]],[2,[239,91,59]],[3,[244,116,59]],[4,[248,161,63]],[5,[249,209,66]],[6,[216,224,74]],[7,[107,191,89]],[8,[75,185,140]],[9,[51,167,184]],[10,[59,130,196]],[11,[74,95,192]],[12,[91,74,168]],[13,[107,61,151]],[14,[106,43,133]]];
+  function phColor(v){for(var i=1;i<STOPS.length;i++){if(v<=STOPS[i][0]){var a=STOPS[i-1],b=STOPS[i],t=(v-a[0])/(b[0]-a[0]);var c=a[1].map(function(x,k){return Math.round(x+(b[1][k]-x)*t);});return 'rgb('+c.join(',')+')';}}return 'rgb(106,43,133)';}
+  function initPH(root){
+    var body=$('.ix-body',root),idx=5,v=7,dil=0;
+    var tabs=el('div','ix-row'),stage=el('div');body.appendChild(tabs);body.appendChild(stage);
+    PHL.forEach(function(l,k){var b=el('button','ix-btn',l[0].split(' ')[0]);b.title=l[0];b.onclick=function(){idx=k;v=l[1];dil=0;draw();};l.push(b);tabs.appendChild(b);});
+    function draw(){
+      PHL.forEach(function(l,k){l[2].className='ix-btn'+(k===idx?' on':'');});
+      var cls=v<3?'强酸性 strongly acidic':v<7?'弱酸性 weakly acidic':v===7?'中性 neutral':v<=11?'弱碱性 weakly alkaline':'强碱性 strongly alkaline';
+      var acid=v<7,alk=v>7;
+      var grad='linear-gradient(90deg,'+STOPS.map(function(s){return 'rgb('+s[1].join(',')+')';}).join(',')+')';
+      stage.innerHTML='<div class="ix-box"><div style="display:flex;gap:1rem;flex-wrap:wrap;align-items:center;">'+
+        '<div style="text-align:center;"><div style="width:90px;height:110px;border:3px solid #555;border-top:none;border-radius:0 0 12px 12px;background:'+phColor(v)+';margin:auto;"></div><div style="font-size:.8rem;color:var(--ink-soft);">加了通用指示剂后的颜色</div></div>'+
+        '<div style="flex:1;min-width:220px;"><div style="font-size:1.1rem;"><b>'+PHL[idx][0]+'</b>'+(dil?'（已稀释 '+dil+' 次，每次 10 倍）':'')+'</div>'+
+        '<div style="font-size:1.5rem;font-weight:700;">pH = '+(Math.round(v*10)/10)+'</div><div>'+cls+'</div>'+
+        '<div style="position:relative;height:18px;border-radius:9px;background:'+grad+';margin:.6rem 0 1.1rem;"><div style="position:absolute;left:calc('+(v/14*100)+'% - 6px);top:-4px;width:12px;height:26px;background:#222;border-radius:3px;border:2px solid #fff;"></div>'+
+        '<div style="position:absolute;left:0;top:20px;font-size:.72rem;">0 酸</div><div style="position:absolute;left:46%;top:20px;font-size:.72rem;">7 中性</div><div style="position:absolute;right:0;top:20px;font-size:.72rem;">14 碱</div></div></div></div>'+
+        '<table class="ix-cnt"><tr><th>红色石蕊试纸</th><th>蓝色石蕊试纸</th></tr><tr><td>'+(alk?'变<b style="color:#2c5f7c">蓝</b>':'不变（红）')+'</td><td>'+(acid?'变<b style="color:#c0392b">红</b>':'不变（蓝）')+'</td></tr></table></div>';
+      var row=el('div','ix-row'),d=el('button','ix-btn','加水稀释 10 倍'),r=el('button','ix-btn','还原');
+      d.onclick=function(){if(v<7)v=Math.min(6.9,v+1);else if(v>7)v=Math.max(7.1,v-1);dil++;draw();};
+      r.onclick=function(){v=PHL[idx][1];dil=0;draw();};
+      row.appendChild(d);row.appendChild(r);stage.appendChild(row);
+      stage.appendChild(el('div','note green','<b>观察：</b>稀释酸，pH 往 7 靠近；稀释碱，pH 也往 7 靠近。但<b>无论怎么加水，酸都不会变成碱</b>（pH 不会超过 7）。'));
+    }
+    draw();
+  }
+
+  /* 7. Collision theory */
+  function initRate(root){
+    var body=$('.ix-body',root),cv=mkCanvas(),g=cv.getContext('2d');
+    var T=el('input'),Cn=el('input'),cat=el('input');T.type=Cn.type='range';T.min=5;T.max=20;T.value=10;Cn.min=10;Cn.max=60;Cn.step=2;Cn.value=24;cat.type='checkbox';
+    var r1=el('div','ix-slider','<span>温度（低→高）：</span>'),r2=el('div','ix-slider','<span>浓度（粒子数）：</span>'),r3=el('label','ix-slider');
+    r1.appendChild(T);r2.appendChild(Cn);r3.appendChild(cat);r3.appendChild(el('span','','加入催化剂 catalyst（降低反应所需的能量门槛）'));
+    var out=el('div','ix-box');
+    body.appendChild(r1);body.appendChild(r2);body.appendChild(r3);body.appendChild(cv);body.appendChild(out);
+    var A=[],B=[],hits=[],tot=0,eff=0,flash=[],lastN=0,lastT=0;
+    function mk(col){var a=Math.random()*6.283;return {x:10+Math.random()*340,y:10+Math.random()*200,a:a,s:0.4+Math.random()*1.2,col:col,vx:0,vy:0};}
+    function setV(p){var sp=p.s*(+T.value/10)*1.5;p.vx=Math.cos(p.a)*sp;p.vy=Math.sin(p.a)*sp;}
+    function rebuild(){var n=+Cn.value/2;while(A.length<n)A.push(mk('#4a7fc1'));while(B.length<n)B.push(mk('#d5604f'));A.length=n;B.length=n;}
+    function step(){
+      rebuild();var thr=cat.checked?1.5:2.7,now=performance.now();
+      A.concat(B).forEach(function(p){setV(p);});
+      var all=A.concat(B);
+      all.forEach(function(p){p.x+=p.vx;p.y+=p.vy;if(p.x<6){p.x=6;p.a=Math.PI-p.a;}if(p.x>354){p.x=354;p.a=Math.PI-p.a;}if(p.y<6){p.y=6;p.a=-p.a;}if(p.y>214){p.y=214;p.a=-p.a;}});
+      for(var i=0;i<A.length;i++)for(var j=0;j<B.length;j++){var a=A[i],b=B[j],dx=a.x-b.x,dy=a.y-b.y;
+        if(dx*dx+dy*dy<100){var rel=Math.hypot(a.vx-b.vx,a.vy-b.vy);
+          if(a.cd&&now-a.cd<150)continue;a.cd=now;tot++;
+          if(rel>=thr){eff++;hits.push(now);flash.push([(a.x+b.x)/2,(a.y+b.y)/2,12]);}
+          var t=a.a;a.a=b.a;b.a=t;var sw=a.s;a.s=b.s;b.s=sw;}}
+      while(hits.length&&now-hits[0]>4000)hits.shift();
+      g.clearRect(0,0,360,220);
+      all.forEach(function(p){g.beginPath();g.arc(p.x,p.y,5,0,6.283);g.fillStyle=p.col;g.fill();});
+      flash=flash.filter(function(f){f[2]-=0.6;if(f[2]>0){g.beginPath();g.arc(f[0],f[1],f[2],0,6.283);g.strokeStyle='#f1c40f';g.lineWidth=2.5;g.stroke();return true;}return false;});
+      if(now-lastT>250){lastT=now;
+        var rate=hits.length,pct=tot?Math.round(eff/tot*100):0;
+        out.innerHTML='<div>最近 4 秒的<b>有效碰撞</b>（能量够、发生反应）：<b style="font-size:1.4rem;color:var(--oxy-red);">'+rate+'</b> 次</div>'+
+          '<div style="height:12px;background:#eee;border-radius:6px;margin:.3rem 0;"><div style="height:12px;width:'+Math.min(100,rate*2)+'%;background:#e8604f;border-radius:6px;"></div></div>'+
+          '<div style="font-size:.88rem;color:var(--ink-soft);">累计碰撞 '+tot+' 次，其中有效 '+eff+' 次（'+pct+'%）。黄色圈 = 刚发生了一次有效碰撞。</div>';}
+    }
+    var rs=el('button','ix-btn','清零统计');rs.onclick=function(){tot=eff=0;hits=[];};body.appendChild(rs);
+    body.appendChild(el('div','note green','<b>试一试：</b>① 把温度调高；② 把浓度调高；③ 加入催化剂。每一次，"有效碰撞"的次数都会变多，反应就变快。<br>温度高 → 粒子更快、能量更大，更多碰撞<b>能量够</b>；浓度高 → 粒子更挤，碰撞<b>更频繁</b>；催化剂 → 降低所需的能量门槛，更多碰撞算有效。'));
+    runWhileVisible(cv,step);
+  }
+  function boot(){
+    document.querySelectorAll('[data-ix]').forEach(function(r){
+      var t=r.getAttribute('data-ix');
+      if(t==='sort')initSort(r);else if(t==='density')initDensity(r);else if(t==='balance')initBalance(r);else if(t==='states')initStates(r);else if(t==='atom')initAtom(r);else if(t==='ph')initPH(r);else if(t==='rate')initRate(r);
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+})();
 </script>
 
 </body>
