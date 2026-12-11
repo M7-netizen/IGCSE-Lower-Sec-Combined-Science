@@ -322,6 +322,48 @@
   .ix-slider input[type=range]{flex:1;min-width:140px;}
   .ix-link{display:block;margin-top:1rem;padding:.7rem .95rem;background:#eef4f8;border-left:3px solid var(--deoxy-blue);border-radius:0 6px 6px 0;font-size:.88rem;color:var(--ink-soft);}
   .ix-link a{color:var(--deoxy-blue);font-weight:700;}
+  /* ===== teacher printing ===== */
+  #ws-open{position:fixed;right:14px;bottom:14px;z-index:900;background:#1d5a8c;color:#fff;border:0;border-radius:24px;padding:.6rem 1rem;font-weight:700;font-size:.9rem;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25);}
+  #ws-modal{display:none;position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.45);align-items:center;justify-content:center;}
+  #ws-modal.on{display:flex;}
+  .ws-box{background:#fffdf8;border-radius:12px;width:min(560px,94vw);max-height:90vh;display:flex;flex-direction:column;padding:1rem 1.1rem;box-shadow:0 8px 30px rgba(0,0,0,.3);}
+  .ws-head{display:flex;justify-content:space-between;align-items:center;font-size:1.05rem;}
+  .ws-head button{border:0;background:none;font-size:1.1rem;cursor:pointer;}
+  .ws-sub{font-size:.85rem;color:#6b6457;margin:.3rem 0 .5rem;}
+  .ws-quick{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.5rem;}
+  .ws-quick button{border:1px solid #cfc6b4;background:#fff;border-radius:6px;padding:.25rem .6rem;font-size:.82rem;cursor:pointer;}
+  .ws-list{overflow:auto;border:1px solid #e3dccb;border-radius:8px;padding:.3rem .6rem;min-height:120px;flex:1;background:#fff;}
+  .ws-grp{font-weight:700;color:#1d5a8c;margin:.5rem 0 .1rem;font-size:.85rem;}
+  .ws-row{display:flex;justify-content:space-between;align-items:center;font-size:.9rem;padding:.1rem 0;}
+  .ws-row i{color:#999;font-size:.78rem;}
+  .ws-star{border:0;background:none;cursor:pointer;font-size:1rem;}
+  .ws-opts{display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin:.6rem 0;font-size:.88rem;}
+  .ws-foot{display:flex;justify-content:space-between;align-items:center;}
+  #ws-go{background:#c0392b;color:#fff;border:0;border-radius:8px;padding:.5rem 1.1rem;font-weight:700;cursor:pointer;font-size:.95rem;}
+  #ws-print{display:none;}
+  @media print{
+    @page{size:A4;margin:14mm;}
+    body.ws-printing > *:not(#ws-print){display:none !important;}
+    body.ws-printing{background:#fff !important;}
+    body.ws-printing #ws-print{display:block;color:#000;font-family:inherit;font-size:11.5pt;line-height:1.45;}
+    #ws-print .ws-sec{page-break-after:always;}
+    #ws-print .ws-sec:last-child{page-break-after:auto;}
+    #ws-print .ws-top{display:flex;justify-content:space-between;font-size:10pt;color:#444;border-bottom:1px solid #999;padding-bottom:3pt;margin-bottom:8pt;}
+    #ws-print h1{font-size:17pt;margin:0 0 4pt;}
+    #ws-print h2{font-size:13pt;margin:12pt 0 5pt;border-left:4px solid #1d5a8c;padding-left:6pt;}
+    #ws-print h3{font-size:11.5pt;margin:10pt 0 3pt;}
+    #ws-print .ws-lo{background:#f1f1f1;padding:5pt 8pt;border-radius:4pt;margin-bottom:6pt;}
+    #ws-print table.ws-v{width:100%;border-collapse:collapse;}
+    #ws-print table.ws-v th,#ws-print table.ws-v td{border:1px solid #777;padding:4pt 7pt;text-align:left;}
+    #ws-print table.ws-v th{background:#eee;}
+    #ws-print table.ws-v td:first-child,#ws-print table.ws-v th:first-child{width:6%;text-align:center;}
+    #ws-print .ws-blank{display:block;height:15pt;}
+    #ws-print ol.ws-q{padding-left:18pt;margin:0;}
+    #ws-print ol.ws-q li{margin-bottom:5pt;page-break-inside:avoid;}
+    #ws-print .ws-lines{height:34pt;border-bottom:1px dotted #888;margin-top:4pt;}
+    #ws-print .ws-ansp{font-size:10.5pt;margin:0 0 4pt;padding-left:18pt;}
+    #ws-print p.ws-ansp{padding-left:0;}
+  }
 </style>
 </head>
 <body>
@@ -2100,6 +2142,47 @@
     <div class="note"><span class="tag bg">背景</span> 氧化镁其实是由离子构成的，不是分子。初学阶段为了方便数原子，把它画成"一个镁和一个氧连在一起"。</div>
   </div>
 
+  <div class="card green">
+    <h3>化学式：怎么读、怎么写<span class="tag core">Core</span><span class="tag y8">Stage 8</span></h3>
+    <p style="margin:0 0 .5rem;font-size:.92rem;">化学式 = 用<b>元素符号 + 小数字</b>表示一种物质里有哪些原子、各有几个。小数字（下标）写在<b>它前面那个原子</b>的右下角。</p>
+    <table>
+      <tr><th>物质</th><th>化学式</th><th>怎么读这个式子</th></tr>
+      <tr><td>水 water</td><td><b>H₂O</b></td><td>2 个 H + 1 个 O（"1"不写）</td></tr>
+      <tr><td>二氧化碳 carbon dioxide</td><td><b>CO₂</b></td><td>1 个 C + 2 个 O（<b>di</b> = 二）</td></tr>
+      <tr><td>一氧化碳 carbon monoxide</td><td><b>CO</b></td><td>1 个 C + 1 个 O（<b>mono</b> = 一）</td></tr>
+      <tr><td>甲烷 methane</td><td><b>CH₄</b></td><td>1 个 C + 4 个 H</td></tr>
+      <tr><td>氨 ammonia</td><td><b>NH₃</b></td><td>1 个 N + 3 个 H</td></tr>
+      <tr><td>氯化钠 sodium chloride</td><td><b>NaCl</b></td><td>Na : Cl = 1 : 1（离子化合物，是比例，不是分子）</td></tr>
+      <tr><td>氢氧化钙 calcium hydroxide</td><td><b>Ca(OH)₂</b></td><td>括号外的 2 乘<b>括号里所有的</b>：1 个 Ca，2 个 O，2 个 H</td></tr>
+      <tr><td>硫酸 sulfuric acid</td><td><b>H₂SO₄</b></td><td>2 个 H，1 个 S，4 个 O</td></tr>
+    </table>
+    <div class="note"><b>单质（只有一种元素）：</b>金属和碳直接写符号：Mg、Fe、C。<b>有些气体是双原子分子</b>，要写成 <b>H₂、N₂、O₂、F₂、Cl₂、Br₂、I₂</b>（记忆："氢氮氧氟氯溴碘"，都是两个原子手拉手）。所以氧气是 <b>O₂</b>，不是 O。</div>
+    <div class="note green"><b>名字里的小线索：</b>以 <b>-ide</b> 结尾（chloride、oxide）= 只含那两种元素；以 <b>-ate</b> 结尾（sulfate、carbonate、nitrate）= 里面还带着<b>氧</b>。</div>
+  </div>
+
+  <div class="card">
+    <h3>离子化合物的化学式：交叉法<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
+    <table>
+      <tr><th>阳离子（+）</th><th>阴离子（−）</th></tr>
+      <tr><td>H⁺ 氢、Na⁺ 钠、K⁺ 钾（电荷 1）<br>Mg²⁺ 镁、Ca²⁺ 钙、Zn²⁺ 锌、Cu²⁺ 铜(II)（电荷 2）<br>Al³⁺ 铝、Fe³⁺ 铁(III)（电荷 3）</td><td>Cl⁻ 氯、Br⁻ 溴、OH⁻ 氢氧根、NO₃⁻ 硝酸根（电荷 1）<br>O²⁻ 氧、S²⁻ 硫、SO₄²⁻ 硫酸根、CO₃²⁻ 碳酸根（电荷 2）</td></tr>
+    </table>
+    <p style="margin:.6rem 0 .3rem;font-size:.9rem;"><b>方法：</b>化合物整体不带电，所以<b>正电荷总数 = 负电荷总数</b>。把两个电荷数<b>交叉</b>写成对方的个数，能约分就约分。</p>
+    <table>
+      <tr><th>例子</th><th>交叉</th><th>化学式</th></tr>
+      <tr><td>镁 Mg²⁺ + 氧 O²⁻</td><td>2 和 2 约分 → 1 : 1</td><td><b>MgO</b></td></tr>
+      <tr><td>镁 Mg²⁺ + 氯 Cl⁻</td><td>需要 1 个 Mg、2 个 Cl</td><td><b>MgCl₂</b></td></tr>
+      <tr><td>铝 Al³⁺ + 氧 O²⁻</td><td>2 个 Al、3 个 O</td><td><b>Al₂O₃</b></td></tr>
+      <tr><td>钙 Ca²⁺ + 氢氧根 OH⁻</td><td>1 个 Ca、2 个 OH → 加括号</td><td><b>Ca(OH)₂</b></td></tr>
+    </table>
+    <div class="note red"><b>陷阱：</b>原子团（OH、SO₄、CO₃、NO₃）是一个整体，需要多个时<b>加括号</b>：Ca(OH)₂ 不能写成 CaOH₂。下面的小互动可以自己试。</div>
+  </div>
+
+  <div class="card red" data-ix="formula">
+    <h3>互动：化学式生成器<span class="tag core">Core</span><span class="tag y8">Stage 9</span></h3>
+    <p style="margin:0 0 .4rem;font-size:.92rem;color:var(--ink-soft);">选一个阳离子和一个阴离子，看交叉法怎样一步步得到化学式。</p>
+    <div class="ix-body"></div>
+  </div>
+
   <div class="card">
     <h3>系数和下标：别搞混<span class="tag core">Core</span><span class="tag y8">Stage 8</span></h3>
     <table>
@@ -3699,15 +3782,194 @@
     body.appendChild(el('div','note green','<b>试一试：</b>① 把温度调高；② 把浓度调高；③ 加入催化剂。每一次，"有效碰撞"的次数都会变多，反应就变快。<br>温度高 → 粒子更快、能量更大，更多碰撞<b>能量够</b>；浓度高 → 粒子更挤，碰撞<b>更频繁</b>；催化剂 → 降低所需的能量门槛，更多碰撞算有效。'));
     runWhileVisible(cv,step);
   }
+  /* 8. Formula builder (criss-cross) */
+  var CAT=[['H','H⁺',1,'hydrogen',0],['Na','Na⁺',1,'sodium',0],['K','K⁺',1,'potassium',0],['Mg','Mg²⁺',2,'magnesium',0],['Ca','Ca²⁺',2,'calcium',0],['Zn','Zn²⁺',2,'zinc',0],['Cu','Cu²⁺',2,'copper(II)',0],['Al','Al³⁺',3,'aluminium',0],['Fe','Fe³⁺',3,'iron(III)',0]];
+  var ANI=[['Cl','Cl⁻',1,'chloride',0],['Br','Br⁻',1,'bromide',0],['O','O²⁻',2,'oxide',0],['S','S²⁻',2,'sulfide',0],['OH','OH⁻',1,'hydroxide',1],['NO₃','NO₃⁻',1,'nitrate',1],['SO₄','SO₄²⁻',2,'sulfate',1],['CO₃','CO₃²⁻',2,'carbonate',1]];
+  var SUBD='₀₁₂₃₄₅₆₇₈₉';
+  function sub(n){return String(n).split('').map(function(c){return SUBD[+c];}).join('');}
+  function gcd(a,b){return b?gcd(b,a%b):a;}
+  function initFormula(root){
+    var body=$('.ix-body',root),sc=el('select'),sa=el('select'),out=el('div');
+    CAT.forEach(function(c,i){var o=el('option');o.value=i;o.textContent=c[1]+'  '+c[3];sc.appendChild(o);});
+    ANI.forEach(function(c,i){var o=el('option');o.value=i;o.textContent=c[1]+'  '+c[3];sa.appendChild(o);});
+    sc.value=3;sa.value=0;
+    var row=el('div','ix-row');
+    var l1=el('span','','阳离子（带正电）：'),l2=el('span','','　阴离子（带负电）：');
+    row.appendChild(l1);row.appendChild(sc);row.appendChild(l2);row.appendChild(sa);
+    body.appendChild(row);body.appendChild(out);
+    function part(sym,n,poly){if(n===1)return sym;return (poly?'('+sym+')':sym)+sub(n);}
+    function draw(){
+      var c=CAT[+sc.value],a=ANI[+sa.value],q1=c[2],q2=a[2],g=gcd(q1,q2),nc=q2/g,na=q1/g,f,name;
+      if(c[0]==='H'&&a[0]==='OH'){f='H₂O';name='water 水';nc=2;na=1;}
+      else{f=part(c[0],nc,c[4])+part(a[0],na,a[4]);
+        name=c[0]==='H'?({'Cl':'hydrochloric acid 盐酸','Br':'hydrobromic acid 氢溴酸','NO₃':'nitric acid 硝酸','SO₄':'sulfuric acid 硫酸','CO₃':'carbonic acid 碳酸','S':'hydrogen sulfide 硫化氢','O':'water 水'}[a[0]]):c[3]+' '+a[3];}
+      var tot1=nc*q1,tot2=na*q2;
+      out.className='ix-box';
+      out.innerHTML=
+       '<div style="line-height:2;">'+
+       '<div><b>① 写出两种离子的电荷数：</b>'+c[1]+'（电荷数 <b style="color:#c0392b">'+q1+'</b>），'+a[1]+'（电荷数 <b style="color:#2c5f7c">'+q2+'</b>）</div>'+
+       '<div><b>② 交叉：</b>阳离子的电荷数 <b style="color:#c0392b">'+q1+'</b> 变成阴离子的个数，阴离子的电荷数 <b style="color:#2c5f7c">'+q2+'</b> 变成阳离子的个数'+(g>1?'，再<b>约分</b>（同时除以 '+g+'）':'')+'。<br>'+
+       '　阳离子需要 <b>'+nc+'</b> 个，阴离子需要 <b>'+na+'</b> 个。'+(c[0]==='H'&&a[0]==='OH'?'（H⁺ + OH⁻ 合起来写成 H₂O）':'')+'</div>'+
+       '<div><b>③ 写化学式：</b>个数是 1 不写；<b>原子团</b>（如 SO₄、OH）需要不止 1 个时，要加<b>括号</b>。</div>'+
+       '<div style="font-size:1.6rem;margin-top:.2rem;">化学式：<b>'+f+'</b>　<span style="font-size:1rem;color:var(--ink-soft);">'+name+'</span></div>'+
+       '<div style="font-size:.88rem;color:var(--ink-soft);">检查：总正电荷 '+nc+'×(+'+q1+') = +'+tot1+'；总负电荷 '+na+'×(−'+q2+') = −'+tot2+'；加起来 = 0 ✓（化合物整体不带电）</div></div>';
+    }
+    sc.onchange=sa.onchange=draw;draw();
+  }
   function boot(){
     document.querySelectorAll('[data-ix]').forEach(function(r){
       var t=r.getAttribute('data-ix');
-      if(t==='sort')initSort(r);else if(t==='density')initDensity(r);else if(t==='balance')initBalance(r);else if(t==='states')initStates(r);else if(t==='atom')initAtom(r);else if(t==='ph')initPH(r);else if(t==='rate')initRate(r);
+      if(t==='sort')initSort(r);else if(t==='density')initDensity(r);else if(t==='balance')initBalance(r);else if(t==='states')initStates(r);else if(t==='atom')initAtom(r);else if(t==='ph')initPH(r);else if(t==='rate')initRate(r);else if(t==='formula')initFormula(r);
     });
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
 })();
 </script>
 
+<script>
+var WS_DATA={
+c1:{lo:"分辨物质的性质，会用量筒和密度公式，知道实验安全规则",
+v:[["Matter","物质"],["Property","性质"],["Physical property","物理性质"],["Chemical property","化学性质"],["Pure substance","纯净物"],["Mixture","混合物"],["Mass","质量"],["Volume","体积"],["Density","密度"],["Measuring cylinder","量筒"],["Bunsen burner","本生灯"],["Hazard","危险"],["Flammable","易燃的"],["Corrosive","腐蚀性的"]],
+q:[["下面哪些是物质：空气、光、铁钉、声音、水？","空气、铁钉、水是物质；光、声音不是。"],["“铁会生锈”“铁是银灰色的”，哪个是化学性质，哪个是物理性质？","生锈是化学性质；银灰色是物理性质。"],["“纯牛奶”是纯净物还是混合物？为什么？","混合物，里面有水、蛋白质、脂肪等多种物质。"],["把 1 L 水换算成毫升；把 2.5 kg 换算成克。","1000 mL；2500 g。"],["量筒里有 30 mL 水，放进一块石头后液面升到 42 mL。石头的体积是多少？","42 − 30 = 12 mL（12 cm³）。"],["一块金属质量 79 g，体积 10 cm³，求密度。它放进水里是浮还是沉？","79 ÷ 10 = 7.9 g/cm³，比水大，沉。"],["一块木头放进水里会浮，说明它的密度比水大还是小？","小。"]]},
+c2:{lo:"用粒子模型解释固体、液体、气体，以及状态变化",
+v:[["States of matter","物质三态"],["Solid","固体"],["Liquid","液体"],["Gas","气体"],["Particle","粒子"],["Melting","熔化"],["Freezing","凝固"],["Boiling","沸腾"],["Evaporation","蒸发"],["Condensation","凝结"],["Sublimation","升华"],["Diffusion","扩散"],["Melting point","熔点"],["Boiling point","沸点"],["Kinetic energy","动能"]],
+q:[["描述固体、液体、气体中粒子的排列和运动。","固体：整齐紧密，只在原地振动；液体：紧挨但不整齐，可以滑动；气体：相距很远，高速乱动。"],["冰在 0 °C 熔化时，温度不变，吸收的热能用来做什么？","用来克服粒子之间的作用力、把粒子拉开，而不是让温度升高。"],["为什么气体容易被压缩，固体不容易？","气体粒子之间空隙很大；固体粒子紧挨着，几乎没有空隙。"],["一滴墨水滴入水中后慢慢散开，这叫什么现象？用粒子模型解释。","扩散。粒子不停地运动，墨水粒子混进水粒子之间。"],["水的熔点 0 °C、沸点 100 °C。−10 °C、50 °C、120 °C 时水各是什么状态？","固态、液态、气态。"]]},
+c3:{lo:"说出原子的结构，会算质子/中子/电子数，会写前 20 号元素符号",
+v:[["Atom","原子"],["Element","元素"],["Compound","化合物"],["Molecule","分子"],["Ion","离子"],["Proton","质子"],["Neutron","中子"],["Electron","电子"],["Nucleus","原子核"],["Atomic number","原子序数"],["Mass number","质量数"],["Isotope","同位素"],["Electron shell","电子层"],["Symbol","元素符号"]],
+q:[["一个原子有 11 个质子、12 个中子，原子序数和质量数各是多少？","原子序数 11，质量数 23（钠）。"],["为什么中性原子不带电？","质子数 = 电子数，正负电荷互相抵消。"],["元素和化合物有什么区别？","元素只含一种原子；化合物由两种或以上元素化学结合而成，比例固定。"],["氯离子 Cl⁻ 有 17 个质子，它有几个电子？","18 个。"],["写出碳原子的电子排布。","2, 4。"],["写出元素符号：氧、氮、钠、镁、氯、钙。","O、N、Na、Mg、Cl、Ca。"]]},
+c4:{lo:"读懂周期表，知道族和周期，说出同族元素的规律",
+v:[["Periodic table","元素周期表"],["Group","族"],["Period","周期"],["Metal","金属"],["Non-metal","非金属"],["Alkali metal","碱金属"],["Halogen","卤素"],["Noble gas","稀有气体"],["Reactivity","反应活性"],["Outer electrons","最外层电子"],["Transition metal","过渡金属"]],
+q:[["周期表中同一族的元素有什么共同点？","最外层电子数相同，所以化学性质相似。"],["钠的电子排布是 2, 8, 1。它在第几族、第几周期？","第 1 族，第 3 周期。"],["从上到下，碱金属的反应活性怎样变化？","越来越活泼。"],["为什么稀有气体几乎不发生反应？","最外层电子已经装满，结构稳定。"],["卤素的最外层有几个电子？","7 个。"]]},
+c5:{lo:"区分物理变化和化学变化，认识常见反应类型，会检验氢气、氧气、二氧化碳",
+v:[["Physical change","物理变化"],["Chemical change","化学变化"],["Reactant","反应物"],["Product","生成物"],["Combustion","燃烧"],["Thermal decomposition","热分解"],["Precipitate","沉淀"],["Oxidation","氧化"],["Neutralisation","中和"],["Limewater","石灰水"],["Splint","木条"],["Squeaky pop","爆鸣声"]],
+q:[["判断物理变化还是化学变化：冰融化；木头燃烧；铁生锈；糖溶于水。","物理；化学；化学；物理。"],["化学变化常见的现象有哪些？（写出三个）","产生气体、颜色改变、产生沉淀、温度改变、发光发热（任选三个）。"],["怎样检验氢气、氧气、二氧化碳？","氢气：点燃的木条发出爆鸣声；氧气：带火星的木条复燃；二氧化碳：通入石灰水，石灰水变浑浊。"],["镁在空气中燃烧，写出文字方程式。","镁 + 氧气 → 氧化镁。"],["加热绿色的碳酸铜，变成黑色并产生气体。这属于哪种反应类型？","热分解。"]]},
+c6:{lo:"会读、会写常见的化学式，用文字方程式和符号方程式表示化学反应，并学会配平",
+v:[["Chemical formula","化学式"],["Subscript","下标"],["Coefficient","系数"],["Diatomic molecule","双原子分子"],["Ion","离子"],["Charge","电荷"],["Brackets","括号"],["Word equation","文字方程式"],["Symbol equation","符号方程式"],["Balance","配平"],["Conservation of mass","质量守恒"],["Reactant","反应物"],["Product","生成物"],["State symbol","状态符号"]],
+q:[["数一数各有几个原子：H₂O；CO₂；CH₄；H₂SO₄。","H₂O：H 2、O 1；CO₂：C 1、O 2；CH₄：C 1、H 4；H₂SO₄：H 2、S 1、O 4。"],["写出化学式：氧气、氢气、氮气、氯气。","O₂、H₂、N₂、Cl₂。"],["写出化学式：二氧化碳、一氧化碳、水、氨。","CO₂、CO、H₂O、NH₃。"],["2H₂O 和 H₂O₂ 有什么不同？","2H₂O 是 2 个水分子（共 4 个 H、2 个 O）；H₂O₂ 是 1 个过氧化氢分子，是另一种物质。"],["Ca(OH)₂ 里有几个 Ca、几个 O、几个 H？","Ca 1，O 2，H 2。"],["用交叉法写出化学式：氧化镁（Mg²⁺、O²⁻）、氯化镁（Mg²⁺、Cl⁻）、氧化铝（Al³⁺、O²⁻）。","MgO；MgCl₂；Al₂O₃。"],["写出文字方程式：碳和氧气反应，生成二氧化碳。","carbon + oxygen → carbon dioxide"],["写出文字方程式：镁和氧气反应。","magnesium + oxygen → magnesium oxide"],["配平：H₂ + O₂ → H₂O","2H₂ + O₂ → 2H₂O"],["配平：Mg + O₂ → MgO","2Mg + O₂ → 2MgO"],["配平：CH₄ + O₂ → CO₂ + H₂O","CH₄ + 2O₂ → CO₂ + 2H₂O"],["配平：Fe + O₂ → Fe₂O₃","4Fe + 3O₂ → 2Fe₂O₃"],["配平时为什么只能改系数、不能改下标？","改下标会变成另一种物质（例：H₂O 是水，H₂O₂ 是双氧水）。"],["为什么化学反应前后总质量不变？","原子只是重新排列，种类和数目都没有改变。"]]},
+c7:{lo:"区分酸、碱、盐，会用 pH 和指示剂，写出中和反应",
+v:[["Acid","酸"],["Base","碱（碱性物质）"],["Alkali","可溶性碱"],["Salt","盐"],["Neutralisation","中和反应"],["pH scale","pH 值"],["Indicator","指示剂"],["Litmus","石蕊"],["Universal indicator","通用指示剂"],["Hydrochloric acid","盐酸"],["Sulfuric acid","硫酸"],["Sodium hydroxide","氢氧化钠"],["Neutral","中性"]],
+q:[["pH 为 3、7、11 的溶液，分别是酸性、中性还是碱性？","酸性、中性、碱性。"],["蓝色石蕊试纸遇到酸，会变成什么颜色？","红色。"],["写出文字方程式：盐酸和氢氧化钠反应。","hydrochloric acid + sodium hydroxide → sodium chloride + water"],["酸和碳酸盐反应，生成什么？","盐 + 水 + 二氧化碳。"],["酸和活泼金属反应产生什么气体？怎样检验？","氢气；用点燃的木条检验，会发出爆鸣声。"],["把酸加水稀释，pH 怎样变化？会不会超过 7？","pH 变大、靠近 7；但不会超过 7。"]]},
+c8:{lo:"说出金属的性质，会用活动性顺序判断置换反应，知道生锈条件",
+v:[["Metal","金属"],["Reactivity series","活动性顺序"],["Displacement reaction","置换反应"],["Rusting","生锈"],["Alloy","合金"],["Ore","矿石"],["Extraction","提取"],["Reduction","还原"],["Conductor","导体"],["Malleable","可锻的"],["Ductile","可延展的"],["Galvanising","镀锌"]],
+q:[["写出金属的三个物理性质。","导电、导热、有光泽、可锻、可延展等（任选三个）。"],["把锌放进硫酸铜溶液，会看到什么？写出文字方程式。","锌表面出现红棕色的铜，蓝色逐渐变浅。zinc + copper sulfate → zinc sulfate + copper"],["为什么铜不能把锌从硫酸锌溶液中置换出来？","铜比锌不活泼。"],["铁生锈需要哪两个条件？","水和氧气。"],["写出两种防止铁生锈的方法。","涂油漆、涂油、镀锌、电镀等（任选两个）。"],["把钾、钠、镁、铁、铜按活动性由强到弱排列。","钾 > 钠 > 镁 > 铁 > 铜。"]]},
+c9:{lo:"区分放热和吸热反应，用碰撞理论解释影响反应速率的因素",
+v:[["Exothermic","放热的"],["Endothermic","吸热的"],["Reaction rate","反应速率"],["Collision","碰撞"],["Activation energy","活化能"],["Catalyst","催化剂"],["Concentration","浓度"],["Surface area","表面积"],["Temperature","温度"],["Reversible reaction","可逆反应"],["Bond breaking","断键"],["Bond forming","成键"]],
+q:[["放热反应和吸热反应，反应时温度各怎样变化？各举一个例子。","放热：温度升高（例：燃烧、中和）；吸热：温度下降（例：柠檬酸 + 小苏打）。"],["为什么升高温度会让反应变快？","粒子运动更快、能量更大，更多碰撞的能量足够，有效碰撞增多。"],["为什么粉末状的石灰石比大块的反应更快？","表面积更大，接触更多，碰撞更频繁。"],["催化剂有什么作用？它在反应中会被消耗吗？","降低反应所需的能量（活化能），加快速率；不会被消耗。"],["断开化学键和形成化学键，哪个吸收能量，哪个释放能量？","断键吸收能量；成键释放能量。"]]},
+c10:{lo:"认识烃和化石燃料，知道燃烧产物和环境污染",
+v:[["Hydrocarbon","烃"],["Alkane","烷烃"],["Alkene","烯烃"],["Fossil fuel","化石燃料"],["Crude oil","原油"],["Fractional distillation","分馏"],["Polymer","聚合物"],["Monomer","单体"],["Greenhouse gas","温室气体"],["Acid rain","酸雨"],["Carbon monoxide","一氧化碳"],["Pollution","污染"]],
+q:[["什么是烃？","只含碳和氢两种元素的化合物。"],["写出甲烷完全燃烧的符号方程式。","CH₄ + 2O₂ → CO₂ + 2H₂O"],["燃料不完全燃烧会产生哪种有毒气体？","一氧化碳（CO）。"],["写出两种温室气体。","二氧化碳、甲烷。"],["酸雨是怎样形成的？","二氧化硫、氮氧化物等气体溶在雨水中。"],["怎样区分烷烃和烯烃？","加入溴水：烯烃使溴水褪色，烷烃不会。"]]},
+c11:{lo:"说出电解的原理和电极产物，了解电镀",
+v:[["Electrolysis","电解"],["Electrolyte","电解质"],["Electrode","电极"],["Anode","阳极"],["Cathode","阴极"],["Molten","熔融的"],["Aqueous","水溶液的"],["Electroplating","电镀"],["Ion","离子"],["Conductor","导体"],["Oxidation","氧化"],["Reduction","还原"]],
+q:[["什么是电解质？","熔融或溶于水时能导电的化合物。"],["为什么固态氯化钠不导电，熔融的氯化钠却能导电？","固态时离子不能自由移动；熔融后离子可以自由移动。"],["阳极和阴极分别接电源的哪一极？","阳极接正极，阴极接负极。"],["电解熔融溴化铅，阴极和阳极各得到什么？","阴极得到铅；阳极得到溴。"],["电镀时，要镀金属的物件应该接在哪一极？","阴极。"]]},
+c12:{lo:"选择合适的分离方法，会读色谱图",
+v:[["Filtration","过滤"],["Evaporation","蒸发"],["Crystallisation","结晶"],["Distillation","蒸馏"],["Chromatography","色谱法"],["Solvent","溶剂"],["Solute","溶质"],["Solution","溶液"],["Residue","残渣"],["Filtrate","滤液"],["Soluble","可溶的"],["Insoluble","不可溶的"],["Saturated","饱和的"]],
+q:[["怎样从盐水中得到食盐？","蒸发（结晶）。"],["怎样把沙子和水分开？","过滤。"],["怎样从海水中得到纯水？","蒸馏。"],["色谱实验中，一滴墨水分成了几种颜色，这说明什么？","说明墨水是混合物，含有多种染料。"],["过滤后，留在滤纸上的叫什么？通过滤纸的叫什么？","留在滤纸上的是残渣；通过的是滤液。"],["Rf 值的计算公式是什么？","Rf = 物质移动的距离 ÷ 溶剂移动的距离。"]]}
+};
+/* ===== 备课打印 Teacher worksheet printer ===== */
+(function(){
+  function $(s,r){return (r||document).querySelector(s);}
+  function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));}
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  function lsGet(k){try{return localStorage.getItem(k);}catch(e){return null;}}
+  function lsSet(k,v){try{localStorage.setItem(k,v);}catch(e){}}
+  var links=$$('aside .side-link'),CH=links.map(function(a){return {id:a.getAttribute('data-target'),name:a.textContent.trim()};});
+  if(!CH.length)return;
+  var sel={},taught=lsGet('wsTaught')||'';
+  try{sel=JSON.parse(lsGet('wsSel')||'{}');}catch(e){sel={};}
+
+  var btn=document.createElement('button');btn.id='ws-open';btn.type='button';btn.innerHTML='🖨 备课打印';document.body.appendChild(btn);
+  var m=document.createElement('div');m.id='ws-modal';m.innerHTML=
+   '<div class="ws-box"><div class="ws-head"><b>🖨 备课打印：讲义与练习</b><button type="button" id="ws-x">✕</button></div>'+
+   '<p class="ws-sub">勾选今天要讲的章节，一键打印「词汇 + 练习题」。点 ⭐ 记录"讲到这里"，下次可直接选下一章。</p>'+
+   '<div class="ws-quick"><button type="button" id="ws-cur">选当前阅读的章节</button><button type="button" id="ws-next">选"讲到"之后的下一章</button><button type="button" id="ws-none">全部取消</button></div>'+
+   '<div class="ws-list" id="ws-list"></div>'+
+   '<div class="ws-opts"><label>词汇：<select id="ws-vmode"><option value="full">完整词汇表（英文＋中文）</option><option value="en">默写英文（中文给出）</option><option value="zh">默写中文（英文给出）</option><option value="none">不要词汇</option></select></label>'+
+   '<label><input type="checkbox" id="ws-q" checked> 练习题</label><label><input type="checkbox" id="ws-ans"> 另附参考答案（教师版）</label></div>'+
+   '<div class="ws-foot"><span id="ws-sum"></span><button type="button" id="ws-go">打印 / 存为 PDF</button></div></div>';
+  document.body.appendChild(m);
+  var list=$('#ws-list',m),grp='';
+  CH.forEach(function(c){
+    var g=c.id.charAt(0),gn={b:'生物 Biology',c:'化学 Chemistry',p:'物理 Physics'}[g];
+    if(g!==grp){grp=g;var h=document.createElement('div');h.className='ws-grp';h.textContent=gn;list.appendChild(h);}
+    var d=document.createElement('div');d.className='ws-row';d.innerHTML='<label><input type="checkbox" data-id="'+c.id+'"> '+esc(c.name)+(WS_DATA[c.id]?'':' <i>（自动提取）</i>')+'</label><button type="button" class="ws-star" data-star="'+c.id+'" title="记录：讲到这里">☆</button>';
+    list.appendChild(d);
+  });
+  function paint(){
+    $$('input[data-id]',list).forEach(function(i){i.checked=!!sel[i.getAttribute('data-id')];});
+    $$('.ws-star',list).forEach(function(b){var on=b.getAttribute('data-star')===taught;b.textContent=on?'⭐':'☆';b.title=on?'你上次讲到这里':'记录：讲到这里';});
+    var n=Object.keys(sel).filter(function(k){return sel[k];}).length;$('#ws-sum').textContent='已选 '+n+' 章';
+    lsSet('wsSel',JSON.stringify(sel));
+  }
+  list.addEventListener('change',function(e){var i=e.target;if(i.getAttribute('data-id')){sel[i.getAttribute('data-id')]=i.checked;paint();}});
+  list.addEventListener('click',function(e){var s=e.target.getAttribute&&e.target.getAttribute('data-star');if(s){taught=(taught===s?'':s);lsSet('wsTaught',taught);paint();}});
+  $('#ws-cur').onclick=function(){var a=$('aside .side-link.active');if(a){sel={};sel[a.getAttribute('data-target')]=true;paint();}};
+  $('#ws-next').onclick=function(){var k=CH.map(function(c){return c.id;}).indexOf(taught);var nx=CH[k+1];if(k<0)nx=CH[0];if(nx){sel={};sel[nx.id]=true;paint();}};
+  $('#ws-none').onclick=function(){sel={};paint();};
+  btn.onclick=function(){m.className='on';paint();var a=$('aside .side-link.active');if(a&&!Object.keys(sel).some(function(k){return sel[k];})){sel[a.getAttribute('data-target')]=true;paint();}};
+  $('#ws-x').onclick=function(){m.className='';};
+  m.addEventListener('click',function(e){if(e.target===m)m.className='';});
+
+  function autoVocab(id){
+    var root=document.getElementById(id),out=[],seen={};if(!root)return out;
+    $$('dt, td > b, td > strong',root).forEach(function(n){
+      var z=n.nextElementSibling&&n.nextElementSibling.className==='zh'?n.nextElementSibling:$('.zh',n);
+      if(!z)return;
+      var en=Array.prototype.slice.call(n.childNodes).filter(function(c){return !(c.nodeType===1&&c.className==='zh');}).map(function(c){return c.textContent;}).join('').trim();
+      var zh=z.textContent.trim();
+      if(en&&zh&&en.length<48&&zh.length<24&&!seen[en]){seen[en]=1;out.push([en,zh]);}
+    });
+    return out;
+  }
+  function autoQ(id){
+    var root=document.getElementById(id),out=[];if(!root)return out;
+    $$('.model-answer p',root).forEach(function(p){
+      var h=p.innerHTML,i=h.indexOf('Q:');if(i<0)return;
+      var parts=h.slice(i+2).split(/<br\s*\/?>\s*A:/);
+      var tmp=document.createElement('div');
+      tmp.innerHTML=parts[0];var q=tmp.textContent.trim();
+      tmp.innerHTML=parts[1]||'';var a=tmp.textContent.trim();
+      if(q)out.push([q,a]);
+    });
+    return out;
+  }
+  function build(){
+    var vm=$('#ws-vmode').value,wantQ=$('#ws-q').checked,wantA=$('#ws-ans').checked;
+    var ids=CH.filter(function(c){return sel[c.id];});
+    var root=document.getElementById('ws-print');if(!root){root=document.createElement('div');root.id='ws-print';document.body.appendChild(root);}
+    var h='',ah='',d=new Date();
+    ids.forEach(function(c,ci){
+      var D=WS_DATA[c.id]||{},v=D.v||autoVocab(c.id),q=D.q||autoQ(c.id);
+      h+='<section class="ws-sec"><div class="ws-top"><span>理科 Combined Science</span><span>姓名 Name：__________　日期 Date：__________</span></div>'+
+         '<h1>'+esc(c.name)+'</h1>'+(D.lo?'<div class="ws-lo"><b>学习目标 LO：</b>'+esc(D.lo)+'</div>':'');
+      if(vm!=='none'&&v.length){
+        h+='<h2>词汇 Key Words'+(vm==='en'?'（写出英文）':vm==='zh'?'（写出中文）':'')+'</h2><table class="ws-v"><tr><th>#</th><th>English</th><th>中文</th></tr>';
+        v.forEach(function(w,i){
+          var en=vm==='en'?'<span class="ws-blank"></span>':esc(w[0]),zh=vm==='zh'?'<span class="ws-blank"></span>':esc(w[1]);
+          h+='<tr><td>'+(i+1)+'</td><td>'+en+'</td><td>'+zh+'</td></tr>';
+        });
+        h+='</table>';
+        if(vm!=='full'){ah+='<h3>'+esc(c.name)+' · 词汇答案</h3><p class="ws-ansp">'+v.map(function(w){return esc(w[0])+' '+esc(w[1]);}).join('；')+'</p>';}
+      }
+      if(wantQ&&q.length){
+        h+='<h2>练习 Practice</h2><ol class="ws-q">';
+        q.forEach(function(x){h+='<li><div>'+esc(x[0])+'</div><div class="ws-lines"></div></li>';});
+        h+='</ol>';
+        ah+='<h3>'+esc(c.name)+' · 练习答案</h3><ol class="ws-ansp">'+q.map(function(x){return '<li>'+esc(x[1]||'（见笔记）')+'</li>';}).join('')+'</ol>';
+      }
+      if(!(vm!=='none'&&v.length)&&!(wantQ&&q.length))h+='<p>这一章没有可打印的内容。</p>';
+      h+='</section>';
+    });
+    if(wantA&&ah)h+='<section class="ws-sec ws-answers"><div class="ws-top"><span>教师版 Teacher copy</span><span></span></div><h1>参考答案 Answers</h1>'+ah+'</section>';
+    root.innerHTML=h;return ids.length;
+  }
+  $('#ws-go').onclick=function(){
+    if(!build()){alert('请先勾选至少一个章节');return;}
+    m.className='';document.body.classList.add('ws-printing');
+    setTimeout(function(){window.print();},60);
+  };
+  window.addEventListener('afterprint',function(){document.body.classList.remove('ws-printing');});
+})();
+
+</script>
 </body>
 </html>
